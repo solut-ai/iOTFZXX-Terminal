@@ -675,7 +675,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   #live-terminal .exec-panel{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
   #live-terminal .exec-panel .kv{margin-top:10px}
 </style>
-<script src="assets/marks-1.js?v=20261221e"></script><script src="assets/marks-2.js?v=20261221e"></script><script src="assets/marks-3.js?v=20261221e"></script><script src="assets/marks-4.js?v=20261221e"></script><script src="assets/marks-5.js?v=20261221e"></script><style id="dark-glass-fix">
+<script src="assets/marks-1.js?v=20261221f"></script><script src="assets/marks-2.js?v=20261221f"></script><script src="assets/marks-3.js?v=20261221f"></script><script src="assets/marks-4.js?v=20261221f"></script><script src="assets/marks-5.js?v=20261221f"></script><style id="dark-glass-fix">
 html,body{background:#060606!important;color:#f2f2f0;color-scheme:dark}
 section,main,article,aside,.panel,.card,.hcard,.sheet,.modal,.menu-panel,.connect-sheet,.run-card,.coin-card,.dex-card,.agg-card,.entry,.bstat,.view-panel,.terminal,.wrap{background:rgba(14,14,15,.92)!important}
 input,select,textarea,button,option{background:#131314!important;color:#f2f2f0!important;color-scheme:dark}
@@ -886,26 +886,17 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
       
       <!-- Live Connect sheet: the wallet options live here, opened by the one Connect button in the wallet panel. Distinct from the Secure Connect sheet (tw-*) below; ids/handlers/data attributes moved, not duplicated. -->
 <div class="live-connect-backdrop" id="live-connect-backdrop" hidden></div>
-<div class="live-connect-sheet" id="live-connect-sheet" role="dialog" aria-modal="true" aria-labelledby="live-connect-title" hidden>
-  <div class="live-connect-head"><span class="tw-mark" aria-hidden="true">M</span><h3 id="live-connect-title">Secure Connect</h3><button type="button" class="live-connect-close" id="live-connect-close" aria-label="Close">✕</button></div>
-  <div class="wallets" role="group" aria-label="Wallet options">
-        <button type="button" class="wallet-opt" data-tw="google" aria-pressed="true"><span class="wallet-markwrap"><svg class="wallet-svg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="M6.306 14.691l6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238C29.211 35.091 26.715 36 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303c-.792 2.237-2.231 4.166-4.087 5.571.001-.001.002-.001.003-.002l6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg></span><span class="wallet-txt">Continue with Google</span></button>
-        <button type="button" class="wallet-opt" data-tw="apple" aria-pressed="false"><span class="wallet-markwrap"><img class="wallet-mark wallet-mark--apple" data-asset="a3" alt="" aria-hidden="true" /></span><span class="wallet-txt">Continue with Apple</span></button>
-        <button type="button" class="wallet-opt" data-tw="facebook" aria-pressed="false"><span class="wallet-markwrap"><svg class="wallet-svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></span><span class="wallet-txt">Continue with Facebook</span></button>
-        <button type="button" class="wallet-opt" data-tw="passkey" aria-pressed="false"><span class="wallet-txt">Continue with a passkey</span></button>
-  <div class="tw-label">Or connect a wallet you already have</div>
-        <button type="button" class="wallet-opt" data-tw="metamask" aria-pressed="false"><span class="wallet-markwrap"><img class="wallet-mark wallet-mark--metamask" data-asset="a4" alt="" aria-hidden="true" /></span><span class="wallet-txt">MetaMask</span></button>
-        <button type="button" class="wallet-opt" data-tw="coinbase" aria-pressed="false"><span class="wallet-markwrap"><img class="wallet-mark wallet-mark--coinbase" data-asset="a5" alt="" aria-hidden="true" /></span><span class="wallet-txt">Coinbase Wallet</span></button>
-        <button type="button" class="wallet-opt" data-tw="trust" aria-pressed="false"><span class="wallet-markwrap"><img class="wallet-mark wallet-mark--trust" data-asset="a6" alt="" aria-hidden="true" /></span><span class="wallet-txt">Trust Wallet</span></button>
-  <div class="tw-label">Or continue with email</div>
-        <button type="button" class="wallet-opt" data-tw="email" aria-pressed="false"><span class="wallet-txt">Email me a sign-in code</span></button>
-      </div>
-  <div class="email-row" id="email-row">
-        <input id="live-tw-email" type="email" autocomplete="email" placeholder="Email for the ThirdWeb code" aria-label="Email for the ThirdWeb in-app wallet code" />
-        <button type="button" class="btn btn-validate" id="send-code-btn" style="flex:0 1 auto;font-size:13px;padding:10px 13px">Send code</button>
-        <input id="live-tw-code" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="Code from email" aria-label="Verification code from email" />
-      </div>
-  <p class="tw-powered">Powered by <b>thirdweb</b> · MAP™️ Secure Connect</p>
+<div class="live-connect-sheet sheet" id="live-connect-sheet" role="dialog" aria-modal="true" aria-labelledby="live-connect-title" hidden>
+  <div class="sheet-head"><span class="sc-icon"><img data-sc="scicon" alt=""/></span><h2 class="sheet-title" id="live-connect-title">Secure Connect</h2><button type="button" class="sheet-close" id="live-connect-close" aria-label="Close">×</button></div>
+  <div class="sc-acct" id="sc-acct"></div>
+  <div class="sheet-section"><div class="sheet-label">In-app wallet</div><div class="authgrid"><button type="button" class="authbtn" data-tw="google" aria-pressed="false"><span class="sc-mark"><img data-sc="google" alt=""/></span>google</button><button type="button" class="authbtn" data-tw="discord" aria-pressed="false"><span class="sc-mark"><img data-sc="discord" alt=""/></span>discord</button><button type="button" class="authbtn" data-tw="telegram" aria-pressed="false"><span class="sc-mark"><img data-sc="telegram" alt=""/></span>telegram</button><button type="button" class="authbtn" data-tw="farcaster" aria-pressed="false"><span class="sc-mark"><img data-sc="farcaster" alt=""/></span>farcaster</button><button type="button" class="authbtn" data-tw="email" aria-pressed="false"><span class="glyph"><svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></span>email</button><button type="button" class="authbtn" data-tw="x" aria-pressed="false"><span class="sc-mark"><img data-sc="x" alt=""/></span>x</button><button type="button" class="authbtn" data-tw="passkey" aria-pressed="false"><span class="glyph"><svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor" aria-hidden="true"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg></span>passkey</button><button type="button" class="authbtn" data-tw="phone" aria-pressed="false"><span class="glyph"><svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span>phone</button><button type="button" class="authbtn" data-tw="apple" aria-pressed="false"><span class="sc-mark"><img data-sc="apple" alt=""/></span>apple</button><button type="button" class="authbtn" data-tw="coinbase-auth" aria-pressed="false"><span class="sc-mark"><img data-sc="coinbase" alt=""/></span>coinbase</button></div></div>
+  <div class="email-row" id="email-row"><input id="live-tw-email" type="email" autocomplete="email" placeholder="Email for the ThirdWeb code" aria-label="Email for the ThirdWeb in-app wallet code"/><button type="button" class="btn btn-validate" id="send-code-btn">Send code</button><input id="live-tw-code" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="Code from email" aria-label="Verification code from email"/></div>
+  <div class="sheet-section"><div class="sheet-label">External wallets</div>
+  <button type="button" class="wbtn" data-tw="metamask" aria-pressed="false"><span class="sc-mark sc-mark--lg"><img data-sc="metamask" alt=""/></span>MetaMask<small>io.metamask</small></button>
+  <button type="button" class="wbtn" data-tw="coinbase" aria-pressed="false"><span class="sc-mark sc-mark--lg"><img data-sc="coinbasewallet" alt=""/></span>Coinbase Wallet<small>com.coinbase.wallet</small></button>
+  <button type="button" class="wbtn" data-tw="trust" aria-pressed="false"><span class="sc-mark sc-mark--lg"><img data-sc="trust" alt=""/></span>Trust Wallet<small>com.trustwallet.app</small></button></div>
+  <p class="sheet-msg" id="sc-msg" role="status"></p>
+  <div class="sc-powered">Powered by <span class="sc-mark sc-mark--tw"><img data-sc="thirdweb" alt=""/></span><b>thirdweb</b> · Account abstraction · Gas sponsored</div>
   <div class="actions" id="live-connect-actions" hidden><button type="button" class="btn btn-call" id="connect-btn">Connect</button></div>
 </div>
 <div class="kv">
@@ -1357,7 +1348,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   <p class="tw-powered">Powered by <b>thirdweb</b> · MAP™️ Secure Connect</p>
 </div>
 
-<script src="assets/thirdweb-hook.js?v=20261221e"></script>
+<script src="assets/thirdweb-hook.js?v=20261221f"></script>
 <script>
 (function(){
   "use strict";
@@ -2856,7 +2847,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   });
 })();
 </script>
-<script src="assets/sdk-1.js?v=20261221e"></script><script src="assets/sdk-2.js?v=20261221e"></script><script src="assets/sdk-3.js?v=20261221e"></script><script src="assets/sdk-4.js?v=20261221e"></script><script src="assets/sdk-5.js?v=20261221e"></script><script>(function(){var b=window.__SDK.join("");var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var code=new TextDecoder().decode(bytes);(0,eval)(code);})();</script>
+<script src="assets/sdk-1.js?v=20261221f"></script><script src="assets/sdk-2.js?v=20261221f"></script><script src="assets/sdk-3.js?v=20261221f"></script><script src="assets/sdk-4.js?v=20261221f"></script><script src="assets/sdk-5.js?v=20261221f"></script><script>(function(){var b=window.__SDK.join("");var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var code=new TextDecoder().decode(bytes);(0,eval)(code);})();</script>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -3548,5 +3539,35 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
     }).catch(function(err){ busy=false; renderWallet(); add('WARN','Not completed: '+((err&&err.message)||'wallet request failed'),'warn-t'); });
   });
   setExecMode('swap');
-})();</script><style id="dark-ground-final">html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,section,.wrap{background:#050505 !important;color-scheme:dark}:root{--bg:#050505;--page:#050505}</style></body>
+})();</script><style id="dark-ground-final">html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,section,.wrap{background:#050505 !important;color-scheme:dark}:root{--bg:#050505;--page:#050505}</style><style id="sc-sheet-se">
+#live-terminal .live-connect-sheet.sheet{background:#0e0e12;border:1px solid #26262e;border-radius:12px;max-width:420px;padding:22px}
+#live-terminal .sheet-head{display:flex;align-items:flex-start;gap:12px}
+#live-terminal .sc-icon{width:34px;height:34px;border-radius:50%;border:1.5px solid #c9c9d2;background:#0a0a0d;box-shadow:inset 0 0 0 2px #26262e;display:flex;align-items:center;justify-content:center;flex:none;overflow:hidden}
+#live-terminal .sc-icon img{width:100%;height:100%;object-fit:cover;display:block;background:transparent}
+#live-terminal .sheet-title{font-size:17px;font-weight:700;margin:0}
+#live-terminal .sheet-close{margin-left:auto;background:transparent;border:1px solid #26262e;border-radius:6px;width:36px;height:36px;color:#c9c9d2;font-size:16px;flex:none;cursor:pointer}
+#live-terminal .sheet-section{margin-top:18px}
+#live-terminal .sheet-label{color:#8e8e96;font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+#live-terminal .authgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+#live-terminal .authbtn{background:#15151a;border:1px solid #26262e;border-radius:8px;color:#f2f2f0;display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 2px 8px;min-height:3.625rem;font-size:10.5px;font-weight:600;text-transform:capitalize;cursor:pointer}
+#live-terminal .authbtn:hover,#live-terminal .wbtn:hover{border-color:#8a2f96}
+#live-terminal .authbtn[aria-pressed="true"]{border-color:#d552ef;box-shadow:inset 0 0 0 1px #d552ef}
+#live-terminal .authbtn .glyph{width:24px;height:24px;display:flex;align-items:center;justify-content:center;background:transparent}
+#live-terminal .authbtn .glyph svg{height:24px;width:auto}
+#live-terminal .sc-mark{display:flex;align-items:center;justify-content:center;background:transparent}
+#live-terminal .sc-mark img{height:24px;width:auto;max-width:36px;object-fit:contain;background:transparent;mix-blend-mode:screen;display:block}
+#live-terminal .sc-mark--lg img{height:28px;max-width:40px}
+#live-terminal .sc-mark--tw{display:inline-flex;vertical-align:middle;margin:0 4px}
+#live-terminal .sc-mark--tw img{height:16px}
+#live-terminal .wbtn{width:100%;display:flex;align-items:center;gap:12px;background:#15151a;border:1px solid #26262e;border-radius:8px;color:#f2f2f0;padding:10px 14px;margin-bottom:8px;font-weight:600;font-size:14px;text-align:left;cursor:pointer}
+#live-terminal .wbtn small{margin-left:auto;color:#8e8e96;font-weight:400;font-size:12px}
+#live-terminal .sc-powered{text-align:center;color:#8e8e96;font-size:11.5px;margin-top:16px}
+#live-terminal .sc-powered b{color:#d552ef}
+#live-terminal .sheet-msg{margin-top:14px;font-size:13px;color:#c9c9d2}
+#live-terminal .sc-acct{display:none}
+</style>
+<script src="assets/marks-6.js?v=20261221f"></script>
+<script>(function(){{var m=window.__SC_MARKS||{{}};document.querySelectorAll("[data-sc]").forEach(function(el){{if(m[el.dataset.sc])el.src=m[el.dataset.sc];}});
+document.querySelectorAll('.authbtn[data-tw]').forEach(function(b){{var id=b.dataset.tw;if(["discord","telegram","farcaster","x","phone","coinbase-auth"].indexOf(id)>=0){{b.addEventListener("click",function(){{var s=document.getElementById("sc-msg");if(s)s.textContent="\u201c"+id+"\u201d sign-in runs through the in-app wallet in the live app \u2014 connect an external wallet below on this page.";}});}}}});}})();</script>
+</body>
 </html>
