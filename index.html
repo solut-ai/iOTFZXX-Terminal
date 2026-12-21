@@ -393,11 +393,11 @@
 #live-terminal button,#live-terminal input,#live-terminal select{ min-height: 2.75rem; }
 #live-terminal{
     --deep:#032B44; --green:#3E8E41; --gold:#FFD700;
-    --page:#e8eef2; --page-ink:#0a2233;
+    --page:#050505; --page-ink:#f2f2f0;
     --term:#04141f; --term2:#02101a; --line:#123c55;
     --text:#c7dbe8; --dim:#6e8fa3; --pass:#7fd08a; --amber:#f5b942; --danger:#ff8a80;
   }
-@media (prefers-color-scheme: dark){#live-terminal{ --page:#020d16; }}
+
 #live-terminal, #live-terminal *{box-sizing:border-box}
 #live-terminal,#live-terminal{margin:0;padding:0}
 #live-terminal{font-family:"IBM Plex Sans",system-ui,sans-serif;background:var(--page);color:var(--page-ink);-webkit-font-smoothing:antialiased}
@@ -678,6 +678,10 @@ input,select,textarea,button,option{background:#131314!important;color:#f2f2f0!i
 input,select,textarea{border-color:#262627}
 canvas{background:transparent}
 img{background:transparent}
+</style>
+<style id="dark-ground-override">:root{color-scheme:dark;--bg:#050505;--page:#050505;--page-ink:#f2f2f0}
+html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-terminal .section,#live-terminal .wrap,.wrap,section,main>div{background:#050505 !important;color-scheme:dark}
+#live-terminal{--page:#050505;--bg:#050505;background:#050505 !important}
 </style>
 </head>
 <body>
