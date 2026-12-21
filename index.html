@@ -445,7 +445,8 @@
 #live-terminal .wallet-txt{min-width:0}
 #live-terminal .wallet-ring{width:40px;height:40px;flex:0 0 auto;border-radius:50%;display:flex;align-items:center;justify-content:center;background:transparent;border:1.5px solid #c3ccd3;box-shadow:inset 0 0 0 1.5px rgba(238,243,246,.8),inset 0 0 7px rgba(163,175,185,.45),0 0 0 1px rgba(10,25,38,.28),0 1px 3px rgba(0,0,0,.35)}
 #live-terminal .wallet-mark{width:30px;height:30px;object-fit:contain;background:transparent;filter:url(#emblem-key) drop-shadow(0 1px 1.5px rgba(0,0,0,.45));display:block}
-#live-terminal .wallet-opt[aria-pressed="true"]{border-color:var(--gold);background:rgba(213,82,239,.07)}
+#live-terminal .wallet-opt[aria-pressed="true"]{border-color:#D552EF;background:rgba(213,82,239,.14);box-shadow:inset 0 0 0 1px #D552EF}
+#live-terminal .wallet-opt[aria-pressed="true"] .wallet-txt::after{content:" ✓";color:#D552EF;font-weight:700}
 #live-terminal .wallet-opt:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 #live-terminal .email-row{display:none;gap:8px;flex-wrap:wrap;margin-top:10px}
 #live-terminal .email-row.show{display:flex}
@@ -671,7 +672,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   #live-terminal .wallet-svg{width:26px;height:26px;display:block;background:transparent}
   .footer-rows .icon-row{height:auto;min-height:30px;flex-wrap:wrap;row-gap:8px}
 </style>
-<script src="assets/marks-1.js?v=20261221c"></script><script src="assets/marks-2.js?v=20261221c"></script><script src="assets/marks-3.js?v=20261221c"></script><script src="assets/marks-4.js?v=20261221c"></script><script src="assets/marks-5.js?v=20261221c"></script><style id="dark-glass-fix">
+<script src="assets/marks-1.js?v=20261221d"></script><script src="assets/marks-2.js?v=20261221d"></script><script src="assets/marks-3.js?v=20261221d"></script><script src="assets/marks-4.js?v=20261221d"></script><script src="assets/marks-5.js?v=20261221d"></script><style id="dark-glass-fix">
 html,body{background:#060606!important;color:#f2f2f0;color-scheme:dark}
 section,main,article,aside,.panel,.card,.hcard,.sheet,.modal,.menu-panel,.connect-sheet,.run-card,.coin-card,.dex-card,.agg-card,.entry,.bstat,.view-panel,.terminal,.wrap{background:rgba(14,14,15,.92)!important}
 input,select,textarea,button,option{background:#131314!important;color:#f2f2f0!important;color-scheme:dark}
@@ -899,7 +900,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
         <button type="button" class="btn btn-validate" id="send-code-btn" style="flex:0 1 auto;font-size:13px;padding:10px 13px">Send code</button>
         <input id="live-tw-code" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="Code from email" aria-label="Verification code from email" />
       </div>
-  <div class="actions" id="live-connect-actions"><button type="button" class="btn btn-call" id="connect-btn">Connect</button></div>
+  <div class="actions" id="live-connect-actions" hidden><button type="button" class="btn btn-call" id="connect-btn">Connect</button></div>
 </div>
 <div class="kv">
         <div class="cell"><span class="k">STATUS</span><span class="v" id="w-status">Disconnected</span></div>
@@ -970,6 +971,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
       
 
       
+      <p id="auto-return-status" class="wmeta" role="status" aria-live="polite"></p>
       <div class="result" id="result">
         <strong>Performed — hash returned to the record below.</strong><br />
         <span class="hash" id="result-hash"></span><br />
@@ -1325,7 +1327,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   <p class="tw-powered">Powered by <b>thirdweb</b> · MAP™️ Secure Connect</p>
 </div>
 
-<script src="assets/thirdweb-hook.js?v=20261221c"></script>
+<script src="assets/thirdweb-hook.js?v=20261221d"></script>
 <script>
 (function(){
   "use strict";
@@ -1705,7 +1707,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
       state.pools = [];
       $("rows").innerHTML = '<div class="empty"><span class="failed">Pool read failed</span></div>';
       $("screenStatus").innerHTML = '<span class="bad">●</span> Read failed · '+nowTime();
-      $("screenNote").textContent = "";
+      var _sn=$("screenNote"); if(_sn)_sn.textContent="";
     });
   }
 
@@ -1803,7 +1805,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
       : state.net==="all" ? "all eight EVM networks"
       : state.net==="bitcoin" ? "wrapped-BTC pools on the eight EVM networks"
       : NET_BY_ID[state.net].name;
-    $("screenNote").textContent = "Showing "+list.length+" of "+total+" pools read · "+where
+    var _sn2=$("screenNote"); if(_sn2)_sn2.textContent="Showing "+list.length+" of "+total+" pools read · "+where
       +" · minimum liquidity "+(state.minLiq?fmtUsd(state.minLiq):"any")
       +" · price is the base token's, from the pool's own side.";
   }
@@ -1979,6 +1981,36 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   /* One wallet, read on its own across the eight EVM networks. Each chain
      resolves separately so a failed chain is stated for that chain and
      never folded into a total as zero. */
+  var RPC_BY_CHAIN = {1:"https://ethereum-rpc.publicnode.com",56:"https://bsc-dataseed.binance.org",8453:"https://mainnet.base.org",137:"https://polygon-rpc.com",42161:"https://arb1.arbitrum.io/rpc",4663:"https://rpc.mainnet.chain.robinhood.com",59144:"https://rpc.linea.build",143:"https://rpc.monad.xyz"};
+  function rpcJson(url,method,params){
+    return fetchJson(url,{method:"POST",headers:{"content-type":"application/json"},
+      body:JSON.stringify({jsonrpc:"2.0",id:1,method:method,params:params})},14000)
+      .then(function(j){ if(!j||j.error) throw new Error("rpc"); return j.result; });
+  }
+  /* Direct RPC read — native + recorded asset/USDC/wrapped balances.
+     Used when Insight cannot read a chain (Robinhood 4663, Monad 143). */
+  function rpcRead(address,net){
+    var url = RPC_BY_CHAIN[net.chain];
+    if(!url || !/^0x[0-9a-fA-F]{40}$/.test(address||"")) return Promise.reject(new Error("no rpc route"));
+    var pad = address.slice(2).toLowerCase().padStart(64,"0");
+    var toks = [];
+    if(net.assetAddr) toks.push({addr:net.assetAddr,sym:net.asset,dec:net.assetDec});
+    if(net.usdc && (!net.assetAddr || net.usdc.toLowerCase()!==net.assetAddr.toLowerCase()))
+      toks.push({addr:net.usdc,sym:"USDC",dec:net.usdcDec});
+    if(net.wrapped) toks.push({addr:net.wrapped,sym:"W"+net.native,dec:net.wrappedDec});
+    var jobs = [rpcJson(url,"eth_getBalance",[address,"latest"]).then(function(h){
+      return { net:net.id, netName:net.name, chain:net.chain, addr:"", sym:net.native,
+               qty:Number(BigInt(h))/1e18, price:null, usd:null, isNative:true };
+    })].concat(toks.map(function(t){
+      return rpcJson(url,"eth_call",[{to:t.addr,data:"0x70a08231"+pad},"latest"]).then(function(h){
+        return { net:net.id, netName:net.name, chain:net.chain, addr:t.addr, sym:t.sym,
+                 qty:Number(BigInt(h))/Math.pow(10,t.dec!=null?t.dec:18), price:null, usd:null, isNative:false };
+      }).catch(function(){ return null; });
+    }));
+    return Promise.all(jobs).then(function(items){
+      return { net:net, ok:true, viaRpc:true, items:items.filter(Boolean) };
+    });
+  }
   function insightRead(address){
     var jobs = EVM_IDS.map(function(id){
       var net = NET_BY_ID[id];
@@ -1990,7 +2022,11 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
           if(!arr) throw new Error("no token list");
           return { net:net, ok:true, items:arr.map(function(it){return normalizeHolding(it,net);}) };
         })
-        .catch(function(e){ return { net:net, ok:false, status:e&&e.status, items:[] }; });
+        .catch(function(e){
+          return rpcRead(address,net).catch(function(){
+            return { net:net, ok:false, status:e&&e.status, items:[] };
+          });
+        });
     });
     return Promise.all(jobs);
   }
@@ -2044,15 +2080,12 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
      truncated wallet address is ever rendered in this panel or its
      gate messages. Addresses in this
      read configuration are used only inside the read calls.
-     mkmgmt.base.eth has no full address in the record: its read is
-     attempted by that ENS name through the same Insight route, and
-     if the name cannot be read that is stated plainly — never zero,
-     never a guessed address. */
+     mkmgmt read by its recorded address; failed reads stated plainly — never zero. */
   var AGG_WALLETS = [
     { name:"Treasury",        address:"0xEF2ac12Ba1e0E4736556A1d605B45149DE38E2E1" },
     { name:"SettleMint",      address:"0x68a07C8d123fadd65cd76089b5684359b38746F2" },
     { name:"bWallet",         address:"0x6cC9f07E13918B8457caA2e66215F9E1Ad6Bbb31" },
-    { name:"mkmgmt.base.eth", address:"", ens:"mkmgmt.base.eth" }
+    { name:"mkmgmt.base.eth", address:"0x84024A69280da12363F6811Db6b17c5982dF8c33", ens:"mkmgmt.base.eth" }
   ];
   var AGG_GROUPS = [
     { name:"MKMANAGEMENT",  wallets:["mkmgmt.base.eth", "bWallet"] },
@@ -2401,6 +2434,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
     }
 
     var combinedHtml = totalHtml;
+    exclusions = exclusions.filter(function(line,i){ return exclusions.indexOf(line)===i; });
     if(exclusions.length){
       combinedHtml += exclusions.map(function(line){
         return '<p class="agg-state failed">'+esc(line)+'</p>';
@@ -2792,7 +2826,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   });
 })();
 </script>
-<script src="assets/sdk-1.js?v=20261221c"></script><script src="assets/sdk-2.js?v=20261221c"></script><script src="assets/sdk-3.js?v=20261221c"></script><script src="assets/sdk-4.js?v=20261221c"></script><script src="assets/sdk-5.js?v=20261221c"></script><script>(function(){var b=window.__SDK.join("");var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var code=new TextDecoder().decode(bytes);(0,eval)(code);})();</script>
+<script src="assets/sdk-1.js?v=20261221d"></script><script src="assets/sdk-2.js?v=20261221d"></script><script src="assets/sdk-3.js?v=20261221d"></script><script src="assets/sdk-4.js?v=20261221d"></script><script src="assets/sdk-5.js?v=20261221d"></script><script>(function(){var b=window.__SDK.join("");var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var code=new TextDecoder().decode(bytes);(0,eval)(code);})();</script>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -2850,6 +2884,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   function pad(n){return (n<10?'0':'')+n}
   function stamp(){var d=new Date();return pad(d.getHours())+':'+pad(d.getMinutes())+':'+pad(d.getSeconds())}
   function tick(){ $('live-clock').textContent=new Date().toLocaleTimeString('en-US',{hour12:false})+' local' } tick(); setInterval(tick,1000);
+  function setAutoStatus(t){ var el=$('auto-return-status'); if(el)el.textContent=t; }
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
   function short(a){return a?a.slice(0,6)+'…'+a.slice(-4):''}
   function add(tag,text,cls){
@@ -2978,9 +3013,11 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   var twBtns=document.querySelectorAll('[data-tw]');
   for(var twi=0;twi<twBtns.length;twi++)(function(btn){
     btn.addEventListener('click',function(){
-      var k=btn.getAttribute('data-tw'); if(!TW_OPTIONS[k]||k===twKey)return;
+      var k=btn.getAttribute('data-tw'); if(!TW_OPTIONS[k]||busy||connected)return;
       twKey=k; renderWallet();
-      add('BOOT','Wallet option: '+TW_OPTIONS[k].label+(TW_OPTIONS[k].kind==='inapp'?' — ThirdWeb inAppWallet, sign-in sheet opens inside this Terminal.':' — external wallet connected through the ThirdWeb v5 SDK.'));
+      if(k==='email' && !($('live-tw-code').value||'').trim()){ $('live-tw-email').focus(); return; }
+      busy=true; $('fallback').classList.remove('show'); renderWallet();
+      connectWallet().then(function(ok){ busy=false; if(ok)closeLiveConnect(); renderWallet(); }).catch(function(err){ busy=false; add('WARN','Connect not completed: '+((err&&err.message)||'wallet request failed'),'warn-t'); renderWallet(); });
     });
   })(twBtns[twi]);
   window.addEventListener('tw5-ready',function(){ renderWallet(); });
@@ -3057,7 +3094,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
       return signMessage(callMemo(c)).then(function(sig){
         c.sig=sig; lastSig=sig; calls.push(c); pending=c;
         add('SIGN','Approved ✓ — '+c.id,'pass');
-        $('auto-return-status').textContent=c.id+' · Approved · transfer';
+        setAutoStatus(c.id+' · Approved · transfer');
         renderLedger();
         return tokenDecimals(c.chain,c.tokenAddr).then(function(dec){
           return sendTransfer(c,amountUnits(amountStr,dec));
@@ -3065,21 +3102,21 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
           if(!/^0x[0-9a-fA-F]{64}$/.test(hash||''))throw new Error('no hash returned');
           c.hash=hash;
           add('EXEC','Transfer sent · '+hash,'pass');
-          $('auto-return-status').textContent=c.id+' · Sent · confirming';
+          setAutoStatus(c.id+' · Sent · confirming');
           renderLedger();
           return waitReceipt(c.chain,hash);
         }).then(function(rc){
           busy=false; pending=null;
           if(rc&&rc.status==='0x0'){
             add('WARN',c.id+' · reverted · '+c.hash,'warn-t');
-            $('auto-return-status').textContent=c.id+' · Reverted';
+            setAutoStatus(c.id+' · Reverted');
           } else {
             add('EXEC','Performed ✓ — '+c.id+' · '+c.hash,'pass');
             $('result-hash').textContent=c.hash;
             $('result-link-wrap').innerHTML=EXPLORER[c.chain]?('<a href="'+EXPLORER[c.chain]+c.hash+'" target="_blank" rel="noopener">Explorer</a> · '):'';
             $('result-note').textContent=c.id+' · '+c.amount+' '+c.token+' · '+c.chain+' · '+c.purpose;
             $('result').classList.add('show');
-            $('auto-return-status').textContent=c.id+' · Performed';
+            setAutoStatus(c.id+' · Performed');
           }
           renderLedger();
         });
@@ -3140,7 +3177,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
     $('view-badge').textContent=VIEW_INFO[v].badge;
     $('view-badge').className='badge '+((v==='single'||v==='single-web')?'on':'gold');
     $('view-desc').innerHTML=VIEW_INFO[v].desc;
-    $('view-note').innerHTML=VIEW_INFO[v].note;
+    var _vn=$('view-note'); if(_vn)_vn.innerHTML=VIEW_INFO[v].note||'';
     $('duo-controls').classList.toggle('show',v==='apple-duo'||v==='dual-devices');
     add('BOOT',VIEW_INFO[v].log);
     if((v==='apple-duo'||v==='dual-devices')&&!$('pair-code').dataset.set){ newPairLabel(); $('pair-code').dataset.set='1'; }
@@ -3311,7 +3348,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
     });
     s+='</svg>';
     $('dex-chart').innerHTML=s;
-    $('dex-chart-note').textContent=rows.length+(rows.length===1?' day':' days')+' on record for this pool · '+fmtDate(rows[0][0])+' – '+fmtDate(rows[rows.length-1][0])+'.';
+    var _dn=$('dex-chart-note'); if(_dn)_dn.textContent=rows.length+(rows.length===1?' day':' days')+' on record for this pool · '+fmtDate(rows[0][0])+' – '+fmtDate(rows[rows.length-1][0])+'.';
   }
 
   function render(){
