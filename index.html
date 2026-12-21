@@ -932,10 +932,14 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         <div class="field">
           <label for="chain">CHAIN</label>
           <select id="chain">
-            <option value="BSC" selected>BSC (56)</option>
+            <option value="BSC" selected>BNB Chain (56)</option>
             <option value="Ethereum">Ethereum (1)</option>
-            <option value="Monad">Monad</option>
             <option value="Base">Base (8453)</option>
+            <option value="Polygon">Polygon (137)</option>
+            <option value="Arbitrum">Arbitrum (42161)</option>
+            <option value="Robinhood">Robinhood (4663)</option>
+            <option value="Linea">Linea (59144)</option>
+            <option value="Monad">Monad (143)</option>
           </select>
         </div>
         <div class="field wide">
@@ -2800,10 +2804,10 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   var twKey='google';
   function twOpt(){ return TW_OPTIONS[twKey]||TW_OPTIONS.google; }
   var TOKEN_ADDR={MUSDV:'0x603d76648738EB6210b969f452BCFedDACa50eAA',USDC:'0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d'};
-  var EXPLORER={BSC:'https://bscscan.com/tx/',Ethereum:'https://etherscan.io/tx/',Base:'https://basescan.org/tx/'};
-  var CHAIN_ID={BSC:56,Ethereum:1,Base:8453,Monad:143};
+  var EXPLORER={BSC:'https://bscscan.com/tx/',Ethereum:'https://etherscan.io/tx/',Base:'https://basescan.org/tx/',Polygon:'https://polygonscan.com/tx/',Arbitrum:'https://arbiscan.io/tx/',Linea:'https://lineascan.build/tx/',Monad:'https://monadscan.com/tx/',Robinhood:'https://robinhoodchain.blockscout.com/tx/'};
+  var CHAIN_ID={BSC:56,Ethereum:1,Base:8453,Polygon:137,Arbitrum:42161,Robinhood:4663,Linea:59144,Monad:143};
   var TOKEN_BY_CHAIN={BSC:TOKEN_ADDR,Ethereum:{MUSDV:'0xD7AF411aa648Ce8064aF0572b39C911b9820DA68'}};
-  var RPC={BSC:'https://bsc-dataseed.binance.org',Ethereum:'https://ethereum-rpc.publicnode.com',Base:'https://mainnet.base.org',Monad:'https://rpc.monad.xyz'};
+  var RPC={BSC:'https://bsc-dataseed.binance.org',Ethereum:'https://ethereum-rpc.publicnode.com',Base:'https://mainnet.base.org',Polygon:'https://polygon-rpc.com',Arbitrum:'https://arb1.arbitrum.io/rpc',Robinhood:'https://rpc.mainnet.chain.robinhood.com',Linea:'https://rpc.linea.build',Monad:'https://rpc.monad.xyz'};
   function amountUnits(amountStr,dec){ var parts=String(amountStr).split('.'); var whole=parts[0]||'0'; var frac=((parts[1]||'')+'0'.repeat(dec)).slice(0,dec); return BigInt(whole)*10n**BigInt(dec)+BigInt(frac||'0'); }
   function rpcCall(chain,method,params){ return fetch(RPC[chain],{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',id:1,method:method,params:params})}).then(function(r){return r.json()}).then(function(j){ if(j.error)throw new Error(j.error.message||'rpc'); return j.result; }); }
   function tokenDecimals(chain,addr){ return rpcCall(chain,'eth_call',[{to:addr,data:'0x313ce567'},'latest']).then(function(h){ var d=parseInt(h,16); return (d>=0&&d<=36)?d:18; }).catch(function(){ return 18; }); }
@@ -2905,11 +2909,11 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         var em=($('live-tw-email').value||'').trim(), code=($('live-tw-code').value||'').trim();
         if(!em){ add('WARN','Enter your email in the wallet panel first, press Send code, then enter the code from the email and press Connect.','warn-t'); return Promise.resolve(false); }
         if(!code){ add('WARN','Enter the verification code ThirdWeb emailed you, then press Connect again. No code yet? Press Send code in the panel.','warn-t'); return Promise.resolve(false); }
-        call=window.TW5.connectInApp('email',{email:em,verificationCode:code});
+        call=window.TW5.connectInApp('email',{email:em,verificationCode:code,chainId:CHAIN_ID[$('chain').value]});
       } else if(opt.kind==='inapp'){
-        call=window.TW5.connectInApp(opt.strategy);
+        call=window.TW5.connectInApp(opt.strategy,{chainId:CHAIN_ID[$('chain').value]});
       } else {
-        call=window.TW5.connectExternal(opt.id);
+        call=window.TW5.connectExternal(opt.id,CHAIN_ID[$('chain').value]);
       }
       return call.then(finishConnect).catch(function(err){ add('WARN','Connect not completed: '+((err&&err.message)||'request failed'),'warn-t'); return false; });
     }
