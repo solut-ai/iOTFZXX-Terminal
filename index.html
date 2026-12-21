@@ -657,7 +657,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
      black fields dropped at render time by screen blend, files verbatim. */
   #live-terminal .live-connect-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.74);z-index:58}
   #live-terminal .live-connect-backdrop[hidden],#live-terminal .live-connect-sheet[hidden]{display:none}
-  #live-terminal .live-connect-sheet{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:520px;max-height:88vh;overflow-y:auto;background:#101011;border:1px solid var(--line);border-radius:14px 14px 0 0;padding:18px 18px max(18px,env(safe-area-inset-bottom,0px));z-index:59;color:#f2f2f0}
+  #live-terminal .live-connect-sheet{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:432px;max-height:88vh;overflow-y:auto;background:#101011;border:1px solid var(--line);border-radius:14px 14px 0 0;padding:18px 18px max(18px,env(safe-area-inset-bottom,0px));z-index:59;color:#f2f2f0}
   @media(min-width:640px){#live-terminal .live-connect-sheet{bottom:auto;top:50%;transform:translate(-50%,-50%);border-radius:14px}}
   #live-terminal .live-connect-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
   #live-terminal .live-connect-head h3{margin:0;font-size:17px;font-weight:700}
@@ -671,8 +671,11 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   #live-terminal .wallet-mark--trust{transform:scale(2.2)}
   #live-terminal .wallet-svg{width:26px;height:26px;display:block;background:transparent}
   .footer-rows .icon-row{height:auto;min-height:30px;flex-wrap:wrap;row-gap:8px}
+
+  #live-terminal .exec-panel{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+  #live-terminal .exec-panel .kv{margin-top:10px}
 </style>
-<script src="assets/marks-1.js?v=20261221d"></script><script src="assets/marks-2.js?v=20261221d"></script><script src="assets/marks-3.js?v=20261221d"></script><script src="assets/marks-4.js?v=20261221d"></script><script src="assets/marks-5.js?v=20261221d"></script><style id="dark-glass-fix">
+<script src="assets/marks-1.js?v=20261221e"></script><script src="assets/marks-2.js?v=20261221e"></script><script src="assets/marks-3.js?v=20261221e"></script><script src="assets/marks-4.js?v=20261221e"></script><script src="assets/marks-5.js?v=20261221e"></script><style id="dark-glass-fix">
 html,body{background:#060606!important;color:#f2f2f0;color-scheme:dark}
 section,main,article,aside,.panel,.card,.hcard,.sheet,.modal,.menu-panel,.connect-sheet,.run-card,.coin-card,.dex-card,.agg-card,.entry,.bstat,.view-panel,.terminal,.wrap{background:rgba(14,14,15,.92)!important}
 input,select,textarea,button,option{background:#131314!important;color:#f2f2f0!important;color-scheme:dark}
@@ -884,22 +887,25 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
       <!-- Live Connect sheet: the wallet options live here, opened by the one Connect button in the wallet panel. Distinct from the Secure Connect sheet (tw-*) below; ids/handlers/data attributes moved, not duplicated. -->
 <div class="live-connect-backdrop" id="live-connect-backdrop" hidden></div>
 <div class="live-connect-sheet" id="live-connect-sheet" role="dialog" aria-modal="true" aria-labelledby="live-connect-title" hidden>
-  <div class="live-connect-head"><h3 id="live-connect-title">Connect</h3><button type="button" class="live-connect-close" id="live-connect-close" aria-label="Close">✕</button></div>
+  <div class="live-connect-head"><span class="tw-mark" aria-hidden="true">M</span><h3 id="live-connect-title">Secure Connect</h3><button type="button" class="live-connect-close" id="live-connect-close" aria-label="Close">✕</button></div>
   <div class="wallets" role="group" aria-label="Wallet options">
-        <button type="button" class="wallet-opt" data-tw="google" aria-pressed="true"><span class="wallet-markwrap"><svg class="wallet-svg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="M6.306 14.691l6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238C29.211 35.091 26.715 36 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303c-.792 2.237-2.231 4.166-4.087 5.571.001-.001.002-.001.003-.002l6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg></span><span class="wallet-txt">Google</span></button>
-        <button type="button" class="wallet-opt" data-tw="apple" aria-pressed="false"><span class="wallet-markwrap"><img class="wallet-mark wallet-mark--apple" data-asset="a3" alt="" aria-hidden="true" /></span><span class="wallet-txt">Apple</span></button>
-        <button type="button" class="wallet-opt" data-tw="facebook" aria-pressed="false"><span class="wallet-markwrap"><svg class="wallet-svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></span><span class="wallet-txt">Facebook</span></button>
-        <button type="button" class="wallet-opt" data-tw="email" aria-pressed="false"><span class="wallet-txt">Email code</span></button>
-        <button type="button" class="wallet-opt" data-tw="passkey" aria-pressed="false"><span class="wallet-txt">Passkey</span></button>
+        <button type="button" class="wallet-opt" data-tw="google" aria-pressed="true"><span class="wallet-markwrap"><svg class="wallet-svg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="M6.306 14.691l6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238C29.211 35.091 26.715 36 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303c-.792 2.237-2.231 4.166-4.087 5.571.001-.001.002-.001.003-.002l6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg></span><span class="wallet-txt">Continue with Google</span></button>
+        <button type="button" class="wallet-opt" data-tw="apple" aria-pressed="false"><span class="wallet-markwrap"><img class="wallet-mark wallet-mark--apple" data-asset="a3" alt="" aria-hidden="true" /></span><span class="wallet-txt">Continue with Apple</span></button>
+        <button type="button" class="wallet-opt" data-tw="facebook" aria-pressed="false"><span class="wallet-markwrap"><svg class="wallet-svg" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></span><span class="wallet-txt">Continue with Facebook</span></button>
+        <button type="button" class="wallet-opt" data-tw="passkey" aria-pressed="false"><span class="wallet-txt">Continue with a passkey</span></button>
+  <div class="tw-label">Or connect a wallet you already have</div>
         <button type="button" class="wallet-opt" data-tw="metamask" aria-pressed="false"><span class="wallet-markwrap"><img class="wallet-mark wallet-mark--metamask" data-asset="a4" alt="" aria-hidden="true" /></span><span class="wallet-txt">MetaMask</span></button>
         <button type="button" class="wallet-opt" data-tw="coinbase" aria-pressed="false"><span class="wallet-markwrap"><img class="wallet-mark wallet-mark--coinbase" data-asset="a5" alt="" aria-hidden="true" /></span><span class="wallet-txt">Coinbase Wallet</span></button>
         <button type="button" class="wallet-opt" data-tw="trust" aria-pressed="false"><span class="wallet-markwrap"><img class="wallet-mark wallet-mark--trust" data-asset="a6" alt="" aria-hidden="true" /></span><span class="wallet-txt">Trust Wallet</span></button>
+  <div class="tw-label">Or continue with email</div>
+        <button type="button" class="wallet-opt" data-tw="email" aria-pressed="false"><span class="wallet-txt">Email me a sign-in code</span></button>
       </div>
   <div class="email-row" id="email-row">
         <input id="live-tw-email" type="email" autocomplete="email" placeholder="Email for the ThirdWeb code" aria-label="Email for the ThirdWeb in-app wallet code" />
         <button type="button" class="btn btn-validate" id="send-code-btn" style="flex:0 1 auto;font-size:13px;padding:10px 13px">Send code</button>
         <input id="live-tw-code" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="Code from email" aria-label="Verification code from email" />
       </div>
+  <p class="tw-powered">Powered by <b>thirdweb</b> · MAP™️ Secure Connect</p>
   <div class="actions" id="live-connect-actions" hidden><button type="button" class="btn btn-call" id="connect-btn">Connect</button></div>
 </div>
 <div class="kv">
@@ -977,7 +983,31 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
         <span class="hash" id="result-hash"></span><br />
         <span id="result-link-wrap"></span><span id="result-note"></span>
       </div>
-    </div><div class="console" id="console" role="log" aria-live="polite" aria-label="Terminal output"></div><div class="bounty" id="bounty-panel" aria-label="Bug bounty test operation">
+    </div>
+      <div class="exec-panel" id="exec-panel" aria-label="Swap and Cash Out on collateral">
+        <div class="actions" role="group" aria-label="Execution">
+          <button type="button" class="btn btn-call" id="exec-swap-btn" aria-pressed="true">Swap</button>
+          <button type="button" class="btn btn-ghost" id="exec-cashout-btn" aria-pressed="false">Cash Out</button>
+        </div>
+        <div class="form">
+          <div class="field"><label for="exec-amount">AMOUNT · MUSDV</label>
+            <span class="amt-wrap"><input id="exec-amount" type="number" inputmode="decimal" min="0" step="any" placeholder="0.00" /></span></div>
+          <div class="field" id="exec-asset-field"><label for="exec-asset">RECEIVE</label>
+            <select id="exec-asset"><option value="BNB" selected>BNB</option><option value="ETH">ETH</option><option value="USDC">USDC</option><option value="MUSD">MUSD</option></select></div>
+          <div class="field wide" id="exec-dest-field" hidden><label for="exec-dest">DESTINATION ACCOUNT</label>
+            <input id="exec-dest" type="password" autocomplete="off" placeholder="Cross River checking · ••••" /></div>
+          <div class="field wide" id="exec-wallet-field" hidden><label for="exec-wallet">SETTLEMENT WALLET</label>
+            <input id="exec-wallet" type="text" autocomplete="off" placeholder="0x… destination address" /></div>
+        </div>
+        <div class="kv">
+          <div class="cell"><span class="k">QUOTE</span><span class="v" id="exec-quote">—</span></div>
+          <div class="cell"><span class="k">BALANCE</span><span class="v" id="exec-balance">—</span></div>
+          <div class="cell"><span class="k">COLLATERAL</span><span class="v">CBB3 · held weight</span></div>
+        </div>
+        <div class="actions"><button type="button" class="btn btn-call" id="exec-btn">Swap</button></div>
+        <p id="exec-status" class="wmeta" role="status" aria-live="polite"></p>
+      </div>
+</div><div class="console" id="console" role="log" aria-live="polite" aria-label="Terminal output"></div><div class="bounty" id="bounty-panel" aria-label="Bug bounty test operation">
       <div class="panel-head">
         <p class="panel-title"><b class="gold">BUG BOUNTY TEST OPERATION</b> — THE FULL TEST × 100 APPLICANTS · PUBLIC</p>
         <span class="spacer"></span>
@@ -1327,7 +1357,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   <p class="tw-powered">Powered by <b>thirdweb</b> · MAP™️ Secure Connect</p>
 </div>
 
-<script src="assets/thirdweb-hook.js?v=20261221d"></script>
+<script src="assets/thirdweb-hook.js?v=20261221e"></script>
 <script>
 (function(){
   "use strict";
@@ -2826,7 +2856,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   });
 })();
 </script>
-<script src="assets/sdk-1.js?v=20261221d"></script><script src="assets/sdk-2.js?v=20261221d"></script><script src="assets/sdk-3.js?v=20261221d"></script><script src="assets/sdk-4.js?v=20261221d"></script><script src="assets/sdk-5.js?v=20261221d"></script><script>(function(){var b=window.__SDK.join("");var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var code=new TextDecoder().decode(bytes);(0,eval)(code);})();</script>
+<script src="assets/sdk-1.js?v=20261221e"></script><script src="assets/sdk-2.js?v=20261221e"></script><script src="assets/sdk-3.js?v=20261221e"></script><script src="assets/sdk-4.js?v=20261221e"></script><script src="assets/sdk-5.js?v=20261221e"></script><script>(function(){var b=window.__SDK.join("");var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var code=new TextDecoder().decode(bytes);(0,eval)(code);})();</script>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -3413,5 +3443,110 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   render();
 })();
 </script>
-<script>(function(){document.querySelectorAll("[data-asset]").forEach(function(el){var u=(window.__A||{})[el.getAttribute("data-asset")];if(!u)return;if(el.tagName==="LINK")el.href=u;else el.src=u;});})();</script><style id="dark-ground-final">html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,section,.wrap{background:#050505 !important;color-scheme:dark}:root{--bg:#050505;--page:#050505}</style></body>
+<script>(function(){document.querySelectorAll("[data-asset]").forEach(function(el){var u=(window.__A||{})[el.getAttribute("data-asset")];if(!u)return;if(el.tagName==="LINK")el.href=u;else el.src=u;});
+  /* ---------- Swap / Cash Out on collateral (call on execution) ---------- */
+  var execMode='swap';
+  function execQuote(){
+    var a=parseFloat(($('exec-amount').value||'').trim());
+    var q=$('exec-quote');
+    if(!(a>0)){ q.textContent='—'; return; }
+    q.textContent=execMode==='swap'
+      ? num.format(a)+' MUSDV → '+$('exec-asset').value+' · $1.00 mark · minimum above 0'
+      : num.format(a)+' MUSDV → $'+num.format(a)+' · Cross River checking';
+  }
+  function execBalance(){
+    var el=$('exec-balance');
+    if(!connected||!account){ el.textContent='— connect'; return; }
+    var chainSel=$('chain').value;
+    var addr=(TOKEN_BY_CHAIN[chainSel]&&TOKEN_BY_CHAIN[chainSel].MUSDV)||TOKEN_ADDR.MUSDV;
+    var data='0x70a08231'+account.slice(2).toLowerCase().padStart(64,'0');
+    rpcCall(chainSel,'eth_call',[{to:addr,data:data},'latest']).then(function(h){
+      return tokenDecimals(chainSel,addr).then(function(dec){
+        var v=Number(BigInt(h))/Math.pow(10,dec);
+        el.textContent=num.format(v)+' MUSDV · '+chainSel;
+      });
+    }).catch(function(){ el.textContent='read failed — not zero'; });
+  }
+  function setExecMode(m){
+    execMode=m;
+    $('exec-swap-btn').setAttribute('aria-pressed',m==='swap'?'true':'false');
+    $('exec-cashout-btn').setAttribute('aria-pressed',m==='cashout'?'true':'false');
+    $('exec-swap-btn').className='btn '+(m==='swap'?'btn-call':'btn-ghost');
+    $('exec-cashout-btn').className='btn '+(m==='cashout'?'btn-call':'btn-ghost');
+    $('exec-asset-field').hidden=m!=='swap';
+    $('exec-dest-field').hidden=m!=='cashout';
+    $('exec-wallet-field').hidden=m!=='cashout';
+    $('exec-btn').textContent=m==='swap'?'Swap':'Cash Out';
+    execQuote(); execBalance();
+  }
+  $('exec-swap-btn').addEventListener('click',function(){ setExecMode('swap'); });
+  $('exec-cashout-btn').addEventListener('click',function(){ setExecMode('cashout'); });
+  $('exec-amount').addEventListener('input',execQuote);
+  $('exec-asset').addEventListener('change',execQuote);
+  $('chain').addEventListener('change',execBalance);
+  window.addEventListener('tw5-ready',execBalance);
+  function setExecStatus(t){ var el=$('exec-status'); if(el)el.textContent=t; }
+  $('exec-btn').addEventListener('click',function(){
+    if(busy)return;
+    var amountStr=($('exec-amount').value||'').trim();
+    var amount=parseFloat(amountStr);
+    if(!(amount>0)){ add('WARN','Enter an amount above 0.','warn-t'); $('exec-amount').focus(); return; }
+    if(pending){ add('WARN','Call '+pending.id+' is pending — one call at a time.','warn-t'); return; }
+    var chainSel=$('chain').value;
+    var tokenAddr=(TOKEN_BY_CHAIN[chainSel]&&TOKEN_BY_CHAIN[chainSel].MUSDV)||'';
+    if(!tokenAddr){ setExecStatus('This route is not open yet on '+chainSel+'. Nothing was submitted, no signature requested.'); return; }
+    var dest='', masked='';
+    if(execMode==='cashout'){
+      var acct=($('exec-dest').value||'').trim();
+      dest=($('exec-wallet').value||'').trim();
+      if(acct.length<4){ add('WARN','Enter the destination account.','warn-t'); $('exec-dest').focus(); return; }
+      masked='••••'+acct.slice(-4); $('exec-dest').value='';
+      if(!/^0x[0-9a-fA-F]{40}$/.test(dest)){ add('WARN','Enter the settlement wallet as a full 0x… address.','warn-t'); $('exec-wallet').focus(); return; }
+    }
+    busy=true; renderWallet();
+    connectWallet().then(function(ok){
+      if(!ok||!connected){ busy=false; renderWallet(); return; }
+      execBalance();
+      if(execMode==='swap'){
+        /* Execute leg sources a fresh signed call through the Engine
+           club key (Dec 20 route verification); endpoint not deployed,
+           so gate plainly before any signature. Proven direct call
+           (Cash Out / Call transaction) is never gated. */
+        busy=false; renderWallet();
+        setExecStatus('Swap execute route is not open yet. Nothing was submitted, no signature requested. Quote stands at the $1.00 mark on CBB3 collateral.');
+        add('WARN','Swap · '+num.format(amount)+' MUSDV → '+$('exec-asset').value+' · execute route not open yet — nothing submitted.','warn-t');
+        return;
+      }
+      callSeq++;
+      var c={id:'CALL-'+('00'+callSeq).slice(-3),amount:num.format(amount),token:'MUSDV',tokenAddr:tokenAddr,chain:chainSel,dest:dest,purpose:'Cash Out · Cross River checking '+masked,wallet:account,time:new Date().toLocaleString('en-US',{hour12:false}),hash:null,sig:null};
+      add('CALL',c.id+' · Cash Out · '+c.amount+' MUSDV · '+c.chain+' → '+masked);
+      return signMessage(callMemo(c)).then(function(sig){
+        c.sig=sig; lastSig=sig; calls.push(c); pending=c;
+        add('SIGN','Approved ✓ — '+c.id,'pass');
+        setAutoStatus(c.id+' · Approved · transfer');
+        setExecStatus(c.id+' · Approved · transfer');
+        renderLedger();
+        return tokenDecimals(c.chain,c.tokenAddr).then(function(dec){
+          return sendTransfer(c,amountUnits(amountStr,dec));
+        }).then(function(hash){
+          c.hash=hash;
+          add('EXEC','Transfer sent · '+hash,'pass');
+          setExecStatus(c.id+' · Performed · '+hash);
+          return waitReceipt(c.chain,hash);
+        }).then(function(rc){
+          pending=null; busy=false;
+          if(rc&&rc.status==='0x1'){ add('EXEC','Performed ✓ — '+c.id+' · '+c.hash,'pass'); }
+          else { add('EXEC','Sent — receipt pending · '+c.id,'warn-t'); }
+          renderLedger(); execBalance();
+        });
+      }).catch(function(err){
+        pending=null; busy=false;
+        add('WARN','Cash Out not completed: '+((err&&err.message)||'request failed'),'warn-t');
+        setExecStatus('Not completed — nothing recorded as performed.');
+        renderLedger();
+      });
+    }).catch(function(err){ busy=false; renderWallet(); add('WARN','Not completed: '+((err&&err.message)||'wallet request failed'),'warn-t'); });
+  });
+  setExecMode('swap');
+})();</script><style id="dark-ground-final">html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,section,.wrap{background:#050505 !important;color-scheme:dark}:root{--bg:#050505;--page:#050505}</style></body>
 </html>
