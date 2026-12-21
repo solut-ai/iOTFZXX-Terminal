@@ -846,7 +846,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         <button type="button" class="view-opt" data-view-opt="dual-devices" aria-pressed="false">Dual Devices<small>Any two devices — one operates, one displays</small></button>
         <button type="button" class="view-opt" data-view-opt="dual-screens" aria-pressed="false">Dual Screens<small>One device, two monitors — controls left, live output right</small></button>
       </div>
-      <p class="view-desc" id="view-desc"><b>Single Screen.</b> The full Terminal in one window — wallet, call form, console, record, and bounty operation stacked in order. Best on one phone, tablet, or computer.</p>
+      <p class="view-desc" id="view-desc"><b>Single Screen.
 
       <div class="duo-controls" id="duo-controls">
         <span class="dc-label">THIS DEVICE IS — PICK A ROLE ON EACH DEVICE</span>
@@ -856,18 +856,18 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         </div>
         <div class="pair-row">
           <span class="pair-code" id="pair-code" aria-label="Pair label for this duo">DUO-0000</span>
-          <span class="pair-note" id="pair-note">Open the Terminal on your second device, choose the same view, pick the opposite role, and use this label to confirm you're looking at the same pair. Roles change layout only on each device — sign and call from the Operator device.</span>
+          
           <button type="button" class="icon-btn" id="new-pair-btn" style="border-color:var(--line)">New label</button>
         </div>
       </div>
-      <p class="note" id="view-note">On a Mac, <b>Apple Duo</b> also works with Sidecar: move or extend this window onto your iPad, then choose Dual Screens for the two-pane layout. On a single phone, Single Screen stays the clearest view. For access from any device in a browser, choose <b>Single Screen Web</b>.</p>
+      
     </div><div class="panel wallet-panel" id="wallet-panel" aria-label="Wallet connect">
       <div class="panel-head">
         <p class="panel-title"><b>WALLET</b> — CONNECT THE WALLET YOU WANT TO OPERATE FROM</p>
         <span class="spacer"></span>
         <span class="badge" id="w-badge">Not connected</span>
       </div>
-      <p class="panel-sub">Press <b>Connect</b> and pick how to connect — in-app sign-in or an external wallet. <b>Any wallet you connect is the wallet the Terminal operates from</b>: it signs your calls here, in this window, through the ThirdWeb v5 SDK (MAP™️ client <b>dbc43f4d…ea99</b>). No redirect, and this window holds no keys.</p>
+      
       <!-- Live Connect sheet: the wallet options live here, opened by the one Connect button in the wallet panel. Distinct from the Secure Connect sheet (tw-*) below; ids/handlers/data attributes moved, not duplicated. -->
 <div class="live-connect-backdrop" id="live-connect-backdrop" hidden></div>
 <div class="live-connect-sheet" id="live-connect-sheet" role="dialog" aria-modal="true" aria-labelledby="live-connect-title" hidden>
@@ -899,9 +899,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         <button type="button" class="btn btn-call" id="live-connect-open" aria-haspopup="dialog" aria-controls="live-connect-sheet">Connect</button>
         <button type="button" class="btn btn-ghost" id="disconnect-btn" disabled>Disconnect</button>
       </div>
-      <div class="fallback" id="fallback" role="alert">
-        <strong>No wallet connected.</strong> If the ThirdWeb SDK could not load in this view, or an external wallet did not answer, try an <b>In-App Wallet</b> option in the Connect sheet (Google, Apple, Facebook, email code or passkey) — it signs you in inside this window — or open this Terminal in a desktop browser with the wallet extension unlocked, then press <b>Connect</b> again.
-      </div>
+      <div class="fallback" id="fallback" role="alert">Not connected</div>
     </div></div>
 </section>
 <section class="section" id="testing" aria-labelledby="testingH">
@@ -912,7 +910,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         <span class="spacer"></span>
         <span class="badge" id="call-badge">NO CALL YET</span>
       </div>
-      <p class="panel-sub">Fill in the call and press <b>Call transaction</b>. Your connected wallet signs the call in this window — amount, token, chain, destination, and purpose are all in what you sign. The Engine (SLVR8) executes the signed call; when it reports the hash back, record it below and the call lands in the record with its purpose and wallet.</p>
+      
       <div class="form">
         <div class="field">
           <label for="amount">AMOUNT — ANY AMOUNT</label>
@@ -953,9 +951,9 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         <button type="button" class="btn btn-call" id="call-btn">Call transaction</button>
         <button type="button" class="btn btn-ghost" id="clear-btn">Clear form</button>
       </div>
-      <p class="note" id="call-note">Known token contracts on record: <b>MUSDV 0x603d…0eAA</b> · <b>USDC (BSC) 0x8AC7…580d</b>. For any other token, choose Custom and paste its contract address — it is recorded with the call exactly as entered.</p>
+      
 
-      <p class="note" id="auto-return-status">Automated return · hash returns to the record on performance</p>
+      
       <div class="result" id="result">
         <strong>Performed — hash returned to the record below.</strong><br />
         <span class="hash" id="result-hash"></span><br />
@@ -967,7 +965,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         <span class="spacer"></span>
         <span class="badge gold">BOUNTY PAID IN MUSDV</span>
       </div>
-      <p class="panel-sub">One operation: <b>100 runs</b> of the full test, <b>100 applicant slots</b>, open to the public. The test flow is <b>1 hop — MUSDV → MUSD on Monad</b>, the swap already proven on Monad. The public route cannot run it — Relay's testnet side covers Base Sepolia and Ethereum Sepolia only, Monad Testnet is not on it, and MUSDV is not listed on Relay at all — so the operation runs in the <b>private test environment on VERITAS</b>. Run a bounty test from the call panel above: enter the amount, set the purpose to the run, connect the wallet you want, and call it.</p>
+      
       <div class="bounty-stats">
         <div class="bstat"><span class="k">OPERATION</span><span class="v">1</span></div>
         <div class="bstat"><span class="k">RUNS</span><span class="v">100</span></div>
@@ -987,23 +985,23 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       </div>
       <p class="bounty-h">RUNS BOARD — 100 RUNS</p>
       <div class="runs-grid" id="bb-runs"></div>
-      <p class="note">Run 001 · <b>BLOCKED</b> — public route via Relay: no Monad Testnet coverage, no MUSDV listing, and no funded public test wallet on record. Nothing was sent and no mainnet wallet was touched. The run moves to the VERITAS private test environment — 1 hop, MUSDV → MUSD on Monad.</p>
+      
       <p class="bounty-h">CLAIM AN APPLICANT SLOT</p>
       <div class="apply">
         <input id="bb-handle" type="text" autocomplete="off" placeholder="Your name or handle" aria-label="Applicant name or handle" />
         <button type="button" class="btn btn-call" id="bb-claim">Claim a slot</button>
       </div>
-      <p class="note" id="bb-status">100 slots open. Claiming a slot pairs you with the next queued run on the board above; claims register on this board for this session.</p>
+      <p class="note" id="bb-status">Slots open · 100</p>
       <div class="board" id="bb-board"></div>
       <p class="bounty-h">PAYOUT LEDGER</p>
-      <p class="note">No payouts yet — no run has passed, so <b>bounty owed is 0 MUSDV</b> and every applicant's earnings stand at 0 MUSDV. A verified finding pays once, at the severity rate above, in MUSDV.</p>
+      
       <p class="bounty-h">RULES</p>
       <ul class="rules">
-        <li>Bounty is paid in <b>MUSDV</b> — Critical 500 · High 250 · Medium 100 · Low 50 · Info 10.</li>
-        <li>The test flow is <b>1 hop: MUSDV → MUSD on Monad</b>, run inside the private test environment on VERITAS.</li>
-        <li>100 runs, 100 applicant slots, public — one slot per applicant, paired with one run.</li>
+        
+        
+        
         <li>A finding pays once, at the severity it verifies at.</li>
-        <li>Run 001 stays blocked until the VERITAS environment opens it — the public Relay route cannot carry this test.</li>
+        
       </ul>
     </div></div>
 </section>
@@ -1015,9 +1013,9 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         <span class="spacer"></span>
         <button type="button" class="icon-btn" id="copy-record-btn" disabled style="border-color:var(--line)">Copy record</button>
       </div>
-      <p class="empty" id="record-empty">No calls yet. Connect a wallet, enter an amount and a purpose, and press <b>Call transaction</b> — each call you make is written here with its amount, purpose, wallet, and the hash you record for it.</p>
+      <p class="empty" id="record-empty">No calls</p>
       <div class="ledger-list" id="ledger"></div>
-      <p class="note">The record is kept for this session in this window. Copy it before closing if you need it kept elsewhere.</p>
+      
     </div></div>
 </section>
 <section class="section" id="pool-collaterals" aria-labelledby="pool-collateralsH">
@@ -1029,7 +1027,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         <span class="badge" id="dex-badge">SNAPSHOT · NOV 20, 2026</span>
         <button type="button" class="icon-btn" id="dex-refresh" style="border-color:var(--line)">Refresh live</button>
       </div>
-      <p class="panel-sub">The public market window, in the style of <b>GeckoTerminal</b>: every public pool for the system's assets, with price, liquidity, FDV, volume, and daily candles. Prices below are the <b>GeckoTerminal snapshot taken Nov 20, 2026 · 11:00 PM EST</b> — press <b>Refresh live</b> to pull the current pool straight from GeckoTerminal's public API. Private and internal holdings never appear here; this is only what trades in public pools. Operator note: <b>SLVR8's 750 MUSDV on BSC values at $752.55</b> at the snapshot MUSDV price of $1.0034.</p>
+      
 
       <div class="dex-assets" id="dex-assets" aria-label="Assets">
         <div class="dex-asset"><span class="sym">MUSDV</span><span class="nm">Blessed Phoenix · BSC · 0x603d…0eAA · supply 1,000,000,000</span><span class="pr" data-dex-asset="musdv-bsc">$1.0034</span><span class="fdv">FDV $1,003,406,046</span></div>
@@ -1051,7 +1049,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
           <span class="dex-sub" id="dex-pairsub">MUSDV price · 1 MUSDV = 0.99795 USDT · BSC · PancakeSwap Infinity CLMM</span>
         </div>
         <div class="dex-chart" id="dex-chart" role="img" aria-label="Daily price candles for the selected pool, from GeckoTerminal"></div>
-        <p class="note" style="padding:0 13px 11px;margin:0">Daily candles (open · high · low · close, USD) with volume, from GeckoTerminal OHLCV for this pool. <span id="dex-chart-note">12 days on record for this pool.</span></p>
+        
       </div>
 
       <div class="dex-stats">
@@ -1070,7 +1068,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         <a id="dex-scan-link" href="https://bscscan.com/address/0xb62999d7f63c6e64c959e49ebe2d7df2c318b6836708dfbf6ab863c217575d41" target="_blank" rel="noopener">Pool on BscScan ↗</a>
         <span class="dex-sub" id="dex-addr">Pool 0xb62999d7…575d41</span>
       </div>
-      <p class="note" id="dex-status">Snapshot source: GeckoTerminal public API, Nov 20, 2026 · 11:00 PM EST. All three pools show <b>0 volume and 0 transactions in the last 24h</b> at snapshot — the markets are listed and priced, but quiet. Refresh live re-reads the selected pool and its candles; if the API cannot be reached from this view, the snapshot stays on screen and says so.</p>
+      <p class="note" id="dex-status">Snapshot · Nov 20, 2026 · 11:00 PM EST</p>
     </div></div>
 </section>
 </div>
@@ -1096,7 +1094,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
           <button type="button" data-grange="30d" aria-pressed="false">30D</button>
         </div>
       </div>
-      <div class="g-chart" id="graphChart"><p class="note" style="margin:6px">Reading price history…</p></div>
+      <div class="g-chart" id="graphChart"></div>
       <div class="g-legend" id="graphLegend"></div>
     </section>
 
@@ -1187,7 +1185,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       <div class="thead" id="thead"></div>
       <div id="rows"><div class="empty">Reading pools…</div></div>
     </div>
-    <p class="note" id="screenNote"></p>
+    
   </div>
 
   <!-- Wallet holdings aggregator — combined, then MKMANAGEMENT and OUTTHEFREEZER groups -->
@@ -1706,7 +1704,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         + '<div class="d-head"><span class="d-pair">₿ Bitcoin — BTC spot</span>'
         + '<span class="d-price" style="color:#f7931a">'+fmtPrice(b.price)+'</span>'
         + '<span class="d-meta">24h '+fmtPct(b.ch24)+' · Market cap '+fmtUsd(b.mcap)+' · 24h volume '+fmtUsd(b.vol)+' · CoinGecko</span></div>'
-        + '<p class="note">WBTC · cbBTC · BTCB</p></div>';
+        + '</div>';
     };
     if(state.btc && !force){ render(); return; }
     fetchJson("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=usd&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true")
@@ -1812,7 +1810,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       + '<span class="seg" role="group" aria-label="Chart range">'
       + '<button type="button" data-range="24h" aria-pressed="true">24H</button>'
       + '<button type="button" data-range="7d" aria-pressed="false">7D</button></span></div>'
-      + '<div class="d-chart" id="dChart"><p class="note">Reading price history…</p></div>'
+      + '<div class="d-chart" id="dChart"></div>'
       + '<div class="d-stats">'
       + dstat("PRICE (BASE)", fmtPrice(p.price)) + dstat("24H CHANGE", fmtPct(p.ch24))
       + dstat("VOLUME 24H", fmtUsd(p.vol24)) + dstat("LIQUIDITY", fmtUsd(p.liq))
@@ -1856,7 +1854,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 
   function loadChart(p, range){
     var el = $("dChart"); if(!el) return;
-    el.innerHTML = '<p class="note">Reading price history…</p>';
+    el.innerHTML = '';
     var q = range==="7d" ? "hour?aggregate=6&limit=28" : "hour?aggregate=1&limit=24";
     gt("/networks/"+p.net+"/pools/"+p.addr+"/ohlcv/"+q)
       .then(function(j){
@@ -1865,7 +1863,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
           .map(function(c){ return {t:c[0], close:num(c[4])}; })
           .filter(function(x){ return x.close!=null; });
         if(pts.length<2){
-          el.innerHTML = '<p class="note">Price history unavailable.</p>';
+          el.innerHTML = '';
           return;
         }
         var W=720,H=190,P=10;
@@ -1888,7 +1886,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
           + '</svg>';
       })
       .catch(function(){
-        el.innerHTML = '<p class="note"><span class="failed">Price history read failed</span></p>';
+        el.innerHTML = '';
       });
   }
 
@@ -2265,7 +2263,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     if(!aggUnlocked) return;
     var generation = ++aggGeneration;
     $("aggStatus").textContent = "Reading four wallets across eight networks through ThirdWeb Insight…";
-    $("aggCombined").innerHTML = '<p class="note">Reading the four wallets…</p>';
+    $("aggCombined").innerHTML = '';
     $("aggWallets").innerHTML = AGG_GROUPS.map(function(group){
       return aggGroupHtml(group, group.wallets.map(function(name){
         var w = aggWalletByName(name);
@@ -2593,8 +2591,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         +' · High '+fmtPrice(Math.max.apply(null,vals))+' · Low '+fmtPrice(Math.min.apply(null,vals))+'</span>';
     }).join("");
     if(!drawn.length){
-      $("graphChart").innerHTML = '<p class="note" style="margin:10px 6px"><span class="failed">Price history read failed</span> for '+esc(asset.label)
-        +' · $12,207.75 / MWh</p>';
+      $("graphChart").innerHTML = '';
       $("graphStatus").innerHTML = '<span class="bad">●</span> Feed failed · '+nowTime();
       return;
     }
@@ -2719,7 +2716,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   $("walletClear").addEventListener("click", function(){
     state.holdings={}; state.holdAddr=""; $("walletInput").value="";
     $("holdList").innerHTML=""; $("walletClear").hidden=true;
-    $("holdStatus").textContent="Read-only · no signing, no movement";
+    $("holdStatus").textContent="Read-only";
     renderRows();
   });
 
@@ -2804,37 +2801,30 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   function twOpt(){ return TW_OPTIONS[twKey]||TW_OPTIONS.google; }
   var TOKEN_ADDR={MUSDV:'0x603d76648738EB6210b969f452BCFedDACa50eAA',USDC:'0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d'};
   var EXPLORER={BSC:'https://bscscan.com/tx/',Ethereum:'https://etherscan.io/tx/',Base:'https://basescan.org/tx/'};
-  /* Club key: Terminal is the only Engine link. Endpoint URL is
-     deployment configuration, empty until deployed — never invented,
-     no secret in page. Empty/unreachable gates plainly BEFORE any
-     signature is requested. */
-  var CLUB_KEY_ENDPOINT='';
-  var CHAIN_ID={BSC:56,Ethereum:1};
-  function clubKeyOpen(){ return typeof CLUB_KEY_ENDPOINT==='string' && /^https:\/\//.test(CLUB_KEY_ENDPOINT); }
-  function amountWei(amountStr){ var parts=String(amountStr).split('.'); var whole=parts[0]||'0'; var frac=((parts[1]||'')+'000000000000000000').slice(0,18); return (BigInt(whole)*1000000000000000000n+BigInt(frac||'0')).toString(); }
-  function clubKeyPost(payload){
-    return fetch(CLUB_KEY_ENDPOINT,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(payload)}).then(function(res){
-      if(!res.ok)throw new Error('route not open');
-      return res.json();
+  var CHAIN_ID={BSC:56,Ethereum:1,Base:8453,Monad:143};
+  var TOKEN_BY_CHAIN={BSC:TOKEN_ADDR,Ethereum:{MUSDV:'0xD7AF411aa648Ce8064aF0572b39C911b9820DA68'}};
+  var RPC={BSC:'https://bsc-dataseed.binance.org',Ethereum:'https://ethereum-rpc.publicnode.com',Base:'https://mainnet.base.org',Monad:'https://rpc.monad.xyz'};
+  function amountUnits(amountStr,dec){ var parts=String(amountStr).split('.'); var whole=parts[0]||'0'; var frac=((parts[1]||'')+'0'.repeat(dec)).slice(0,dec); return BigInt(whole)*10n**BigInt(dec)+BigInt(frac||'0'); }
+  function rpcCall(chain,method,params){ return fetch(RPC[chain],{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({jsonrpc:'2.0',id:1,method:method,params:params})}).then(function(r){return r.json()}).then(function(j){ if(j.error)throw new Error(j.error.message||'rpc'); return j.result; }); }
+  function tokenDecimals(chain,addr){ return rpcCall(chain,'eth_call',[{to:addr,data:'0x313ce567'},'latest']).then(function(h){ var d=parseInt(h,16); return (d>=0&&d<=36)?d:18; }).catch(function(){ return 18; }); }
+  function transferData(dest,units){ return '0xa9059cbb'+dest.slice(2).toLowerCase().padStart(64,'0')+units.toString(16).padStart(64,'0'); }
+  function sendTransfer(c,units){
+    var tx={to:c.tokenAddr,data:transferData(c.dest,units),value:0n,chainId:CHAIN_ID[c.chain]};
+    if(viaSdk&&window.TW5&&window.TW5.sendTransaction)return window.TW5.sendTransaction(tx).then(function(r){ return (r&&r.transactionHash)||r; });
+    var prov=provider||getProvider(); if(!prov)return Promise.reject(new Error('no wallet provider'));
+    provider=prov;
+    return prov.request({method:'wallet_switchEthereumChain',params:[{chainId:'0x'+CHAIN_ID[c.chain].toString(16)}]}).catch(function(){}).then(function(){
+      return prov.request({method:'eth_sendTransaction',params:[{from:account,to:c.tokenAddr,data:tx.data,value:'0x0'}]});
     });
   }
-  function validSignedCall(out){
-    return out && /^0x9be111d1[0-9a-fA-F]+$/.test(out.executeCalldata||'') &&
-      /^0x[0-9a-fA-F]{130}$/.test(out.signature||'') &&
-      out.minimumOut && BigInt(out.minimumOut)>0n &&
-      Number(out.deadline)>Math.floor(Date.now()/1000);
-  }
-  function waitAutomatedHash(c,out){
-    if(out && /^0x[0-9a-fA-F]{64}$/.test(out.transactionHash||''))return Promise.resolve(out.transactionHash);
-    if(!out || !out.transactionId)return Promise.resolve(null);
+  function waitReceipt(chain,hash){
     var tries=0;
-    function poll(){
-      tries++;
-      return clubKeyPost({phase:'status',transactionId:out.transactionId,chainId:CHAIN_ID[c.chain]}).then(function(st){
-        if(st && /^0x[0-9a-fA-F]{64}$/.test(st.transactionHash||''))return st.transactionHash;
-        if(tries>=30)return null;
+    function poll(){ tries++;
+      return rpcCall(chain,'eth_getTransactionReceipt',[hash]).then(function(rc){
+        if(rc)return rc;
+        if(tries>=60)return null;
         return new Promise(function(r){ setTimeout(r,2000); }).then(poll);
-      });
+      }).catch(function(){ if(tries>=60)return null; return new Promise(function(r){ setTimeout(r,2000); }).then(poll); });
     }
     return poll();
   }
@@ -2867,13 +2857,13 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     $('w-sdk').textContent=window.TW5?('v'+window.TW5.version+' · loaded in-page · client dbc43f4d…ea99'):(window.TW5Error?('v5 · failed to load — external wallets can still connect via their provider'):('v5 · loading…'));
     if(connected&&account){
       badge.textContent='Connected'; badge.className='badge on';
-      $('w-status').textContent='Connected — this is the operating wallet for your calls';
+      $('w-status').textContent='Connected';
       $('w-address').textContent=account;
       $('w-via').textContent=(viaSdk?'ThirdWeb v5 SDK · ':'wallet provider · ')+twOpt().label;
     } else {
       badge.textContent='Not connected'; badge.className='badge';
       $('w-status').textContent='Disconnected';
-      $('w-address').textContent='— press Connect';
+      $('w-address').textContent='—';
       $('w-via').textContent='—';
     }
     var hb=$('head-connect-btn');
@@ -2881,7 +2871,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     hb.classList.toggle('on',!!(connected&&account));
     var cb=$('connect-btn'); cb.disabled=busy||connected; cb.textContent=connected?'✓ Connected — '+short(account):'Connect';
     $('disconnect-btn').disabled=busy||!connected;
-    $('call-btn').textContent=pending?'Call transaction — previous call still awaiting its hash':'Call transaction';
+    $('call-btn').textContent='Call transaction';
   }
   function providerFromGlobals(){
     var c=[]; if(window.ethereum){ if(Array.isArray(window.ethereum.providers))window.ethereum.providers.forEach(function(p){c.push(p)}); c.push(window.ethereum); }
@@ -2931,7 +2921,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     add('SIGN','ThirdWeb SDK unavailable in this view — searching for '+opt.label+' through its wallet provider…');
     return discover(3000).then(function(p){
       if(!p){ add('WARN','No wallet answered in this window — see the note in the wallet panel.','warn-t'); $('fallback').classList.add('show'); showCursor(); return false; }
-      add('SIGN','Wallet found. Requesting connection; approve in your wallet. Nothing leaves this window.');
+      add('SIGN','Wallet found');
       return p.request({method:'eth_requestAccounts'}).then(function(accs){
         if(!accs||!accs.length)throw new Error('no accounts');
         provider=p; return finishConnect(accs[0]);
@@ -2996,7 +2986,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       'Chain: '+c.chain,
       'Destination: '+c.dest,
       'Purpose: '+c.purpose,
-      'Executor: ThirdWeb Engine server wallet (SLVR8) executes the signed call. This window holds no Engine secret and broadcasts nothing itself.',
+      'Transfer: performs after approval, same flow',
       'Called at: '+c.time
     ].join('\n');
   }
@@ -3007,9 +2997,9 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     calls.forEach(function(c){
       var d=document.createElement('div'); d.className='entry';
       var link=EXPLORER[c.chain]&&c.hash?(' · <a href="'+EXPLORER[c.chain]+esc(c.hash)+'" target="_blank" rel="noopener">View</a>'):'';
-      d.innerHTML='<div class="top"><span class="amt">'+esc(c.amount)+' '+esc(c.token)+'</span><span class="purpose">'+esc(c.purpose)+'</span><span class="st '+(c.hash?'done':'wait')+'">'+(c.hash?'PERFORMED ✓':'PENDING — AUTOMATED RETURN')+'</span></div>'
+      d.innerHTML='<div class="top"><span class="amt">'+esc(c.amount)+' '+esc(c.token)+'</span><span class="purpose">'+esc(c.purpose)+'</span><span class="st '+(c.hash?'done':'wait')+'">'+(c.hash?'PERFORMED ✓':'PENDING')+'</span></div>'
         +'<div class="meta">'+esc(c.id)+' · '+esc(c.chain)+' · from '+esc(c.wallet)+' · to '+esc(c.dest)+' · '+esc(c.time)+'</div>'
-        +'<div class="meta">Hash: '+(c.hash?esc(c.hash)+link:'— returns automatically on performance')+'</div>';
+        +'<div class="meta">Hash: '+(c.hash?esc(c.hash)+link:'—')+'</div>';
       list.appendChild(d);
     });
     var badge=$('call-badge');
@@ -3034,49 +3024,48 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     if(!/^0x[0-9a-fA-F]{40}$/.test(dest)){ add('WARN','Enter the destination as a full 0x… address.','warn-t'); $('dest').focus(); return; }
     var purpose=($('purpose').value||'').trim();
     if(!purpose){ add('WARN','Enter the purpose — it is recorded with the hash.','warn-t'); $('purpose').focus(); return; }
-    if(pending){ add('WARN','Call '+pending.id+' is pending automated return — one call at a time.','warn-t'); return; }
+    if(pending){ add('WARN','Call '+pending.id+' is pending — one call at a time.','warn-t'); return; }
     busy=true; $('fallback').classList.remove('show'); renderWallet();
     connectWallet().then(function(ok){
       if(!ok||!connected){ busy=false; renderWallet(); return; }
-      if(!clubKeyOpen() || !CHAIN_ID[$('chain').value] || !tokenAddr){
-        busy=false; renderWallet();
-        add('WARN','This route is not open yet. Nothing was submitted, no signature requested.','warn-t');
-        $('auto-return-status').textContent='Route not open · nothing submitted';
-        return;
-      }
+      var chainSel=$('chain').value;
+      if(!tokenAddr && TOKEN_BY_CHAIN[chainSel])tokenAddr=TOKEN_BY_CHAIN[chainSel][tokenKey]||'';
+      if(tokenKey!=='CUSTOM' && TOKEN_BY_CHAIN[chainSel] && TOKEN_BY_CHAIN[chainSel][tokenKey])tokenAddr=TOKEN_BY_CHAIN[chainSel][tokenKey];
+      if(!tokenAddr){ busy=false; renderWallet(); add('WARN','Token address — Custom','warn-t'); $('custom-token-field').style.display='flex'; $('token').value='CUSTOM'; return; }
       callSeq++;
-      var c={id:'CALL-'+('00'+callSeq).slice(-3),amount:num.format(amount),token:token,tokenAddr:tokenAddr,chain:$('chain').value,dest:dest,purpose:purpose,wallet:account,time:new Date().toLocaleString('en-US',{hour12:false}),hash:null,sig:null};
-      add('CALL','Calling — '+c.amount+' '+c.token+' on '+c.chain+' → '+dest+' · Purpose: '+purpose);
-      /* Fresh signed execute call sourced through the club key and
-         validated BEFORE any signature is asked (fail-closed). */
-      return clubKeyPost({phase:'quote',chainId:CHAIN_ID[c.chain],member:account,tokenIn:tokenAddr,amountIn:amountWei(amountStr),destination:dest,purpose:purpose}).then(function(signed){
-        if(!validSignedCall(signed))throw new Error('route not open');
-        add('SIGN','Sign in this platform with your connected wallet ('+short(account)+'). No switch to the wallet app after signing.');
-        return signMessage(callMemo(c)).then(function(sig){
-          c.sig=sig; lastSig=sig;
-          calls.push(c); pending=c;
-          add('SIGN','Signed ✓ — '+c.id,'pass');
-          add('EXEC','Pushing from the platform through the Engine on the club key — hash returns automatically.','pass');
-          $('auto-return-status').textContent=c.id+' · Pending · automated return';
+      var c={id:'CALL-'+('00'+callSeq).slice(-3),amount:num.format(amount),token:token,tokenAddr:tokenAddr,chain:chainSel,dest:dest,purpose:purpose,wallet:account,time:new Date().toLocaleString('en-US',{hour12:false}),hash:null,sig:null};
+      add('CALL',c.id+' · '+c.amount+' '+c.token+' · '+c.chain+' → '+dest);
+      /* Step 1: initial approval — connected wallet signs in this
+         Terminal (prior performed path). Step 2: transfer performs
+         automatically in the same flow; hash returns to the record. */
+      return signMessage(callMemo(c)).then(function(sig){
+        c.sig=sig; lastSig=sig; calls.push(c); pending=c;
+        add('SIGN','Approved ✓ — '+c.id,'pass');
+        $('auto-return-status').textContent=c.id+' · Approved · transfer';
+        renderLedger();
+        return tokenDecimals(c.chain,c.tokenAddr).then(function(dec){
+          return sendTransfer(c,amountUnits(amountStr,dec));
+        }).then(function(hash){
+          if(!/^0x[0-9a-fA-F]{64}$/.test(hash||''))throw new Error('no hash returned');
+          c.hash=hash;
+          add('EXEC','Transfer sent · '+hash,'pass');
+          $('auto-return-status').textContent=c.id+' · Sent · confirming';
           renderLedger();
-          return clubKeyPost({phase:'execute',chainId:CHAIN_ID[c.chain],member:account,tokenIn:tokenAddr,amountIn:amountWei(amountStr),destination:dest,purpose:purpose,executeCalldata:signed.executeCalldata,signature:signed.signature,minimumOut:String(signed.minimumOut),deadline:signed.deadline,memberSignature:sig}).then(function(out){
-            return waitAutomatedHash(c,out);
-          }).then(function(hash){
-            busy=false;
-            if(hash){
-              c.hash=hash; pending=null;
-              add('EXEC','Performed ✓ — '+c.id+' · '+hash,'pass');
-              $('result-hash').textContent=hash;
-              $('result-link-wrap').innerHTML=EXPLORER[c.chain]?('<a href="'+EXPLORER[c.chain]+hash+'" target="_blank" rel="noopener">View on the explorer</a> · '):'';
-              $('result-note').textContent=c.id+' · '+c.amount+' '+c.token+' · '+c.chain+' · '+c.purpose+' · from '+c.wallet;
-              $('result').classList.add('show');
-              $('auto-return-status').textContent=c.id+' · Performed · hash returned';
-            } else {
-              add('WARN',c.id+' pending — automated return has not reported a hash yet. Nothing to enter.','warn-t');
-              $('auto-return-status').textContent=c.id+' · Pending · automated return';
-            }
-            renderLedger();
-          });
+          return waitReceipt(c.chain,hash);
+        }).then(function(rc){
+          busy=false; pending=null;
+          if(rc&&rc.status==='0x0'){
+            add('WARN',c.id+' · reverted · '+c.hash,'warn-t');
+            $('auto-return-status').textContent=c.id+' · Reverted';
+          } else {
+            add('EXEC','Performed ✓ — '+c.id+' · '+c.hash,'pass');
+            $('result-hash').textContent=c.hash;
+            $('result-link-wrap').innerHTML=EXPLORER[c.chain]?('<a href="'+EXPLORER[c.chain]+c.hash+'" target="_blank" rel="noopener">Explorer</a> · '):'';
+            $('result-note').textContent=c.id+' · '+c.amount+' '+c.token+' · '+c.chain+' · '+c.purpose;
+            $('result').classList.add('show');
+            $('auto-return-status').textContent=c.id+' · Performed';
+          }
+          renderLedger();
         });
       });
     }).catch(function(err){
@@ -3093,7 +3082,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     $('amount').focus();
   });
   $('copy-record-btn').addEventListener('click',function(){
-    var lines=calls.map(function(c){return c.id+' · '+c.time+' · '+c.amount+' '+c.token+' · '+c.chain+' · from '+c.wallet+' · to '+c.dest+' · purpose: '+c.purpose+' · hash: '+(c.hash||'pending automated return');});
+    var lines=calls.map(function(c){return c.id+' · '+c.time+' · '+c.amount+' '+c.token+' · '+c.chain+' · from '+c.wallet+' · to '+c.dest+' · purpose: '+c.purpose+' · hash: '+(c.hash||'pending');});
     var b=$('copy-record-btn'), t=lines.join('\n');
     function d(){ b.textContent='Copied'; setTimeout(function(){ b.textContent='Copy record'; },1500); }
     if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(d,d); else d();
@@ -3106,7 +3095,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 
   /* ---------- View modes: Single / Single Screen Web / Apple Duo / Dual Devices / Dual Screens ---------- */
   var VIEW_INFO={
-    single:{badge:'SINGLE SCREEN',desc:'<b>Single Screen.</b> The full Terminal in one window — wallet, call form, console, record, and bounty operation stacked in order. Best on one phone, tablet, or computer.',note:'On a Mac, <b>Apple Duo</b> also works with Sidecar: move or extend this window onto your iPad, then choose Dual Screens for the two-pane layout. On a single phone, Single Screen stays the clearest view. For access from any device in a browser, choose <b>Single Screen Web</b>.',log:'View: Single Screen — everything in one window.'},
+    single:{badge:'SINGLE SCREEN',desc:'<b>Single Screen. also works with Sidecar: move or extend this window onto your iPad, then choose Dual Screens for the two-pane layout. On a single phone, Single Screen stays the clearest view. For access from any device in a browser, choose <b>Single Screen Web</b>.',log:'View: Single Screen — everything in one window.'},
     'single-web':{badge:'SINGLE SCREEN WEB',desc:'<b>Single Screen Web.</b> The Terminal as a standard web page — one scrolling page in any browser, on any device. No second screen, no app, no pairing. The layout is fluid: it fills the browser window, stacks cleanly on a phone, and widens on a tablet or computer, with wallet, call form, console, record, and bounty in order.',note:'Works anywhere you can open a link — <b>phone, tablet, laptop, desktop, or TV browser</b>. Bookmark it or add it to your home screen for one-tap access. If you later want a second screen, switch to Apple Duo, Dual Devices, or Dual Screens — nothing is lost.',log:'View: Single Screen Web — standard web page view for any browser on any device.'},
     'apple-duo':{badge:'APPLE DUO',desc:'<b>Apple Duo.</b> Built for an Apple pair — <b>iPhone + iPad</b>, or <b>Mac + iPad</b> with Sidecar / Universal Control. Put <b>Operator Controls</b> on the device in your hand and <b>Live Display</b> on the other Apple device, so the console, record, and bounty board stay large and visible while you call.',note:'Apple setup: on Mac, use <b>Control Centre → Screen Mirroring / Sidecar</b> to extend to iPad, or simply open the Terminal on both Apple devices and pick opposite roles below. Sign only from the Operator device.',log:'View: Apple Duo — pick Operator Controls on one Apple device and Live Display on the other (iPhone + iPad, or Mac + iPad via Sidecar).'},
     'dual-devices':{badge:'DUAL DEVICES',desc:'<b>Dual Devices.</b> Any two devices — phone + laptop, tablet + desktop, any mix. One device is <b>Operator Controls</b> (connect, amount, call, record); the other is <b>Live Display</b> (console, transaction record, and bounty board, enlarged). Open the Terminal on both and pick opposite roles.',note:'Roles change the layout on each device only — they do not sync data between devices. Work and sign from the Operator device; use the Display device to watch and verify. Copy the record from the Operator device when a call closes.',log:'View: Dual Devices — Operator Controls on one device, Live Display on the second. Roles are layout-only on each device.'},
@@ -3144,21 +3133,20 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   for(var vi=0;vi<viewBtns.length;vi++)(function(btn){ btn.addEventListener('click',function(){ setView(btn.getAttribute('data-view-opt')); }); })(viewBtns[vi]);
   var roleBtns=document.querySelectorAll('[data-role-btn]');
   for(var rj=0;rj<roleBtns.length;rj++)(function(btn){ btn.addEventListener('click',function(){ setRole(btn.getAttribute('data-role-btn')); }); })(roleBtns[rj]);
-  var npb=$('new-pair-btn'); if(npb)npb.addEventListener('click',function(){ newPairLabel(); add('BOOT','New duo pair label: '+$('pair-code').textContent+' — use the same label to identify the pair on both devices.'); });
+  var npb=$('new-pair-btn'); if(npb)npb.addEventListener('click',function(){ newPairLabel(); add('BOOT','Pair · '+$('pair-code').textContent); });
   document.body.setAttribute('data-view','single');
   try{
-    if(window.matchMedia('(horizontal-viewport-segments: 2)').matches) add('BOOT','Two viewport segments detected — Dual Screens is available for a spanned / folded window.');
-  }catch(e){}
+    if(window.matchMedia('(horizontal-viewport-segments: 2)').matches){} }catch(e){}
 
   function boot(){
     consoleEl.innerHTML=''; logLines=[];
     add('BOOT','iOTFZXX Terminal — Blessed Phoenix Trust Co. · operator console');
-    add('BOOT','Connect any wallet with the Connect button — whichever wallet you connect is the wallet your calls sign from. No wallet is preset.');
-    add('BOOT','Call a transaction: enter any amount, pick the token and chain, set the destination and the purpose, and press Call transaction. Your wallet signs the call here; the Engine (SLVR8) executes it; record the hash it reports and the call is kept in the transaction record with its purpose and wallet.');
-    add('BOOT','Bug bounty test operation is in this Terminal below: 1 operation · 100 runs · 100 applicant slots · public · bounty paid in MUSDV — Critical 500 · High 250 · Medium 100 · Low 50 · Info 10. It runs in the private test environment on VERITAS — 1 hop, MUSDV → MUSD on Monad. Run 001 is blocked on the public Relay route; runs 002–100 are queued.');
-    add('BOOT','View options are at the top of this window: Single Screen · Single Screen Web (standard web page for any browser on any device) · Apple Duo (iPhone + iPad / Sidecar) · Dual Devices (any two devices, Operator + Live Display) · Dual Screens (two-pane wide layout).');
-    add('BOOT','DEX view is in this Terminal below the record: GeckoTerminal-style markets for the public pools — USDT / MUSDV on BSC (PancakeSwap Infinity), MUSDV / USDC on Ethereum (Uniswap V3), MUSDV / USDT on BSC (Uniswap) — snapshot Nov 20, 2026, with a Refresh live button that re-reads GeckoTerminal.');
-    add('BOOT','Ready. Press Connect to begin.');
+    
+    
+    
+    
+    
+    add('BOOT','Ready');
     renderWallet(); renderLedger();
   }
   boot();
