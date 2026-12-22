@@ -8,6 +8,7 @@
 <title>Blessed Phoenix Trust Co.: iOTFZXX Terminal</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script src="assets/marks-7.js?v=20261222b"></script>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Poppins:wght@500&display=swap" rel="stylesheet" />
 <style>
   :root{
@@ -644,11 +645,11 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   #live-terminal .exec-panel{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
   #live-terminal .exec-panel .kv{margin-top:10px}
 </style>
-<script src="assets/marks-1.js?v=20261222a"></script><script src="assets/marks-2.js?v=20261222a"></script><script src="assets/marks-3.js?v=20261222a"></script><script src="assets/marks-4.js?v=20261222a"></script><script src="assets/marks-5.js?v=20261222a"></script>
+<script src="assets/marks-1.js?v=20261222b"></script><script src="assets/marks-2.js?v=20261222b"></script><script src="assets/marks-3.js?v=20261222b"></script><script src="assets/marks-4.js?v=20261222b"></script><script src="assets/marks-5.js?v=20261222b"></script>
 
 </head>
 <body style="background:#050506;color-scheme:dark">
-<div id="kit-splash" role="status" aria-label="MAP™️ SE"><img data-kit="wavyMagenta" alt="" /><div class="kit-wordmark kit-splash-word">MAP<span class="kit-tm">™️</span> SE</div><p>Master Accounting Platform · Systems Edition</p><button type="button" id="kit-splash-skip">Skip</button></div>
+<div id="kit-splash" role="status" aria-label="MAP™️ SE"><img data-kit="wavyMagenta" alt="" /><script>(function(){var m=window.__KIT_MARKS||{};var i=document.querySelector("#kit-splash img");if(i&&m.wavyMagenta)i.src=m.wavyMagenta;})();</script><div class="kit-wordmark kit-splash-word">MAP<span class="kit-tm">™️</span> SE</div><p>Master Accounting Platform · Systems Edition</p><button type="button" id="kit-splash-skip">Skip</button></div>
 
 <!-- SVG filter definitions: the exact MAP™️ colorway treatments from the Logo Portfolio -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -697,7 +698,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       <button class="kit-drawer-login" id="kitDrawerLogin" type="button">Login</button>
       <button class="kit-drawer-connect" id="kitDrawerConnect" type="button">Connect</button>
     </nav>
-    <div class="shell-right"><button type="button" class="kit-head-login" id="kitHeadLogin">Login</button><button type="button" class="kit-head-connect" id="kitHeadConnect">Connect</button><span class="clock" id="clock"></span></div>
+    <nav class="kit-inline-nav" aria-label="Page sections"><a href="#management-directions">Management</a><a href="#testing">Testing</a><a href="#amended-transactions">Amended</a><a href="#pool-collaterals">Pool Collaterals</a><a href="#networks">Networks</a><a href="#sources-rules">Sources</a></nav><div class="shell-right"><button type="button" class="kit-head-login" id="kitHeadLogin">Login</button><button type="button" class="kit-head-connect" id="kitHeadConnect">Connect</button><span class="clock" id="clock"></span></div>
   </div>
 </div>
 <div class="crumb">
@@ -848,16 +849,16 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 <div class="live-connect-sheet sheet" id="live-connect-sheet" role="dialog" aria-modal="true" aria-labelledby="live-connect-title" hidden>
   <div class="sheet-head"><img class="kit-sheet-mark" data-kit="wavyMagenta" alt=""/><div><h2 class="sheet-title" id="live-connect-title">Secure Connect</h2><a class="kit-terms" href="https://outthefreezer.site/terms" target="_blank" rel="noopener">Terms and Conditions</a></div><button type="button" class="sheet-close" id="live-connect-close" aria-label="Close">×</button></div>
   <div class="sc-acct" id="sc-acct"></div>
-  <div class="sheet-section"><div class="sheet-label">In-app wallet</div><div class="authgrid"><button type="button" class="authbtn" data-tw="google" aria-pressed="false"><span class="sc-mark"><img data-sc="google" alt=""/></span>Google</button><button type="button" class="authbtn" data-tw="discord" aria-pressed="false"><span class="sc-mark"><img data-sc="discord" alt=""/></span>Discord</button><button type="button" class="authbtn" data-tw="telegram" aria-pressed="false"><span class="sc-mark"><img data-sc="telegram" alt=""/></span>Telegram</button><button type="button" class="authbtn" data-tw="farcaster" aria-pressed="false"><span class="sc-mark"><img data-sc="farcaster" alt=""/></span>Farcaster</button><button type="button" class="authbtn" data-tw="email" aria-pressed="false"><span class="glyph"><svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></span>Email</button><button type="button" class="authbtn" data-tw="x" aria-pressed="false"><span class="sc-mark"><img data-sc="x" alt=""/></span>X</button><button type="button" class="authbtn" data-tw="passkey" aria-pressed="false"><span class="glyph"><svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor" aria-hidden="true"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg></span>Passkey</button><button type="button" class="authbtn" data-tw="phone" aria-pressed="false"><span class="glyph"><svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span>Phone</button><button type="button" class="authbtn" data-tw="apple" aria-pressed="false"><span class="sc-mark"><img data-sc="apple" alt=""/></span>Apple</button><button type="button" class="authbtn" data-tw="coinbase-auth" aria-pressed="false"><span class="sc-mark"><img data-sc="coinbase" alt=""/></span>Coinbase</button></div></div>
+  <div class="sheet-section"><div class="sheet-label">In-app wallet</div><div class="authgrid"><button type="button" class="authbtn" data-tw="google" aria-pressed="false"><span class="sc-mark gm-google"><img data-sc="google" alt=""/></span>Google</button><button type="button" class="authbtn" data-tw="discord" aria-pressed="false"><span class="sc-mark gm-discord"><img data-sc="discord" alt=""/></span>Discord</button><button type="button" class="authbtn" data-tw="telegram" aria-pressed="false"><span class="sc-mark gm-telegram"><img data-sc="telegram" alt=""/></span>Telegram</button><button type="button" class="authbtn" data-tw="farcaster" aria-pressed="false"><span class="sc-mark gm-farcaster"><img data-sc="farcaster" alt=""/></span>Farcaster</button><button type="button" class="authbtn" data-tw="email" aria-pressed="false"><span class="glyph gm-email"><svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></span>Email</button><button type="button" class="authbtn" data-tw="x" aria-pressed="false"><span class="sc-mark gm-x"><img data-sc="x" alt=""/></span>X</button><button type="button" class="authbtn" data-tw="passkey" aria-pressed="false"><span class="glyph gm-passkey"><svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor" aria-hidden="true"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg></span>Passkey</button><button type="button" class="authbtn" data-tw="phone" aria-pressed="false"><span class="glyph gm-phone"><svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span>Phone</button><button type="button" class="authbtn" data-tw="apple" aria-pressed="false"><span class="sc-mark gm-apple"><img data-sc="apple" alt=""/></span>Apple</button><button type="button" class="authbtn" data-tw="coinbase-auth" aria-pressed="false"><span class="sc-mark gm-coinbase"><img data-sc="coinbase" alt=""/></span>Coinbase</button></div></div>
   <div class="email-row" id="email-row"><input id="live-tw-email" type="email" autocomplete="email" placeholder="Email for the ThirdWeb code" aria-label="Email for the ThirdWeb in-app wallet code"/><button type="button" class="btn btn-validate" id="send-code-btn">Send code</button><input id="live-tw-code" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="Code from email" aria-label="Verification code from email"/></div>
+  <div class="email-row phone-row" id="phone-row"><input id="live-tw-phone" type="tel" autocomplete="tel" placeholder="Phone number with country code" aria-label="Phone number for the ThirdWeb in-app wallet code"/><button type="button" class="btn btn-validate" id="send-phone-code-btn">Send code</button><input id="live-tw-phone-code" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="Code from text message" aria-label="Verification code from text message"/></div>
   <div class="sheet-section"><div class="sheet-label">External wallets</div>
-  <button type="button" class="wbtn" data-tw="metamask" aria-pressed="false"><span class="sc-mark sc-mark--lg"><img data-sc="metamask" alt=""/></span><span class="kit-wname">MetaMask<small>io.metamask</small></span></button>
-  <button type="button" class="wbtn" data-tw="coinbase" aria-pressed="false"><span class="sc-mark sc-mark--lg"><img data-sc="coinbasewallet" alt=""/></span><span class="kit-wname">Coinbase Wallet<small>com.coinbase.wallet</small></span></button>
-  <button type="button" class="wbtn" data-tw="trust" aria-pressed="false"><span class="sc-mark sc-mark--lg"><img data-sc="trust" alt=""/></span><span class="kit-wname">Trust Wallet<small>com.trustwallet.app</small></span></button>
-  <button type="button" class="wbtn" data-tw="robinhood" aria-pressed="false"><span class="sc-mark sc-mark--lg"><img data-kit="robinhoodWallet" alt=""/></span><span class="kit-wname">Robinhood Wallet<small>com.robinhood.wallet</small></span></button></div>
+  <button type="button" class="wbtn" data-tw="metamask" aria-pressed="false"><span class="sc-mark sc-mark--lg wm-metamask"><img data-sc="metamask" alt=""/></span><span class="kit-wname">MetaMask<small>io.metamask</small></span></button>
+  <button type="button" class="wbtn" data-tw="coinbase" aria-pressed="false"><span class="sc-mark sc-mark--lg wm-coinbase"><img data-sc="coinbasewallet" alt=""/></span><span class="kit-wname">Coinbase Wallet<small>com.coinbase.wallet</small></span></button>
+  <button type="button" class="wbtn" data-tw="trust" aria-pressed="false"><span class="sc-mark sc-mark--lg wm-trust"><img data-sc="trust" alt=""/></span><span class="kit-wname">Trust Wallet<small>com.trustwallet.app</small></span></button>
+  <button type="button" class="wbtn" data-tw="robinhood" aria-pressed="false"><span class="sc-mark sc-mark--lg wm-robinhood"><img data-kit="robinhoodWallet" alt=""/></span><span class="kit-wname">Robinhood Wallet<small>com.robinhood.wallet</small></span></button></div>
   <p class="sheet-msg" id="sc-msg" role="status"></p>
-  <div class="sc-powered">Powered by <span class="sc-mark sc-mark--tw"><img data-sc="thirdweb" alt=""/></span><b>thirdweb</b> · Account abstraction · Gas sponsored</div>
-  <div class="actions" id="live-connect-actions" hidden><button type="button" class="btn btn-call" id="connect-btn">Connect</button></div>
+  <div class="sc-powered"><span class="sc-powered-line">Powered by <span class="sc-mark sc-mark--tw"><img data-sc="thirdweb" alt=""/></span><b>thirdweb</b></span><span class="sc-powered-line">Account abstraction · Gas sponsored</span></div>
 </div>
 <div class="kit-login-backdrop" id="kit-login-backdrop" hidden></div>
 <div class="kit-login-sheet" id="kit-login-sheet" role="dialog" aria-modal="true" aria-labelledby="kit-login-title" hidden>
@@ -1000,7 +1001,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       
       <p class="bounty-h">Claim a Slot</p>
       <div class="apply">
-        <input id="bb-handle" type="text" autocomplete="off" placeholder="Your name or handle" aria-label="Applicant name or handle" />
+        <input id="bb-handle" type="text" autocomplete="off" placeholder="Name or handle" aria-label="Applicant name or handle" />
         <button type="button" class="btn btn-call" id="bb-claim">Claim a slot</button>
       </div>
       <p class="note" id="bb-status">Slots open · 100</p>
@@ -1263,7 +1264,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   </div>
 </footer>
 
-<script src="assets/thirdweb-hook.js?v=20261222a"></script>
+<script src="assets/thirdweb-hook.js?v=20261222b"></script>
 <script>
 (function(){
   "use strict";
@@ -2763,7 +2764,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   });
 })();
 </script>
-<script src="assets/sdk-1.js?v=20261222a"></script><script src="assets/sdk-2.js?v=20261222a"></script><script src="assets/sdk-3.js?v=20261222a"></script><script src="assets/sdk-4.js?v=20261222a"></script><script src="assets/sdk-5.js?v=20261222a"></script><script>(function(){var b=window.__SDK.join("");var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var code=new TextDecoder().decode(bytes);(0,eval)(code);})();</script>
+<script src="assets/sdk-1.js?v=20261222b"></script><script src="assets/sdk-2.js?v=20261222b"></script><script src="assets/sdk-3.js?v=20261222b"></script><script src="assets/sdk-4.js?v=20261222b"></script><script src="assets/sdk-5.js?v=20261222b"></script><script>(function(){var b=window.__SDK.join("");var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var code=new TextDecoder().decode(bytes);(0,eval)(code);})();</script>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -2848,12 +2849,12 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     var badge=$('w-badge');
     var opts=document.querySelectorAll('[data-tw]');
     for(var i=0;i<opts.length;i++)opts[i].setAttribute('aria-pressed',opts[i].getAttribute('data-tw')===twKey?'true':'false');
-    $('email-row').classList.toggle('show',twKey==='email'&&!connected);
+    $('email-row').classList.toggle('show',twKey==='email'&&!connected); var pr=$('phone-row'); if(pr)pr.classList.toggle('show',twKey==='phone'&&!connected);
     $('w-sdk').textContent=window.TW5?('v'+window.TW5.version+' · loaded in-page · client dbc43f4d…ea99'):(window.TW5Error?('v5 · failed to load — external wallets can still connect via their provider'):('v5 · loading…'));
     if(connected&&account){
       badge.textContent='Connected'; badge.className='badge on';
       $('w-status').textContent='Connected';
-      $('w-address').textContent=account;
+      $('w-address').textContent=short(account);
       $('w-via').textContent=(viaSdk?'ThirdWeb v5 SDK · ':'wallet provider · ')+twOpt().label;
     } else {
       badge.textContent='Not connected'; badge.className='badge';
@@ -2864,7 +2865,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     var hb=$('head-connect-btn');
     hb.textContent=connected&&account?('Connected · '+short(account)):'Connect';
     hb.classList.toggle('on',!!(connected&&account));
-    var cb=$('connect-btn'); cb.disabled=busy||connected; cb.textContent=connected?'✓ Connected — '+short(account):'Connect';
+    var cb=$('connect-btn'); if(cb){cb.disabled=busy||connected; cb.textContent=connected?'✓ Connected — '+short(account):'Connect';}
     $('disconnect-btn').disabled=busy||!connected;
     $('call-btn').textContent='Call transaction';
     try{ execBalance(); }catch(e){}
@@ -2887,7 +2888,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   function finishConnect(a){
     if(!a){ add('WARN','Connect returned no account — nothing connected.','warn-t'); return false; }
     account=a; connected=true; window.__terminalAccount=a;
-    add('CHECK','Connected ✓ — operating wallet '+account+' · via '+(viaSdk?'ThirdWeb v5 SDK · '+twOpt().label:'wallet provider')+'. Every call you make now signs from this wallet.','pass');
+    add('CHECK','Connected ✓ — operating wallet '+short(account)+' · via '+(viaSdk?'ThirdWeb v5 SDK · '+twOpt().label:'wallet provider')+'. Calls sign from the connected wallet.','pass');
     renderWallet(); return true;
   }
   function connectWallet(){
@@ -2899,9 +2900,14 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       var call;
       if(opt.kind==='inapp'&&opt.strategy==='email'){
         var em=($('live-tw-email').value||'').trim(), code=($('live-tw-code').value||'').trim();
-        if(!em){ add('WARN','Enter your email in the wallet panel first, press Send code, then enter the code from the email and press Connect.','warn-t'); return Promise.resolve(false); }
-        if(!code){ add('WARN','Enter the verification code ThirdWeb emailed you, then press Connect again. No code yet? Press Send code in the panel.','warn-t'); return Promise.resolve(false); }
+        if(!em){ add('WARN','Email stands empty — the email enters in the sheet, Send code follows, then the code from the email and Connect.','warn-t'); return Promise.resolve(false); }
+        if(!code){ add('WARN','Verification code stands empty — Send code delivers the code by email.','warn-t'); return Promise.resolve(false); }
         call=window.TW5.connectInApp('email',{email:em,verificationCode:code,chainId:CHAIN_ID[$('chain').value]});
+      } else if(opt.kind==='inapp'&&opt.strategy==='phone'){
+        var ph=($('live-tw-phone').value||'').trim(), pcode=($('live-tw-phone-code').value||'').trim();
+        if(!ph){ add('WARN','Phone number stands empty — the number enters in the sheet, Send code follows, then the code from the text message.','warn-t'); return Promise.resolve(false); }
+        if(!pcode){ add('WARN','Verification code stands empty — Send code delivers the code by text message.','warn-t'); return Promise.resolve(false); }
+        call=window.TW5.connectInApp('phone',{phoneNumber:ph,verificationCode:pcode,chainId:CHAIN_ID[$('chain').value]});
       } else if(opt.kind==='inapp'){
         call=window.TW5.connectInApp(opt.strategy,{chainId:CHAIN_ID[$('chain').value]});
       } else {
@@ -2911,7 +2917,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     }
     viaSdk=false;
     if(opt.kind==='inapp'){
-      add('WARN','The ThirdWeb v5 SDK did not load in this view, so the In-App Wallet cannot sign anyone in here — nothing was connected and no sign-in was faked. Open this Terminal in a full browser, or pick MetaMask, Coinbase Wallet or Trust Wallet above.','warn-t');
+      add('WARN','The ThirdWeb v5 SDK did not load in this view, so the In-App Wallet cannot sign anyone in here — nothing was connected and no sign-in was faked. The Terminal in a full browser, or MetaMask, Coinbase Wallet, or Trust Wallet, stands as the route.','warn-t');
       $('fallback').classList.add('show'); showCursor(); return Promise.resolve(false);
     }
     add('SIGN','ThirdWeb SDK unavailable in this view — searching for '+opt.label+' through its wallet provider…');
@@ -2932,27 +2938,33 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     return Promise.reject(new Error('no signing provider'));
   }
 
-  $('connect-btn').addEventListener('click',function(){
-    if(busy||connected)return;
-    busy=true; $('fallback').classList.remove('show'); renderWallet();
-    connectWallet().then(function(){ busy=false; closeLiveConnect(); renderWallet(); }).catch(function(err){ busy=false; add('WARN','Connect not completed: '+((err&&err.message)||'wallet request failed'),'warn-t'); renderWallet(); });
-  });
-  function openLiveConnect(){ $('live-connect-backdrop').hidden=false; $('live-connect-sheet').hidden=false; $('live-connect-close').focus(); } function closeLiveConnect(){ $('live-connect-backdrop').hidden=true; $('live-connect-sheet').hidden=true; } $('live-connect-open').addEventListener('click',openLiveConnect); $('live-connect-close').addEventListener('click',closeLiveConnect); $('live-connect-backdrop').addEventListener('click',closeLiveConnect); document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!$('live-connect-sheet').hidden)closeLiveConnect(); }); $('head-connect-btn').addEventListener('click',function(){ if(connected){ $('wallet-panel').scrollIntoView({behavior:reduced?'auto':'smooth',block:'center'}); } else if(!busy){ openLiveConnect(); } });
+  function openLiveConnect(){ $('live-connect-backdrop').hidden=false; var sh=$('live-connect-sheet'); sh.hidden=false; sh.scrollTop=0; $('live-connect-close').focus({preventScroll:true}); sh.scrollTop=0; } function closeLiveConnect(){ $('live-connect-backdrop').hidden=true; $('live-connect-sheet').hidden=true; } $('live-connect-open').addEventListener('click',openLiveConnect); $('live-connect-close').addEventListener('click',closeLiveConnect); $('live-connect-backdrop').addEventListener('click',closeLiveConnect); document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!$('live-connect-sheet').hidden)closeLiveConnect(); }); $('head-connect-btn').addEventListener('click',function(){ if(connected){ $('wallet-panel').scrollIntoView({behavior:reduced?'auto':'smooth',block:'center'}); } else if(!busy){ openLiveConnect(); } });
   $('send-code-btn').addEventListener('click',function(){
     if(busy)return;
     var em=($('live-tw-email').value||'').trim();
-    if(!em){ add('WARN','Enter your email in the wallet panel, then press Send code.','warn-t'); $('live-tw-email').focus(); return; }
-    if(!window.TW5){ add('WARN','The ThirdWeb v5 SDK did not load in this view, so no email code can be sent from here. Open this Terminal in a full browser and try again.','warn-t'); return; }
+    if(!em){ add('WARN','Email stands empty — the email enters in the sheet, then Send code.','warn-t'); $('live-tw-email').focus(); return; }
+    if(!window.TW5){ add('WARN','The ThirdWeb v5 SDK did not load in this view, so no email code can be sent from here. The Terminal in a full browser stands as the route.','warn-t'); return; }
     busy=true; renderWallet();
     window.TW5.sendEmailCode(em).then(function(){
-      busy=false; add('CHECK','ThirdWeb email code sent to '+em+' — enter the code in the panel and press Connect.','pass'); renderWallet(); $('live-tw-code').focus();
+      busy=false; add('CHECK','ThirdWeb email code sent to '+em+' — the code enters in the sheet, then Email connects.','pass'); renderWallet(); $('live-tw-code').focus();
     }).catch(function(err){ busy=false; add('WARN','ThirdWeb could not send the email code: '+((err&&err.message)||'request failed'),'warn-t'); renderWallet(); });
+  });
+  $('send-phone-code-btn').addEventListener('click',function(){
+    if(busy)return;
+    var ph=($('live-tw-phone').value||'').trim();
+    if(!ph){ add('WARN','Phone number stands empty — the number with country code enters first.','warn-t'); $('live-tw-phone').focus({preventScroll:true}); return; }
+    if(!window.TW5||!(window.TW5.sendPhoneCode||window.TW5.preAuthenticate)){ add('WARN','Phone sign-in stands unavailable in this SDK load — no code was sent.','warn-t'); return; }
+    busy=true; renderWallet();
+    var send=window.TW5.sendPhoneCode?window.TW5.sendPhoneCode(ph):window.TW5.preAuthenticate({strategy:'phone',phoneNumber:ph});
+    Promise.resolve(send).then(function(){
+      busy=false; add('CHECK','ThirdWeb phone code sent to '+ph+' — the code enters in the sheet, then Phone connects.','pass'); renderWallet(); $('live-tw-phone-code').focus({preventScroll:true});
+    }).catch(function(err){ busy=false; add('WARN','ThirdWeb could not send the phone code: '+((err&&err.message)||'request failed'),'warn-t'); renderWallet(); });
   });
   $('disconnect-btn').addEventListener('click',function(){
     if(busy||!connected)return;
     if(window.TW5&&viaSdk){ try{ window.TW5.disconnect(); }catch(e){} }
     connected=false; viaSdk=false; provider=null; account=null; window.__terminalAccount=null; lastSig=null;
-    add('SIGN','Wallet disconnected — connect any wallet to operate again. Calls already recorded stay in the record below.','warn-t');
+    add('SIGN','Wallet disconnected. Calls already recorded stay in the record.','warn-t');
     renderWallet();
   });
   var twBtns=document.querySelectorAll('[data-tw]');
@@ -2960,7 +2972,8 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     btn.addEventListener('click',function(){
       var k=btn.getAttribute('data-tw'); if(!TW_OPTIONS[k]||busy||connected)return;
       twKey=k; renderWallet();
-      if(k==='email' && !($('live-tw-code').value||'').trim()){ $('live-tw-email').focus(); return; }
+      if(k==='email' && !($('live-tw-code').value||'').trim()){ $('live-tw-email').focus({preventScroll:true}); return; }
+      if(k==='phone' && !($('live-tw-phone-code').value||'').trim()){ $('live-tw-phone').focus({preventScroll:true}); return; }
       busy=true; $('fallback').classList.remove('show'); renderWallet();
       connectWallet().then(function(ok){ busy=false; if(ok)closeLiveConnect(); renderWallet(); }).catch(function(err){ busy=false; add('WARN','Connect not completed: '+((err&&err.message)||'wallet request failed'),'warn-t'); renderWallet(); });
     });
@@ -3010,18 +3023,18 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     if(busy)return;
     var amountStr=($('amount').value||'').trim();
     var amount=parseFloat(amountStr);
-    if(!(amount>0)){ add('WARN','Enter an amount above 0 — any amount.','warn-t'); $('amount').focus(); return; }
+    if(!(amount>0)){ add('WARN','Amount stands at 0 — an amount above 0 enters.','warn-t'); $('amount').focus(); return; }
     var tokenKey=$('token').value;
     var token=tokenKey, tokenAddr=TOKEN_ADDR[tokenKey]||'';
     if(tokenKey==='CUSTOM'){
       tokenAddr=($('custom-token').value||'').trim();
-      if(!/^0x[0-9a-fA-F]{40}$/.test(tokenAddr)){ add('WARN','Custom token: paste the full 0x… contract address for the token.','warn-t'); $('custom-token').focus(); return; }
+      if(!/^0x[0-9a-fA-F]{40}$/.test(tokenAddr)){ add('WARN','Custom token — the full 0x… contract address enters.','warn-t'); $('custom-token').focus(); return; }
       token='Custom '+short(tokenAddr);
     }
     var dest=($('dest').value||'').trim();
-    if(!/^0x[0-9a-fA-F]{40}$/.test(dest)){ add('WARN','Enter the destination as a full 0x… address.','warn-t'); $('dest').focus(); return; }
+    if(!/^0x[0-9a-fA-F]{40}$/.test(dest)){ add('WARN','Destination stands as a full 0x… address.','warn-t'); $('dest').focus(); return; }
     var purpose=($('purpose').value||'').trim();
-    if(!purpose){ add('WARN','Enter the purpose — it is recorded with the hash.','warn-t'); $('purpose').focus(); return; }
+    if(!purpose){ add('WARN','Purpose stands empty — the purpose records with the hash.','warn-t'); $('purpose').focus(); return; }
     if(pending){ add('WARN','Call '+pending.id+' is pending — one call at a time.','warn-t'); return; }
     busy=true; $('fallback').classList.remove('show'); renderWallet();
     connectWallet().then(function(ok){
@@ -3069,7 +3082,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     }).catch(function(err){
       busy=false;
       var rej=err&&err.code===4001;
-      add('WARN',rej?'Request rejected in the wallet — nothing signed, no call made. Press Call transaction to try again.':'Call not completed: '+((err&&err.message)||'wallet request failed'),'warn-t');
+      add('WARN',rej?'Request rejected in the wallet — nothing signed, no call made. Call transaction stands ready again.':'Call not completed: '+((err&&err.message)||'wallet request failed'),'warn-t');
       renderWallet();
     });
   });
@@ -3092,11 +3105,11 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 
   /* ---------- View modes: Single / Single Screen Web / Apple Duo / Dual Devices / Dual Screens ---------- */
   var VIEW_INFO={
-    single:{badge:'SINGLE SCREEN',desc:'<b>Single Screen. also works with Sidecar: move or extend this window onto your iPad, then choose Dual Screens for the two-pane layout. On a single phone, Single Screen stays the clearest view. For access from any device in a browser, choose <b>Single Screen Web</b>.',log:'View: Single Screen — everything in one window.'},
-    'single-web':{badge:'Single Screen Web',desc:'<b>Single Screen Web.</b> The Terminal as a standard web page — one scrolling page in any browser, on any device. No second screen, no app, no pairing. The layout is fluid: it fills the browser window, stacks cleanly on a phone, and widens on a tablet or computer, with wallet, call form, console, record, and bounty in order.',note:'Works anywhere you can open a link — <b>phone, tablet, laptop, desktop, or TV browser</b>. Bookmark it or add it to your home screen for one-tap access. If you later want a second screen, switch to Apple Duo, Dual Devices, or Dual Screens — nothing is lost.',log:'View: Single Screen Web — standard web page view for any browser on any device.'},
-    'apple-duo':{badge:'Apple Duo',desc:'<b>Apple Duo.</b> Built for an Apple pair — <b>iPhone + iPad</b>, or <b>Mac + iPad</b> with Sidecar / Universal Control. Put <b>Operator Controls</b> on the device in your hand and <b>Live Display</b> on the other Apple device, so the console, record, and bounty board stay large and visible while you call.',note:'Apple setup: on Mac, use <b>Control Centre → Screen Mirroring / Sidecar</b> to extend to iPad, or simply open the Terminal on both Apple devices and pick opposite roles below. Sign only from the Operator device.',log:'View: Apple Duo — pick Operator Controls on one Apple device and Live Display on the other (iPhone + iPad, or Mac + iPad via Sidecar).'},
-    'dual-devices':{badge:'Dual Devices',desc:'<b>Dual Devices.</b> Any two devices — phone + laptop, tablet + desktop, any mix. One device is <b>Operator Controls</b> (connect, amount, call, record); the other is <b>Live Display</b> (console, transaction record, and bounty board, enlarged). Open the Terminal on both and pick opposite roles.',note:'Roles change the layout on each device only — they do not sync data between devices. Work and sign from the Operator device; use the Display device to watch and verify. Copy the record from the Operator device when a call closes.',log:'View: Dual Devices — Operator Controls on one device, Live Display on the second. Roles are layout-only on each device.'},
-    'dual-screens':{badge:'Dual Screens',desc:'<b>Dual Screens.</b> One device, two monitors — or one wide / spanned window. On a wide window the Terminal splits into <b>two panes: controls on the left</b> (wallet + call form) and <b>live output on the right</b> (console, then record), with the bounty operation full-width below. Stretch the window across both screens or maximise it on a wide display.',note:'Needs a wide window to split — below about 1120px wide it stacks again in Single order, so nothing is lost on a narrow screen. Works with an external monitor, Sidecar as a second Mac display, or a foldable / spanned window.',log:'View: Dual Screens — two-pane layout on a wide window: controls left, console and record right, bounty full-width below.'}
+    single:{badge:'SINGLE SCREEN',desc:'<b>Single Screen.</b> One window holds the Terminal whole. Sidecar extends the window onto an iPad, then Dual Screens gives the two-pane layout. On a single phone, Single Screen stands clearest. <b>Single Screen Web</b> stands for access from any device in a browser.',log:'View: Single Screen — everything in one window.'},
+    'single-web':{badge:'Single Screen Web',desc:'<b>Single Screen Web.</b> The Terminal as a standard web page — one scrolling page in any browser, on any device. No second screen, no app, no pairing. The layout is fluid: it fills the browser window, stacks cleanly on a phone, and widens on a tablet or computer, with wallet, call form, console, record, and bounty in order.',note:'The link opens on <b>phone, tablet, laptop, desktop, or TV browser</b>. A bookmark or home-screen entry gives one-tap access. Apple Duo, Dual Devices, and Dual Screens stand for a second screen — nothing is lost.',log:'View: Single Screen Web — standard web page view for any browser on any device.'},
+    'apple-duo':{badge:'Apple Duo',desc:'<b>Apple Duo.</b> Built for an Apple pair — <b>iPhone + iPad</b>, or <b>Mac + iPad</b> with Sidecar / Universal Control. <b>Operator Controls</b> stands on the hand device and <b>Live Display</b> on the other Apple device, so the console, record, and bounty board stay large and visible during a call.',note:'Apple setup: Mac <b>Control Centre → Screen Mirroring / Sidecar</b> extends to iPad, or the Terminal opens on both Apple devices with opposite roles. Signing stands on the Operator device only.',log:'View: Apple Duo — Operator Controls on one Apple device, Live Display on the other (iPhone + iPad, or Mac + iPad via Sidecar).'},
+    'dual-devices':{badge:'Dual Devices',desc:'<b>Dual Devices.</b> Any two devices — phone + laptop, tablet + desktop, any mix. One device is <b>Operator Controls</b> (connect, amount, call, record); the other is <b>Live Display</b> (console, transaction record, and bounty board, enlarged). The Terminal opens on both with opposite roles.',note:'Roles change the layout on each device only — they do not sync data between devices. Work and signing stand on the Operator device; the Display device watches and verifies. The record copies from the Operator device when a call closes.',log:'View: Dual Devices — Operator Controls on one device, Live Display on the second. Roles are layout-only on each device.'},
+    'dual-screens':{badge:'Dual Screens',desc:'<b>Dual Screens.</b> One device, two monitors — or one wide / spanned window. On a wide window the Terminal splits into <b>two panes: controls on the left</b> (wallet + call form) and <b>live output on the right</b> (console, then record), with the bounty operation full-width below. The window stretches across both screens or maximises on a wide display.',note:'Needs a wide window to split — below about 1120px wide it stacks again in Single order, so nothing is lost on a narrow screen. Works with an external monitor, Sidecar as a second Mac display, or a foldable / spanned window.',log:'View: Dual Screens — two-pane layout on a wide window: controls left, console and record right, bounty full-width below.'}
   };
   var curView='single';
   function newPairLabel(){
@@ -3188,7 +3201,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     if(busy)return;
     var amountStr=($('exec-amount').value||'').trim();
     var amount=parseFloat(amountStr);
-    if(!(amount>0)){ add('WARN','Enter an amount above 0.','warn-t'); $('exec-amount').focus(); return; }
+    if(!(amount>0)){ add('WARN','Amount stands at 0 — an amount above 0 enters.','warn-t'); $('exec-amount').focus(); return; }
     if(pending){ add('WARN','Call '+pending.id+' is pending — one call at a time.','warn-t'); return; }
     var chainSel=$('chain').value;
     var tokenAddr=(TOKEN_BY_CHAIN[chainSel]&&TOKEN_BY_CHAIN[chainSel].MUSDV)||'';
@@ -3197,15 +3210,20 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     if(execMode==='cashout'){
       var acct=($('exec-dest').value||'').trim();
       dest=($('exec-wallet').value||'').trim();
-      if(acct.length<4){ add('WARN','Enter the destination account.','warn-t'); $('exec-dest').focus(); return; }
+      if(acct.length<4){ add('WARN','Destination account stands empty.','warn-t'); $('exec-dest').focus(); return; }
       masked='••••'+acct.slice(-4); $('exec-dest').value='';
-      if(!/^0x[0-9a-fA-F]{40}$/.test(dest)){ add('WARN','Enter the settlement wallet as a full 0x… address.','warn-t'); $('exec-wallet').focus(); return; }
+      if(!/^0x[0-9a-fA-F]{40}$/.test(dest)){ add('WARN','Settlement wallet stands as a full 0x… address.','warn-t'); $('exec-wallet').focus(); return; }
+    }
+    if(execMode==='swap'){
+      setExecStatus('Swap execute route is not open yet. Nothing was submitted, no signature requested. Quote stands at the $1.00 mark on CBB3 collateral.');
+      add('WARN','Swap · '+num.format(amount)+' MUSDV → '+$('exec-asset').value+' · execute route not open yet — nothing submitted.','warn-t');
+      return;
     }
     busy=true; renderWallet();
     connectWallet().then(function(ok){
       if(!ok||!connected){ busy=false; renderWallet(); return; }
       execBalance();
-      if(execMode==='swap'){
+      if(false){
         /* Execute leg sources a fresh signed call through the Engine
            club key (Dec 20 route verification); endpoint not deployed,
            so gate plainly before any signature. Proven direct call
@@ -3485,7 +3503,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 #live-terminal .sheet-msg{margin-top:14px;font-size:13px;color:#c9c9d2}
 #live-terminal .sc-acct{display:none}
 </style>
-<script src="assets/marks-7.js?v=20261222a"></script><script src="assets/marks-6.js?v=20261222a"></script>
+<script src="assets/marks-6.js?v=20261222b"></script>
 <script>(function(){var m=window.__SC_MARKS||{};document.querySelectorAll("[data-sc]").forEach(function(el){if(m[el.dataset.sc])el.src=m[el.dataset.sc];});
 })();</script>
 <style>
@@ -3715,5 +3733,43 @@ footer .icon-row img,footer .icon-row svg{background:transparent;mix-blend-mode:
 })();
 </script>
 
+<style id="sc-sheet-render-fix">
+/* Secure Connect sheet rendering — kit exact. bottom cleared so the
+   centred sheet stands whole; marks float with alpha in the file at
+   one equal glyph height, cropped by the mark box, no blend. */
+#live-terminal .live-connect-sheet.sheet,.kit-login-sheet{bottom:auto!important;top:50%;left:50%;transform:translate(-50%,-50%);width:min(420px,calc(100vw - 32px));max-height:90dvh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+#live-terminal .sc-mark{overflow:hidden;background:transparent;border:0;box-shadow:none}
+#live-terminal .sc-mark img{display:block;background:transparent;border:0;flex:none;max-width:none;mix-blend-mode:normal;filter:none}
+#live-terminal .gm-google img{height:24px;width:auto;aspect-ratio:200/204}
+#live-terminal .gm-discord img{height:24px;width:auto;aspect-ratio:126.644/96}
+#live-terminal .gm-telegram img{height:24px;width:auto;aspect-ratio:1}
+#live-terminal .gm-farcaster img{height:24px;width:auto;aspect-ratio:1}
+#live-terminal .gm-x img{height:24px;width:auto;aspect-ratio:1200/1227}
+#live-terminal .gm-apple img{height:50.3px;width:auto;aspect-ratio:512/504;transform:translateY(.4px)}
+#live-terminal .gm-coinbase img{height:39.1px;width:auto;aspect-ratio:417/430;transform:translateY(.1px)}
+#live-terminal .authbtn .glyph{width:44px;height:24px;overflow:hidden}
+#live-terminal .gm-email svg{width:28px;height:28px}
+#live-terminal .gm-phone svg{width:25px;height:25px}
+#live-terminal .gm-passkey svg{width:26px;height:26px}
+#live-terminal .wm-metamask img{height:82.3px;width:auto;aspect-ratio:1;transform:translateY(2.8px)}
+#live-terminal .wm-trust img{height:73.1px;width:auto;aspect-ratio:1;transform:translateY(-.7px)}
+#live-terminal .wm-coinbase img{height:55.4px;width:auto;aspect-ratio:417/430;transform:translateY(.1px)}
+#live-terminal .wm-robinhood img{height:114.2px;width:auto;aspect-ratio:457/512;transform:translateY(3.4px)}
+#live-terminal .sc-powered{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
+#live-terminal .sc-powered-line{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+#live-terminal .sc-mark--tw{width:auto;height:auto;overflow:visible}
+#live-terminal .sc-mark--tw img{width:26px;height:auto}
+/* palette residue to kit values */
+#live-terminal{--deep:#0c0c0f;--term:#0c0c0f;--term2:#101014;--line:#232329;--text:#ececf0;--dim:#83838e;--green:#4cc38a;--pass:#4cc38a;--amber:#e5b34c;--danger:#f0717a}
+.section,.panel,.summary,.sum-cell{background:linear-gradient(180deg,#101014,#0c0c0f)!important}
+#live-terminal .authbtn,#live-terminal .wbtn{background:#101014}
+#live-terminal .authbtn:hover,#live-terminal .wbtn:hover{border-color:var(--magenta-soft)}
+/* desktop inline nav; drawer mobile only */
+.kit-inline-nav{display:none;align-items:center;gap:2px;margin-left:auto}
+.kit-inline-nav a{color:var(--ink2);text-decoration:none;font-size:13.5px;padding:9px 12px;border-radius:999px;min-height:36px;display:inline-flex;align-items:center;white-space:nowrap}
+.kit-inline-nav a:hover{background:var(--panel2);color:var(--text)}
+@media(min-width:821px){.kit-inline-nav{display:flex}.menu-btn{display:none!important}.menu-panel,.kit-drawer-scrim{display:none!important}.shell-right{margin-left:0}}
+@media(max-width:820px){.kit-inline-nav{display:none}}
+</style>
 </body>
 </html>
