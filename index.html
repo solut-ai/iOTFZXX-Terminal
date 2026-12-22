@@ -675,7 +675,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   #live-terminal .exec-panel{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
   #live-terminal .exec-panel .kv{margin-top:10px}
 </style>
-<script src="assets/marks-1.js?v=20261221f"></script><script src="assets/marks-2.js?v=20261221f"></script><script src="assets/marks-3.js?v=20261221f"></script><script src="assets/marks-4.js?v=20261221f"></script><script src="assets/marks-5.js?v=20261221f"></script><style id="dark-glass-fix">
+<script src="assets/marks-1.js?v=20261221g"></script><script src="assets/marks-2.js?v=20261221g"></script><script src="assets/marks-3.js?v=20261221g"></script><script src="assets/marks-4.js?v=20261221g"></script><script src="assets/marks-5.js?v=20261221g"></script><style id="dark-glass-fix">
 html,body{background:#060606!important;color:#f2f2f0;color-scheme:dark}
 section,main,article,aside,.panel,.card,.hcard,.sheet,.modal,.menu-panel,.connect-sheet,.run-card,.coin-card,.dex-card,.agg-card,.entry,.bstat,.view-panel,.terminal,.wrap{background:rgba(14,14,15,.92)!important}
 input,select,textarea,button,option{background:#131314!important;color:#f2f2f0!important;color-scheme:dark}
@@ -842,33 +842,30 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
 <section class="section" id="management-directions" aria-labelledby="management-directionsH">
 <div class="sec-head"><h2 class="sec-title" id="management-directionsH">Management Directions</h2></div>
 <div class="live-panels"><div class="t-head">
-      <span class="lights" aria-hidden="true"><span class="r"></span><span class="y"></span><span class="g"></span></span>
-      <img class="t-mark" data-asset="a2" alt="" aria-hidden="true" />
-      <span class="t-title">iotfzxx — operator session</span>
       <span class="spacer"></span>
       <span class="t-clock" id="live-clock">--:--:--</span>
       <button type="button" class="icon-btn connect" id="head-connect-btn">Connect</button>
       <button type="button" class="icon-btn" id="copy-btn" disabled>Copy log</button>
     </div><div class="panel view-panel" id="view-panel" aria-label="Viewing options">
       <div class="panel-head">
-        <p class="panel-title"><b>VIEW</b> — HOW YOU WANT TO SEE THE TERMINAL</p>
+        <p class="panel-title">View</p>
         <span class="spacer"></span>
-        <span class="badge on" id="view-badge">SINGLE SCREEN</span>
+        <span class="badge on" id="view-badge">Single Screen</span>
       </div>
       <div class="view-options" role="group" aria-label="View mode">
-        <button type="button" class="view-opt" data-view-opt="single" aria-pressed="true">Single Screen<small>Everything in one window — the standard view</small></button>
-        <button type="button" class="view-opt" data-view-opt="single-web" aria-pressed="false">Single Screen Web<small>Standard web page — open in any browser, on any device</small></button>
-        <button type="button" class="view-opt" data-view-opt="apple-duo" aria-pressed="false">Apple Duo<small>iPhone + iPad, or Mac + iPad via Sidecar / Universal Control</small></button>
-        <button type="button" class="view-opt" data-view-opt="dual-devices" aria-pressed="false">Dual Devices<small>Any two devices — one operates, one displays</small></button>
-        <button type="button" class="view-opt" data-view-opt="dual-screens" aria-pressed="false">Dual Screens<small>One device, two monitors — controls left, live output right</small></button>
+        <button type="button" class="view-opt" data-view-opt="single" aria-pressed="true">Single Screen</button>
+        <button type="button" class="view-opt" data-view-opt="single-web" aria-pressed="false">Single Screen Web</button>
+        <button type="button" class="view-opt" data-view-opt="apple-duo" aria-pressed="false">Apple Duo</button>
+        <button type="button" class="view-opt" data-view-opt="dual-devices" aria-pressed="false">Dual Devices</button>
+        <button type="button" class="view-opt" data-view-opt="dual-screens" aria-pressed="false">Dual Screens</button>
       </div>
       <p class="view-desc" id="view-desc"><b>Single Screen.
 
       <div class="duo-controls" id="duo-controls">
-        <span class="dc-label">THIS DEVICE IS — PICK A ROLE ON EACH DEVICE</span>
+        <span class="dc-label">This device</span>
         <div class="role-row" role="group" aria-label="Role for this device">
-          <button type="button" class="role-btn" data-role-btn="operator" aria-pressed="true">⌨&nbsp; Operator Controls<br /><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:500;color:var(--dim)">Connect, enter amount, call &amp; record</span></button>
-          <button type="button" class="role-btn" data-role-btn="display" aria-pressed="false">◉&nbsp; Live Display<br /><span style="font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:500;color:var(--dim)">Console, record &amp; bounty — large, read-only view</span></button>
+          <button type="button" class="role-btn" data-role-btn="operator" aria-pressed="true">⌨&nbsp; Operator Controls</button>
+          <button type="button" class="role-btn" data-role-btn="display" aria-pressed="false">◉&nbsp; Live Display</button>
         </div>
         <div class="pair-row">
           <span class="pair-code" id="pair-code" aria-label="Pair label for this duo">DUO-0000</span>
@@ -879,7 +876,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
       
     </div><div class="panel wallet-panel" id="wallet-panel" aria-label="Wallet connect">
       <div class="panel-head">
-        <p class="panel-title"><b>WALLET</b> — CONNECT THE WALLET YOU WANT TO OPERATE FROM</p>
+        <p class="panel-title">Wallet</p>
         <span class="spacer"></span>
         <span class="badge" id="w-badge">Not connected</span>
       </div>
@@ -900,10 +897,10 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   <div class="actions" id="live-connect-actions" hidden><button type="button" class="btn btn-call" id="connect-btn">Connect</button></div>
 </div>
 <div class="kv">
-        <div class="cell"><span class="k">STATUS</span><span class="v" id="w-status">Disconnected</span></div>
-        <div class="cell"><span class="k">OPERATING WALLET</span><span class="v" id="w-address">— press Connect</span></div>
-        <div class="cell"><span class="k">CONNECTED VIA</span><span class="v" id="w-via">—</span></div>
-        <div class="cell"><span class="k">THIRDWEB SDK</span><span class="v" id="w-sdk">v5 · loading…</span></div>
+        <div class="cell"><span class="k">Status</span><span class="v" id="w-status">Disconnected</span></div>
+        <div class="cell"><span class="k">Operating wallet</span><span class="v" id="w-address">Not connected</span></div>
+        <div class="cell"><span class="k">Connected via</span><span class="v" id="w-via">Not connected</span></div>
+        <div class="cell"><span class="k">ThirdWeb SDK</span><span class="v" id="w-sdk">v5 · loading…</span></div>
       </div>
       <div class="actions">
         <button type="button" class="btn btn-call" id="live-connect-open" aria-haspopup="dialog" aria-controls="live-connect-sheet">Connect</button>
@@ -916,18 +913,18 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
 <div class="sec-head"><h2 class="sec-title" id="testingH">Testing</h2></div>
 <div class="live-panels"><div class="panel" id="call-panel" aria-label="Call a transaction">
       <div class="panel-head">
-        <p class="panel-title"><b class="gold">CALL A TRANSACTION</b> — ANY AMOUNT · YOUR WALLET · YOUR PURPOSE</p>
+        <p class="panel-title">Call a Transaction</p>
         <span class="spacer"></span>
-        <span class="badge" id="call-badge">NO CALL YET</span>
+        <span class="badge" id="call-badge">No call yet</span>
       </div>
       
       <div class="form">
         <div class="field">
-          <label for="amount">AMOUNT — ANY AMOUNT</label>
+          <label for="amount">Amount</label>
           <span class="amt-wrap"><input id="amount" type="number" inputmode="decimal" min="0" step="any" placeholder="0.00" /></span>
         </div>
         <div class="field">
-          <label for="token">TOKEN</label>
+          <label for="token">Token</label>
           <select id="token">
             <option value="MUSDV" selected>MUSDV</option>
             <option value="USDC">USDC</option>
@@ -936,11 +933,11 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
           </select>
         </div>
         <div class="field" id="custom-token-field" style="display:none">
-          <label for="custom-token">CUSTOM TOKEN ADDRESS</label>
+          <label for="custom-token">Custom token address</label>
           <input id="custom-token" type="text" placeholder="0x… token contract address" autocomplete="off" />
         </div>
         <div class="field">
-          <label for="chain">CHAIN</label>
+          <label for="chain">Chain</label>
           <select id="chain">
             <option value="BSC" selected>BNB Chain (56)</option>
             <option value="Ethereum">Ethereum (1)</option>
@@ -953,12 +950,12 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
           </select>
         </div>
         <div class="field wide">
-          <label for="dest">DESTINATION — WALLET OR ADDRESS THE CALL PAYS / SENDS TO</label>
+          <label for="dest">Destination</label>
           <input id="dest" type="text" placeholder="0x… destination address" autocomplete="off" />
         </div>
         <div class="field wide">
-          <label for="purpose">PURPOSE — WHAT THIS CALL IS FOR (RECORDED WITH THE HASH)</label>
-          <input id="purpose" type="text" placeholder="e.g. Bug bounty test — Run 002 · 1-hop MUSDV → MUSD on Monad" autocomplete="off" />
+          <label for="purpose">Purpose</label>
+          <input id="purpose" type="text" placeholder="Purpose" autocomplete="off" />
         </div>
       </div>
       <div class="actions">
@@ -981,74 +978,65 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
           <button type="button" class="btn btn-ghost" id="exec-cashout-btn" aria-pressed="false">Cash Out</button>
         </div>
         <div class="form">
-          <div class="field"><label for="exec-amount">AMOUNT · MUSDV</label>
+          <div class="field"><label for="exec-amount">Amount · MUSDV</label>
             <span class="amt-wrap"><input id="exec-amount" type="number" inputmode="decimal" min="0" step="any" placeholder="0.00" /></span></div>
-          <div class="field" id="exec-asset-field"><label for="exec-asset">RECEIVE</label>
+          <div class="field" id="exec-asset-field"><label for="exec-asset">Receive</label>
             <select id="exec-asset"><option value="BNB" selected>BNB</option><option value="ETH">ETH</option><option value="USDC">USDC</option><option value="MUSD">MUSD</option></select></div>
-          <div class="field wide" id="exec-dest-field" hidden><label for="exec-dest">DESTINATION ACCOUNT</label>
+          <div class="field wide" id="exec-dest-field" hidden><label for="exec-dest">Destination account</label>
             <input id="exec-dest" type="password" autocomplete="off" placeholder="Cross River checking · ••••" /></div>
-          <div class="field wide" id="exec-wallet-field" hidden><label for="exec-wallet">SETTLEMENT WALLET</label>
+          <div class="field wide" id="exec-wallet-field" hidden><label for="exec-wallet">Settlement wallet</label>
             <input id="exec-wallet" type="text" autocomplete="off" placeholder="0x… destination address" /></div>
         </div>
         <div class="kv">
-          <div class="cell"><span class="k">QUOTE</span><span class="v" id="exec-quote">—</span></div>
-          <div class="cell"><span class="k">BALANCE</span><span class="v" id="exec-balance">—</span></div>
-          <div class="cell"><span class="k">COLLATERAL</span><span class="v">CBB3 · held weight</span></div>
+          <div class="cell"><span class="k">Quote</span><span class="v" id="exec-quote">1 MUSDV = $1.00</span></div>
+          <div class="cell"><span class="k">Balance</span><span class="v" id="exec-balance">Connect wallet</span></div>
+          <div class="cell"><span class="k">Collateral</span><span class="v">CBB3 · held weight</span></div>
         </div>
         <div class="actions"><button type="button" class="btn btn-call" id="exec-btn">Swap</button></div>
         <p id="exec-status" class="wmeta" role="status" aria-live="polite"></p>
       </div>
 </div><div class="console" id="console" role="log" aria-live="polite" aria-label="Terminal output"></div><div class="bounty" id="bounty-panel" aria-label="Bug bounty test operation">
       <div class="panel-head">
-        <p class="panel-title"><b class="gold">BUG BOUNTY TEST OPERATION</b> — THE FULL TEST × 100 APPLICANTS · PUBLIC</p>
+        <p class="panel-title">Bug Bounty</p>
         <span class="spacer"></span>
-        <span class="badge gold">BOUNTY PAID IN MUSDV</span>
+        <span class="badge gold">Paid in MUSDV</span>
       </div>
       
       <div class="bounty-stats">
-        <div class="bstat"><span class="k">OPERATION</span><span class="v">1</span></div>
-        <div class="bstat"><span class="k">RUNS</span><span class="v">100</span></div>
-        <div class="bstat"><span class="k">SLOTS CLAIMED</span><span class="v" id="bb-slots">0 / 100</span></div>
-        <div class="bstat"><span class="k">BLOCKED</span><span class="v red">1</span></div>
-        <div class="bstat"><span class="k">QUEUED</span><span class="v">99</span></div>
-        <div class="bstat"><span class="k">PASSED</span><span class="v grn">0</span></div>
-        <div class="bstat"><span class="k">BOUNTY OWED</span><span class="v">0 MUSDV</span></div>
+        <div class="bstat"><span class="k">Operation</span><span class="v">1</span></div>
+        <div class="bstat"><span class="k">Runs</span><span class="v">100</span></div>
+        <div class="bstat"><span class="k">Slots claimed</span><span class="v" id="bb-slots">0 / 100</span></div>
+        <div class="bstat"><span class="k">Blocked</span><span class="v red">1</span></div>
+        <div class="bstat"><span class="k">Queued</span><span class="v">99</span></div>
+        <div class="bstat"><span class="k">Passed</span><span class="v grn">0</span></div>
+        <div class="bstat"><span class="k">Bounty owed</span><span class="v">0 MUSDV</span></div>
       </div>
-      <p class="bounty-h">SEVERITY RATES — PAID IN MUSDV</p>
+      <p class="bounty-h">Severity</p>
       <div class="sev">
-        <div class="sev-row"><span class="sev-dot" style="background:#ff8a80"></span><span class="sev-name">Critical</span><span class="sev-desc">breaks the test flow or puts funds at risk</span><span class="sev-amt">500 MUSDV</span></div>
-        <div class="sev-row"><span class="sev-dot" style="background:#f5b942"></span><span class="sev-name">High</span><span class="sev-desc">major flaw in the swap or settlement path</span><span class="sev-amt">250 MUSDV</span></div>
-        <div class="sev-row"><span class="sev-dot" style="background:#8ec9ef"></span><span class="sev-name">Medium</span><span class="sev-desc">real flaw, limited impact</span><span class="sev-amt">100 MUSDV</span></div>
-        <div class="sev-row"><span class="sev-dot" style="background:#7fd08a"></span><span class="sev-name">Low</span><span class="sev-desc">minor issue worth fixing</span><span class="sev-amt">50 MUSDV</span></div>
-        <div class="sev-row"><span class="sev-dot" style="background:#6e8fa3"></span><span class="sev-name">Info</span><span class="sev-desc">observation — no direct impact</span><span class="sev-amt">10 MUSDV</span></div>
+        <div class="sev-row"><span class="sev-dot" style="background:#ff8a80"></span><span class="sev-name">Critical</span><span class="sev-amt">500 MUSDV</span></div>
+        <div class="sev-row"><span class="sev-dot" style="background:#f5b942"></span><span class="sev-name">High</span><span class="sev-amt">250 MUSDV</span></div>
+        <div class="sev-row"><span class="sev-dot" style="background:#8ec9ef"></span><span class="sev-name">Medium</span><span class="sev-amt">100 MUSDV</span></div>
+        <div class="sev-row"><span class="sev-dot" style="background:#7fd08a"></span><span class="sev-name">Low</span><span class="sev-amt">50 MUSDV</span></div>
+        <div class="sev-row"><span class="sev-dot" style="background:#6e8fa3"></span><span class="sev-name">Info</span><span class="sev-amt">10 MUSDV</span></div>
       </div>
-      <p class="bounty-h">RUNS BOARD — 100 RUNS</p>
+      <p class="bounty-h">Runs</p>
       <div class="runs-grid" id="bb-runs"></div>
       
-      <p class="bounty-h">CLAIM AN APPLICANT SLOT</p>
+      <p class="bounty-h">Claim a Slot</p>
       <div class="apply">
         <input id="bb-handle" type="text" autocomplete="off" placeholder="Your name or handle" aria-label="Applicant name or handle" />
         <button type="button" class="btn btn-call" id="bb-claim">Claim a slot</button>
       </div>
       <p class="note" id="bb-status">Slots open · 100</p>
       <div class="board" id="bb-board"></div>
-      <p class="bounty-h">PAYOUT LEDGER</p>
-      
-      <p class="bounty-h">RULES</p>
-      <ul class="rules">
-        
-        
-        
-        <li>A finding pays once, at the severity it verifies at.</li>
-        
-      </ul>
+      <p class="bounty-h">Payout Ledger</p>
     </div></div>
 </section>
 <section class="section" id="amended-transactions" aria-labelledby="amended-transactionsH">
 <div class="sec-head"><h2 class="sec-title" id="amended-transactionsH">Amended Transactions</h2></div>
 <div class="live-panels"><div class="panel" id="record-panel" aria-label="Transaction record">
       <div class="panel-head">
-        <p class="panel-title"><b>TRANSACTION RECORD</b> — EVERY CALL MADE IN THIS SESSION</p>
+        <p class="panel-title">Transaction Record</p>
         <span class="spacer"></span>
         <button type="button" class="icon-btn" id="copy-record-btn" disabled style="border-color:var(--line)">Copy record</button>
       </div>
@@ -1061,9 +1049,9 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
 <div class="sec-head"><h2 class="sec-title" id="pool-collateralsH">Pool Collaterals</h2></div>
 <div class="live-panels"><div class="dex" id="dex-panel" aria-label="DEX view of assets">
       <div class="panel-head">
-        <p class="panel-title"><b>DEX VIEW</b> — ASSET MARKETS · GECKOTERMINAL</p>
+        <p class="panel-title">DEX View</p>
         <span class="spacer"></span>
-        <span class="badge" id="dex-badge">SNAPSHOT · NOV 20, 2026</span>
+        <span class="badge" id="dex-badge">Snapshot · Nov 20, 2026</span>
         <button type="button" class="icon-btn" id="dex-refresh" style="border-color:var(--line)">Refresh live</button>
       </div>
       
@@ -1092,14 +1080,14 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
       </div>
 
       <div class="dex-stats">
-        <div class="dex-stat"><span class="k">PRICE (MUSDV)</span><span class="v grn" id="dex-s-price">$1.0034</span></div>
-        <div class="dex-stat"><span class="k">24H CHANGE</span><span class="v" id="dex-s-change">0.00%</span></div>
-        <div class="dex-stat"><span class="k">LIQUIDITY / RESERVE</span><span class="v" id="dex-s-liq">$584.29</span></div>
+        <div class="dex-stat"><span class="k">Price (MUSDV)</span><span class="v grn" id="dex-s-price">$1.0034</span></div>
+        <div class="dex-stat"><span class="k">24h change</span><span class="v" id="dex-s-change">0.00%</span></div>
+        <div class="dex-stat"><span class="k">Liquidity / Reserve</span><span class="v" id="dex-s-liq">$584.29</span></div>
         <div class="dex-stat"><span class="k">FDV</span><span class="v" id="dex-s-fdv">$1,003,406,046</span></div>
-        <div class="dex-stat"><span class="k">VOLUME 24H</span><span class="v" id="dex-s-vol">$0.00</span></div>
-        <div class="dex-stat"><span class="k">TXNS 24H</span><span class="v" id="dex-s-txns">0 buys · 0 sells</span></div>
-        <div class="dex-stat"><span class="k">POOL CREATED</span><span class="v" id="dex-s-created">Oct 3, 2026</span></div>
-        <div class="dex-stat"><span class="k">DEX · CHAIN</span><span class="v" id="dex-s-dex">PancakeSwap Infinity · BSC</span></div>
+        <div class="dex-stat"><span class="k">Volume 24h</span><span class="v" id="dex-s-vol">$0.00</span></div>
+        <div class="dex-stat"><span class="k">Txns 24h</span><span class="v" id="dex-s-txns">0 buys · 0 sells</span></div>
+        <div class="dex-stat"><span class="k">Pool created</span><span class="v" id="dex-s-created">Oct 3, 2026</span></div>
+        <div class="dex-stat"><span class="k">DEX · Chain</span><span class="v" id="dex-s-dex">PancakeSwap Infinity · BSC</span></div>
       </div>
 
       <div class="dex-links">
@@ -1291,14 +1279,9 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
       <img data-kind="alpha" style="height:24px" data-asset="a13" alt="Base" />
       <img data-kind="alpha" style="height:24px" data-asset="a14" alt="Polygon" />
       <img data-kind="alpha" style="height:24px;margin-left:-0.4px;margin-right:-0.4px" data-asset="a15" alt="Bitcoin" />
-      <img data-kind="darkfield" style="height:40px;margin-left:-8px;margin-right:-8px" data-asset="a16" alt="Blessed Phoenix — MUSDV coin" />
-      <img data-kind="darkfield" style="height:36px;margin-left:-6px;margin-right:-6px" data-asset="a17" alt="CBB3" />
-      <img data-kind="darkfield" style="height:36px;margin-left:-6px;margin-right:-6px" data-asset="a18" alt="Robinhood" />
-      <img data-kind="alpha" style="height:24px" data-asset="a19" alt="MUSD" />
     </div>
     <div class="icon-row" role="group" aria-label="MAP™️ Magenta wavy mark">
       <img data-kind="alpha" style="height:39.8px;margin-left:-7px;margin-right:-6.8px;mix-blend-mode:screen;filter:url(#map-mark-magenta)" data-asset="a20" alt="MAP™️ by MKMANAGEMENT" />
-      <img data-kind="darkfield" style="height:34px;margin-left:-5px;margin-right:-5px" data-asset="a21" alt="MAP™️ triangle mark" />
     </div>
     </div>
   </div>
@@ -1348,7 +1331,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   <p class="tw-powered">Powered by <b>thirdweb</b> · MAP™️ Secure Connect</p>
 </div>
 
-<script src="assets/thirdweb-hook.js?v=20261221f"></script>
+<script src="assets/thirdweb-hook.js?v=20261221g"></script>
 <script>
 (function(){
   "use strict";
@@ -2847,7 +2830,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   });
 })();
 </script>
-<script src="assets/sdk-1.js?v=20261221f"></script><script src="assets/sdk-2.js?v=20261221f"></script><script src="assets/sdk-3.js?v=20261221f"></script><script src="assets/sdk-4.js?v=20261221f"></script><script src="assets/sdk-5.js?v=20261221f"></script><script>(function(){var b=window.__SDK.join("");var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var code=new TextDecoder().decode(bytes);(0,eval)(code);})();</script>
+<script src="assets/sdk-1.js?v=20261221g"></script><script src="assets/sdk-2.js?v=20261221g"></script><script src="assets/sdk-3.js?v=20261221g"></script><script src="assets/sdk-4.js?v=20261221g"></script><script src="assets/sdk-5.js?v=20261221g"></script><script>(function(){var b=window.__SDK.join("");var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var code=new TextDecoder().decode(bytes);(0,eval)(code);})();</script>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -2935,8 +2918,8 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
     } else {
       badge.textContent='Not connected'; badge.className='badge';
       $('w-status').textContent='Disconnected';
-      $('w-address').textContent='—';
-      $('w-via').textContent='—';
+      $('w-address').textContent='Not connected';
+      $('w-via').textContent='Not connected';
     }
     var hb=$('head-connect-btn');
     hb.textContent=connected&&account?('Connected · '+short(account)):'Connect';
@@ -2944,6 +2927,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
     var cb=$('connect-btn'); cb.disabled=busy||connected; cb.textContent=connected?'✓ Connected — '+short(account):'Connect';
     $('disconnect-btn').disabled=busy||!connected;
     $('call-btn').textContent='Call transaction';
+    try{ execBalance(); }catch(e){}
   }
   function providerFromGlobals(){
     var c=[]; if(window.ethereum){ if(Array.isArray(window.ethereum.providers))window.ethereum.providers.forEach(function(p){c.push(p)}); c.push(window.ethereum); }
@@ -3152,7 +3136,6 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   $('clear-btn').addEventListener('click',function(){
     $('amount').value=''; $('dest').value=''; $('purpose').value=''; $('custom-token').value='';
     $('result').classList.remove('show');
-    add('BOOT','Call form cleared.');
     $('amount').focus();
   });
   $('copy-record-btn').addEventListener('click',function(){
@@ -3170,10 +3153,10 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   /* ---------- View modes: Single / Single Screen Web / Apple Duo / Dual Devices / Dual Screens ---------- */
   var VIEW_INFO={
     single:{badge:'SINGLE SCREEN',desc:'<b>Single Screen. also works with Sidecar: move or extend this window onto your iPad, then choose Dual Screens for the two-pane layout. On a single phone, Single Screen stays the clearest view. For access from any device in a browser, choose <b>Single Screen Web</b>.',log:'View: Single Screen — everything in one window.'},
-    'single-web':{badge:'SINGLE SCREEN WEB',desc:'<b>Single Screen Web.</b> The Terminal as a standard web page — one scrolling page in any browser, on any device. No second screen, no app, no pairing. The layout is fluid: it fills the browser window, stacks cleanly on a phone, and widens on a tablet or computer, with wallet, call form, console, record, and bounty in order.',note:'Works anywhere you can open a link — <b>phone, tablet, laptop, desktop, or TV browser</b>. Bookmark it or add it to your home screen for one-tap access. If you later want a second screen, switch to Apple Duo, Dual Devices, or Dual Screens — nothing is lost.',log:'View: Single Screen Web — standard web page view for any browser on any device.'},
-    'apple-duo':{badge:'APPLE DUO',desc:'<b>Apple Duo.</b> Built for an Apple pair — <b>iPhone + iPad</b>, or <b>Mac + iPad</b> with Sidecar / Universal Control. Put <b>Operator Controls</b> on the device in your hand and <b>Live Display</b> on the other Apple device, so the console, record, and bounty board stay large and visible while you call.',note:'Apple setup: on Mac, use <b>Control Centre → Screen Mirroring / Sidecar</b> to extend to iPad, or simply open the Terminal on both Apple devices and pick opposite roles below. Sign only from the Operator device.',log:'View: Apple Duo — pick Operator Controls on one Apple device and Live Display on the other (iPhone + iPad, or Mac + iPad via Sidecar).'},
-    'dual-devices':{badge:'DUAL DEVICES',desc:'<b>Dual Devices.</b> Any two devices — phone + laptop, tablet + desktop, any mix. One device is <b>Operator Controls</b> (connect, amount, call, record); the other is <b>Live Display</b> (console, transaction record, and bounty board, enlarged). Open the Terminal on both and pick opposite roles.',note:'Roles change the layout on each device only — they do not sync data between devices. Work and sign from the Operator device; use the Display device to watch and verify. Copy the record from the Operator device when a call closes.',log:'View: Dual Devices — Operator Controls on one device, Live Display on the second. Roles are layout-only on each device.'},
-    'dual-screens':{badge:'DUAL SCREENS',desc:'<b>Dual Screens.</b> One device, two monitors — or one wide / spanned window. On a wide window the Terminal splits into <b>two panes: controls on the left</b> (wallet + call form) and <b>live output on the right</b> (console, then record), with the bounty operation full-width below. Stretch the window across both screens or maximise it on a wide display.',note:'Needs a wide window to split — below about 1120px wide it stacks again in Single order, so nothing is lost on a narrow screen. Works with an external monitor, Sidecar as a second Mac display, or a foldable / spanned window.',log:'View: Dual Screens — two-pane layout on a wide window: controls left, console and record right, bounty full-width below.'}
+    'single-web':{badge:'Single Screen Web',desc:'<b>Single Screen Web.</b> The Terminal as a standard web page — one scrolling page in any browser, on any device. No second screen, no app, no pairing. The layout is fluid: it fills the browser window, stacks cleanly on a phone, and widens on a tablet or computer, with wallet, call form, console, record, and bounty in order.',note:'Works anywhere you can open a link — <b>phone, tablet, laptop, desktop, or TV browser</b>. Bookmark it or add it to your home screen for one-tap access. If you later want a second screen, switch to Apple Duo, Dual Devices, or Dual Screens — nothing is lost.',log:'View: Single Screen Web — standard web page view for any browser on any device.'},
+    'apple-duo':{badge:'Apple Duo',desc:'<b>Apple Duo.</b> Built for an Apple pair — <b>iPhone + iPad</b>, or <b>Mac + iPad</b> with Sidecar / Universal Control. Put <b>Operator Controls</b> on the device in your hand and <b>Live Display</b> on the other Apple device, so the console, record, and bounty board stay large and visible while you call.',note:'Apple setup: on Mac, use <b>Control Centre → Screen Mirroring / Sidecar</b> to extend to iPad, or simply open the Terminal on both Apple devices and pick opposite roles below. Sign only from the Operator device.',log:'View: Apple Duo — pick Operator Controls on one Apple device and Live Display on the other (iPhone + iPad, or Mac + iPad via Sidecar).'},
+    'dual-devices':{badge:'Dual Devices',desc:'<b>Dual Devices.</b> Any two devices — phone + laptop, tablet + desktop, any mix. One device is <b>Operator Controls</b> (connect, amount, call, record); the other is <b>Live Display</b> (console, transaction record, and bounty board, enlarged). Open the Terminal on both and pick opposite roles.',note:'Roles change the layout on each device only — they do not sync data between devices. Work and sign from the Operator device; use the Display device to watch and verify. Copy the record from the Operator device when a call closes.',log:'View: Dual Devices — Operator Controls on one device, Live Display on the second. Roles are layout-only on each device.'},
+    'dual-screens':{badge:'Dual Screens',desc:'<b>Dual Screens.</b> One device, two monitors — or one wide / spanned window. On a wide window the Terminal splits into <b>two panes: controls on the left</b> (wallet + call form) and <b>live output on the right</b> (console, then record), with the bounty operation full-width below. Stretch the window across both screens or maximise it on a wide display.',note:'Needs a wide window to split — below about 1120px wide it stacks again in Single order, so nothing is lost on a narrow screen. Works with an external monitor, Sidecar as a second Mac display, or a foldable / spanned window.',log:'View: Dual Screens — two-pane layout on a wide window: controls left, console and record right, bounty full-width below.'}
   };
   var curView='single';
   function newPairLabel(){
@@ -3185,7 +3168,6 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
     document.body.setAttribute('data-role',role);
     var btns=document.querySelectorAll('[data-role-btn]');
     for(var i=0;i<btns.length;i++)btns[i].setAttribute('aria-pressed',btns[i].getAttribute('data-role-btn')===role?'true':'false');
-    add('BOOT',role==='display'?'This device: Live Display — wallet and call form hidden, console / record / bounty enlarged for watching.':'This device: Operator Controls — connect, enter amount, call and record here.');
   }
   function setView(v){
     if(!VIEW_INFO[v])v='single';
@@ -3200,29 +3182,130 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
     $('view-desc').innerHTML=VIEW_INFO[v].desc;
     var _vn=$('view-note'); if(_vn)_vn.innerHTML=VIEW_INFO[v].note||'';
     $('duo-controls').classList.toggle('show',v==='apple-duo'||v==='dual-devices');
-    add('BOOT',VIEW_INFO[v].log);
     if((v==='apple-duo'||v==='dual-devices')&&!$('pair-code').dataset.set){ newPairLabel(); $('pair-code').dataset.set='1'; }
   }
   var viewBtns=document.querySelectorAll('[data-view-opt]');
   for(var vi=0;vi<viewBtns.length;vi++)(function(btn){ btn.addEventListener('click',function(){ setView(btn.getAttribute('data-view-opt')); }); })(viewBtns[vi]);
   var roleBtns=document.querySelectorAll('[data-role-btn]');
   for(var rj=0;rj<roleBtns.length;rj++)(function(btn){ btn.addEventListener('click',function(){ setRole(btn.getAttribute('data-role-btn')); }); })(roleBtns[rj]);
-  var npb=$('new-pair-btn'); if(npb)npb.addEventListener('click',function(){ newPairLabel(); add('BOOT','Pair · '+$('pair-code').textContent); });
+  var npb=$('new-pair-btn'); if(npb)npb.addEventListener('click',function(){ newPairLabel(); });
   document.body.setAttribute('data-view','single');
   try{
     if(window.matchMedia('(horizontal-viewport-segments: 2)').matches){} }catch(e){}
 
   function boot(){
     consoleEl.innerHTML=''; logLines=[];
-    add('BOOT','iOTFZXX Terminal — Blessed Phoenix Trust Co. · operator console');
     
     
     
     
     
-    add('BOOT','Ready');
     renderWallet(); renderLedger();
   }
+  /* ---------- Swap / Cash Out on collateral (call on execution) ---------- */
+  var execMode='swap';
+  function execQuote(){
+    var a=parseFloat(($('exec-amount').value||'').trim());
+    var q=$('exec-quote');
+    if(!(a>0)){ q.textContent=execMode==='swap' ? '1 MUSDV = $1.00 · '+$('exec-asset').value+' · same wallet' : '1 MUSDV = $1.00 · Cross River checking'; return; }
+    q.textContent=execMode==='swap'
+      ? num.format(a)+' MUSDV → '+$('exec-asset').value+' · $1.00 mark · same wallet'
+      : num.format(a)+' MUSDV → $'+num.format(a)+' · Cross River checking';
+  }
+  function execBalance(){
+    var el=$('exec-balance');
+    if(!connected||!account){ el.textContent='Connect wallet'; return; }
+    var chainSel=$('chain').value;
+    var addr=(TOKEN_BY_CHAIN[chainSel]&&TOKEN_BY_CHAIN[chainSel].MUSDV)||TOKEN_ADDR.MUSDV;
+    var data='0x70a08231'+account.slice(2).toLowerCase().padStart(64,'0');
+    rpcCall(chainSel,'eth_call',[{to:addr,data:data},'latest']).then(function(h){
+      return tokenDecimals(chainSel,addr).then(function(dec){
+        var v=Number(BigInt(h))/Math.pow(10,dec);
+        el.textContent=num.format(v)+' MUSDV · '+chainSel;
+      });
+    }).catch(function(){ el.textContent='read failed — not zero'; });
+  }
+  function setExecMode(m){
+    execMode=m;
+    $('exec-swap-btn').setAttribute('aria-pressed',m==='swap'?'true':'false');
+    $('exec-cashout-btn').setAttribute('aria-pressed',m==='cashout'?'true':'false');
+    $('exec-swap-btn').className='btn '+(m==='swap'?'btn-call':'btn-ghost');
+    $('exec-cashout-btn').className='btn '+(m==='cashout'?'btn-call':'btn-ghost');
+    $('exec-asset-field').hidden=m!=='swap';
+    $('exec-dest-field').hidden=m!=='cashout';
+    $('exec-wallet-field').hidden=m!=='cashout';
+    $('exec-btn').textContent=m==='swap'?'Swap':'Cash Out';
+    execQuote(); execBalance();
+  }
+  $('exec-swap-btn').addEventListener('click',function(){ setExecMode('swap'); });
+  $('exec-cashout-btn').addEventListener('click',function(){ setExecMode('cashout'); });
+  $('exec-amount').addEventListener('input',execQuote);
+  $('exec-asset').addEventListener('change',execQuote);
+  $('chain').addEventListener('change',execBalance);
+  window.addEventListener('tw5-ready',execBalance);
+  function setExecStatus(t){ var el=$('exec-status'); if(el)el.textContent=t; }
+  $('exec-btn').addEventListener('click',function(){
+    if(busy)return;
+    var amountStr=($('exec-amount').value||'').trim();
+    var amount=parseFloat(amountStr);
+    if(!(amount>0)){ add('WARN','Enter an amount above 0.','warn-t'); $('exec-amount').focus(); return; }
+    if(pending){ add('WARN','Call '+pending.id+' is pending — one call at a time.','warn-t'); return; }
+    var chainSel=$('chain').value;
+    var tokenAddr=(TOKEN_BY_CHAIN[chainSel]&&TOKEN_BY_CHAIN[chainSel].MUSDV)||'';
+    if(!tokenAddr){ setExecStatus('This route is not open yet on '+chainSel+'. Nothing was submitted, no signature requested.'); return; }
+    var dest='', masked='';
+    if(execMode==='cashout'){
+      var acct=($('exec-dest').value||'').trim();
+      dest=($('exec-wallet').value||'').trim();
+      if(acct.length<4){ add('WARN','Enter the destination account.','warn-t'); $('exec-dest').focus(); return; }
+      masked='••••'+acct.slice(-4); $('exec-dest').value='';
+      if(!/^0x[0-9a-fA-F]{40}$/.test(dest)){ add('WARN','Enter the settlement wallet as a full 0x… address.','warn-t'); $('exec-wallet').focus(); return; }
+    }
+    busy=true; renderWallet();
+    connectWallet().then(function(ok){
+      if(!ok||!connected){ busy=false; renderWallet(); return; }
+      execBalance();
+      if(execMode==='swap'){
+        /* Execute leg sources a fresh signed call through the Engine
+           club key (Dec 20 route verification); endpoint not deployed,
+           so gate plainly before any signature. Proven direct call
+           (Cash Out / Call transaction) is never gated. */
+        busy=false; renderWallet();
+        setExecStatus('Swap execute route is not open yet. Nothing was submitted, no signature requested. Quote stands at the $1.00 mark on CBB3 collateral.');
+        add('WARN','Swap · '+num.format(amount)+' MUSDV → '+$('exec-asset').value+' · execute route not open yet — nothing submitted.','warn-t');
+        return;
+      }
+      callSeq++;
+      var c={id:'CALL-'+('00'+callSeq).slice(-3),amount:num.format(amount),token:'MUSDV',tokenAddr:tokenAddr,chain:chainSel,dest:dest,purpose:'Cash Out · Cross River checking '+masked,wallet:account,time:new Date().toLocaleString('en-US',{hour12:false}),hash:null,sig:null};
+      add('CALL',c.id+' · Cash Out · '+c.amount+' MUSDV · '+c.chain+' → '+masked);
+      return signMessage(callMemo(c)).then(function(sig){
+        c.sig=sig; lastSig=sig; calls.push(c); pending=c;
+        add('SIGN','Approved ✓ — '+c.id,'pass');
+        setAutoStatus(c.id+' · Approved · transfer');
+        setExecStatus(c.id+' · Approved · transfer');
+        renderLedger();
+        return tokenDecimals(c.chain,c.tokenAddr).then(function(dec){
+          return sendTransfer(c,amountUnits(amountStr,dec));
+        }).then(function(hash){
+          c.hash=hash;
+          add('EXEC','Transfer sent · '+hash,'pass');
+          setExecStatus(c.id+' · Performed · '+hash);
+          return waitReceipt(c.chain,hash);
+        }).then(function(rc){
+          pending=null; busy=false;
+          if(rc&&rc.status==='0x1'){ add('EXEC','Performed ✓ — '+c.id+' · '+c.hash,'pass'); }
+          else { add('EXEC','Sent — receipt pending · '+c.id,'warn-t'); }
+          renderLedger(); execBalance();
+        });
+      }).catch(function(err){
+        pending=null; busy=false;
+        add('WARN','Cash Out not completed: '+((err&&err.message)||'request failed'),'warn-t');
+        setExecStatus('Not completed — nothing recorded as performed.');
+        renderLedger();
+      });
+    }).catch(function(err){ busy=false; renderWallet(); add('WARN','Not completed: '+((err&&err.message)||'wallet request failed'),'warn-t'); });
+  });
+  setExecMode('swap');
   boot();
 })();
 </script>
@@ -3406,7 +3489,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
     function done(ok,msg){
       btn.disabled=false; btn.textContent='Refresh live';
       $('dex-status').innerHTML=msg;
-      if(ok){ $('dex-badge').textContent='LIVE · GECKOTERMINAL'; $('dex-badge').className='badge on'; }
+      if(ok){ $('dex-badge').textContent='Live · GeckoTerminal'; $('dex-badge').className='badge on'; }
     }
     fetch(base,{headers:{'Accept':'application/json'}}).then(function(r){
       if(!r.ok)throw new Error('HTTP '+r.status);
@@ -3425,9 +3508,9 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
         p.ohlcv=j.data.attributes.ohlcv_list.map(function(r){return [r[0],r[1],r[2],r[3],r[4],r[5]]});
       }
       render();
-      done(true,'<b>Live from GeckoTerminal</b> — pool and candles re-read just now ('+new Date().toLocaleString('en-US',{hour12:false})+' local). The asset tiles above keep the Nov 20, 2026 snapshot values.');
+      done(true,'Live · GeckoTerminal · '+new Date().toLocaleString('en-US',{hour12:false}));
     }).catch(function(err){
-      done(false,'Live refresh could not reach GeckoTerminal from this view ('+((err&&err.message)||'network error')+') — the <b>Nov 20, 2026 snapshot stays on screen</b>. Open the pool on GeckoTerminal with the link above for the current market.');
+      done(false,'Read failed · Snapshot · Nov 20, 2026 stands');
     });
   });
 
@@ -3435,110 +3518,6 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
 })();
 </script>
 <script>(function(){document.querySelectorAll("[data-asset]").forEach(function(el){var u=(window.__A||{})[el.getAttribute("data-asset")];if(!u)return;if(el.tagName==="LINK")el.href=u;else el.src=u;});
-  /* ---------- Swap / Cash Out on collateral (call on execution) ---------- */
-  var execMode='swap';
-  function execQuote(){
-    var a=parseFloat(($('exec-amount').value||'').trim());
-    var q=$('exec-quote');
-    if(!(a>0)){ q.textContent='—'; return; }
-    q.textContent=execMode==='swap'
-      ? num.format(a)+' MUSDV → '+$('exec-asset').value+' · $1.00 mark · minimum above 0'
-      : num.format(a)+' MUSDV → $'+num.format(a)+' · Cross River checking';
-  }
-  function execBalance(){
-    var el=$('exec-balance');
-    if(!connected||!account){ el.textContent='— connect'; return; }
-    var chainSel=$('chain').value;
-    var addr=(TOKEN_BY_CHAIN[chainSel]&&TOKEN_BY_CHAIN[chainSel].MUSDV)||TOKEN_ADDR.MUSDV;
-    var data='0x70a08231'+account.slice(2).toLowerCase().padStart(64,'0');
-    rpcCall(chainSel,'eth_call',[{to:addr,data:data},'latest']).then(function(h){
-      return tokenDecimals(chainSel,addr).then(function(dec){
-        var v=Number(BigInt(h))/Math.pow(10,dec);
-        el.textContent=num.format(v)+' MUSDV · '+chainSel;
-      });
-    }).catch(function(){ el.textContent='read failed — not zero'; });
-  }
-  function setExecMode(m){
-    execMode=m;
-    $('exec-swap-btn').setAttribute('aria-pressed',m==='swap'?'true':'false');
-    $('exec-cashout-btn').setAttribute('aria-pressed',m==='cashout'?'true':'false');
-    $('exec-swap-btn').className='btn '+(m==='swap'?'btn-call':'btn-ghost');
-    $('exec-cashout-btn').className='btn '+(m==='cashout'?'btn-call':'btn-ghost');
-    $('exec-asset-field').hidden=m!=='swap';
-    $('exec-dest-field').hidden=m!=='cashout';
-    $('exec-wallet-field').hidden=m!=='cashout';
-    $('exec-btn').textContent=m==='swap'?'Swap':'Cash Out';
-    execQuote(); execBalance();
-  }
-  $('exec-swap-btn').addEventListener('click',function(){ setExecMode('swap'); });
-  $('exec-cashout-btn').addEventListener('click',function(){ setExecMode('cashout'); });
-  $('exec-amount').addEventListener('input',execQuote);
-  $('exec-asset').addEventListener('change',execQuote);
-  $('chain').addEventListener('change',execBalance);
-  window.addEventListener('tw5-ready',execBalance);
-  function setExecStatus(t){ var el=$('exec-status'); if(el)el.textContent=t; }
-  $('exec-btn').addEventListener('click',function(){
-    if(busy)return;
-    var amountStr=($('exec-amount').value||'').trim();
-    var amount=parseFloat(amountStr);
-    if(!(amount>0)){ add('WARN','Enter an amount above 0.','warn-t'); $('exec-amount').focus(); return; }
-    if(pending){ add('WARN','Call '+pending.id+' is pending — one call at a time.','warn-t'); return; }
-    var chainSel=$('chain').value;
-    var tokenAddr=(TOKEN_BY_CHAIN[chainSel]&&TOKEN_BY_CHAIN[chainSel].MUSDV)||'';
-    if(!tokenAddr){ setExecStatus('This route is not open yet on '+chainSel+'. Nothing was submitted, no signature requested.'); return; }
-    var dest='', masked='';
-    if(execMode==='cashout'){
-      var acct=($('exec-dest').value||'').trim();
-      dest=($('exec-wallet').value||'').trim();
-      if(acct.length<4){ add('WARN','Enter the destination account.','warn-t'); $('exec-dest').focus(); return; }
-      masked='••••'+acct.slice(-4); $('exec-dest').value='';
-      if(!/^0x[0-9a-fA-F]{40}$/.test(dest)){ add('WARN','Enter the settlement wallet as a full 0x… address.','warn-t'); $('exec-wallet').focus(); return; }
-    }
-    busy=true; renderWallet();
-    connectWallet().then(function(ok){
-      if(!ok||!connected){ busy=false; renderWallet(); return; }
-      execBalance();
-      if(execMode==='swap'){
-        /* Execute leg sources a fresh signed call through the Engine
-           club key (Dec 20 route verification); endpoint not deployed,
-           so gate plainly before any signature. Proven direct call
-           (Cash Out / Call transaction) is never gated. */
-        busy=false; renderWallet();
-        setExecStatus('Swap execute route is not open yet. Nothing was submitted, no signature requested. Quote stands at the $1.00 mark on CBB3 collateral.');
-        add('WARN','Swap · '+num.format(amount)+' MUSDV → '+$('exec-asset').value+' · execute route not open yet — nothing submitted.','warn-t');
-        return;
-      }
-      callSeq++;
-      var c={id:'CALL-'+('00'+callSeq).slice(-3),amount:num.format(amount),token:'MUSDV',tokenAddr:tokenAddr,chain:chainSel,dest:dest,purpose:'Cash Out · Cross River checking '+masked,wallet:account,time:new Date().toLocaleString('en-US',{hour12:false}),hash:null,sig:null};
-      add('CALL',c.id+' · Cash Out · '+c.amount+' MUSDV · '+c.chain+' → '+masked);
-      return signMessage(callMemo(c)).then(function(sig){
-        c.sig=sig; lastSig=sig; calls.push(c); pending=c;
-        add('SIGN','Approved ✓ — '+c.id,'pass');
-        setAutoStatus(c.id+' · Approved · transfer');
-        setExecStatus(c.id+' · Approved · transfer');
-        renderLedger();
-        return tokenDecimals(c.chain,c.tokenAddr).then(function(dec){
-          return sendTransfer(c,amountUnits(amountStr,dec));
-        }).then(function(hash){
-          c.hash=hash;
-          add('EXEC','Transfer sent · '+hash,'pass');
-          setExecStatus(c.id+' · Performed · '+hash);
-          return waitReceipt(c.chain,hash);
-        }).then(function(rc){
-          pending=null; busy=false;
-          if(rc&&rc.status==='0x1'){ add('EXEC','Performed ✓ — '+c.id+' · '+c.hash,'pass'); }
-          else { add('EXEC','Sent — receipt pending · '+c.id,'warn-t'); }
-          renderLedger(); execBalance();
-        });
-      }).catch(function(err){
-        pending=null; busy=false;
-        add('WARN','Cash Out not completed: '+((err&&err.message)||'request failed'),'warn-t');
-        setExecStatus('Not completed — nothing recorded as performed.');
-        renderLedger();
-      });
-    }).catch(function(err){ busy=false; renderWallet(); add('WARN','Not completed: '+((err&&err.message)||'wallet request failed'),'warn-t'); });
-  });
-  setExecMode('swap');
 })();</script><style id="dark-ground-final">html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,section,.wrap{background:#050505 !important;color-scheme:dark}:root{--bg:#050505;--page:#050505}</style><style id="sc-sheet-se">
 #live-terminal .live-connect-sheet.sheet{background:#0e0e12;border:1px solid #26262e;border-radius:12px;max-width:420px;padding:22px}
 #live-terminal .sheet-head{display:flex;align-items:flex-start;gap:12px}
@@ -3566,8 +3545,39 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
 #live-terminal .sheet-msg{margin-top:14px;font-size:13px;color:#c9c9d2}
 #live-terminal .sc-acct{display:none}
 </style>
-<script src="assets/marks-6.js?v=20261221f"></script>
+<script src="assets/marks-6.js?v=20261221g"></script>
 <script>(function(){var m=window.__SC_MARKS||{};document.querySelectorAll("[data-sc]").forEach(function(el){if(m[el.dataset.sc])el.src=m[el.dataset.sc];});
 document.querySelectorAll('.authbtn[data-tw]').forEach(function(b){var id=b.dataset.tw;if(["discord","telegram","farcaster","x","phone","coinbase-auth"].indexOf(id)>=0){b.addEventListener("click",function(){var s=document.getElementById("sc-msg");if(s)s.textContent="\u201c"+id+"\u201d sign-in runs through the in-app wallet in the live app \u2014 connect an external wallet below on this page.";});}});})();</script>
+<style id="terminal-standards">
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+[hidden]{display:none!important}
+body,#live-terminal{font-family:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+#live-terminal .sec-title{font-size:15.5px;font-weight:700;letter-spacing:0}
+#live-terminal .panel-title,#live-terminal .bounty-h{font-family:"IBM Plex Sans",sans-serif;font-size:12.5px;font-weight:600;letter-spacing:0;text-transform:none;color:#f2f2f0}
+#live-terminal .field label,#live-terminal .kv .k,#live-terminal .bstat .k,#live-terminal .dex-stat .k,#live-terminal .dc-label{font-family:"IBM Plex Sans",sans-serif;font-size:11px;font-weight:600;letter-spacing:.02em;text-transform:none;color:#a1a1a0}
+#live-terminal .badge{font-family:"IBM Plex Sans",sans-serif;font-size:11px;font-weight:600;letter-spacing:0}
+#live-terminal .btn,#live-terminal .icon-btn{border-radius:9px}
+#live-terminal .t-head{justify-content:flex-end}
+#live-terminal .console:empty{display:none}
+#live-terminal .exec-panel .btn[aria-pressed="true"]{background:#d552ef;border-color:#d552ef;color:#fff}
+#live-terminal .exec-panel .btn[aria-pressed="false"]{background:transparent;border-color:#333334;color:#a1a1a0}
+#live-terminal .dex-assets{display:grid;grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:8px;margin-top:11px}
+#live-terminal .dex-asset{border:1px solid #262627;background:#131314;border-radius:9px;padding:9px 11px;min-width:0}
+#live-terminal .dex-asset .sym{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:700;color:#fff;display:block}
+#live-terminal .dex-asset .nm{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:#a1a1a0;display:block;margin-top:2px;line-height:1.45;overflow-wrap:anywhere}
+#live-terminal .dex-asset .pr{font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:600;color:#3fb97a;display:block;margin-top:5px}
+#live-terminal .dex-asset .fdv{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:#a1a1a0;display:block;margin-top:2px}
+#live-terminal .dex-pool{text-align:left;border-radius:9px}
+#live-terminal .dex-pool small{display:block;margin-top:3px}
+#live-terminal .dex-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px;margin-top:11px}
+#live-terminal .dex-stat{border:1px solid #262627;background:#131314;border-radius:9px;padding:8px 10px;min-width:0}
+#live-terminal .dex-stat .k{display:block}
+#live-terminal .dex-stat .v{font-family:"IBM Plex Mono",monospace;font-size:13.5px;font-weight:600;color:#fff;display:block;margin-top:3px;overflow-wrap:anywhere}
+#live-terminal .dex-links a{color:#eba6f7;border:1px solid #262627;border-radius:9px;padding:8px 12px;text-decoration:none;font-size:12px;font-weight:600}
+#live-terminal .empty{font-size:12.5px;color:#a1a1a0}
+.footer-rows .icon-row{height:30px;flex-wrap:nowrap;row-gap:0}
+.footer-rows .icon-row img,.footer-rows .icon-row svg{background:transparent}
+@media(max-width:680px){.footer-rows .icon-row{gap:7px}}
+</style>
 </body>
 </html>
