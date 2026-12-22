@@ -3766,5 +3766,118 @@ footer .icon-row img,footer .icon-row svg{background:transparent;mix-blend-mode:
 @media(min-width:821px){.kit-inline-nav{display:flex}.menu-btn{display:none!important}.menu-panel,.kit-drawer-scrim{display:none!important}.shell-right{margin-left:0}}
 @media(max-width:820px){.kit-inline-nav{display:none}}
 </style>
+<style id="overflow-guard">
+/* Horizontal containment (Dec 22, 2026): every card, panel, table, form,
+   input, button, sheet, and drawer fits its container at phone and desktop
+   widths. Root rules only — box-sizing, min-width:0 on flex/grid children,
+   minmax(0,…) tracks, max-width:100% on controls and media, long IDs and
+   addresses wrap. Design, labels, and functions unchanged. */
+*,*::before,*::after{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:clip}
+img,svg,video,canvas,iframe{max-width:100%}
+button,input,select,textarea{max-width:100%;min-width:0}
+input,select,textarea{text-overflow:ellipsis}
+select{overflow:hidden;white-space:nowrap}
+/* Native date/time inputs (Ledger overhang pattern): iOS gives these an
+   intrinsic minimum width; the field, not the control, sets the width. */
+input[type="date"],input[type="datetime-local"],input[type="time"],input[type="month"],input[type="week"]{display:block;width:100%;max-width:100%;min-width:0}
+input[type="date"]::-webkit-date-and-time-value,input[type="datetime-local"]::-webkit-date-and-time-value,input[type="time"]::-webkit-date-and-time-value,input[type="month"]::-webkit-date-and-time-value,input[type="week"]::-webkit-date-and-time-value{min-width:0;text-align:left}
+input[type="date"]::-webkit-calendar-picker-indicator,input[type="datetime-local"]::-webkit-calendar-picker-indicator,input[type="time"]::-webkit-calendar-picker-indicator,input[type="month"]::-webkit-calendar-picker-indicator,input[type="week"]::-webkit-calendar-picker-indicator{flex:none;margin-left:4px}
+/* Containers */
+.wrap,.shellbar-inner,.crumb-inner,footer,#live-terminal,#live-terminal .wrap{width:100%;min-width:0}
+.section,.panel,.summary,.detail,.table,.agg-wallet,.dex-main,.sev,.btc-card,.agg-gate,.agg-total,.agg-legend,.g-chart,.d-chart,.console,.entry,.result,.fallback,.duo-controls,.kit-wallet-id,.terminal{max-width:100%;min-width:0}
+.sec-head,.panel-head,.d-head,.dex-main-head,.t-head,.head,.src-line,.crumb-inner{min-width:0}
+.sec-head>*,.panel-head>*,.d-head>*,.dex-main-head>*,.t-head>*,.head>*{min-width:0}
+/* Header: brand and actions hold, inline nav takes the remaining width and
+   scrolls inside itself rather than pushing past the right edge; the header
+   clock stands down where the inline nav stands (live clock remains in
+   Management Directions). */
+.shellbar-inner{min-width:0}
+.shell-brand{flex:0 1 auto;min-width:0}
+.kit-brand-row{min-width:0;max-width:100%}
+.shell-right{flex:none;min-width:0}
+.kit-inline-nav{flex:1 1 auto;min-width:0;justify-content:flex-end;justify-content:safe flex-end;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.kit-inline-nav::-webkit-scrollbar{display:none}
+.kit-inline-nav a{flex:none}
+@media(min-width:821px){.clock{display:none}}
+/* Grids: tracks may shrink below content; auto-fit floors cap at container */
+.summary{grid-template-columns:repeat(3,minmax(0,1fr))}
+.op-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.op-rows{min-width:0}
+.op-row{grid-template-columns:minmax(0,148px) minmax(0,1fr)}
+.graph-grid{grid-template-columns:minmax(0,1fr) minmax(0,308px)}
+.graph-grid>*{min-width:0}
+.house{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+.d-stats{grid-template-columns:repeat(auto-fit,minmax(min(128px,100%),1fr))}
+#live-terminal .wallets,#live-terminal .kv,#live-terminal .form{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#live-terminal .dex-assets,#live-terminal #dex-panel .dex-assets,#live-terminal #pool-collaterals .dex-assets,#live-terminal .view-options{grid-template-columns:repeat(auto-fit,minmax(min(158px,100%),1fr))}
+#live-terminal .dex-stats,#live-terminal #dex-panel .dex-stats,#live-terminal #pool-collaterals .dex-stats{grid-template-columns:repeat(auto-fit,minmax(min(118px,100%),1fr))}
+#live-terminal .bounty-stats{grid-template-columns:repeat(auto-fit,minmax(min(100px,100%),1fr))}
+#live-terminal .authgrid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.kit-login-toggle{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:1020px){.graph-grid{grid-template-columns:minmax(0,1fr)}.summary{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.op-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){#live-terminal .view-options{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:560px){#live-terminal .wallets,#live-terminal .kv,#live-terminal .form{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.op-row{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){#live-terminal .view-options{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:1120px){body[data-view="dual-screens"] #live-terminal .terminal{grid-template-columns:minmax(min(430px,100%),540px) minmax(0,1fr)}}
+/* Screener table: scrolls inside its card on desktop, wraps on phones */
+.table{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch}
+@media(min-width:901px){.thead,.row{min-width:1020px}}
+.thead,.row{grid-template-columns:minmax(0,2.3fr) minmax(0,1.05fr) minmax(0,.62fr) minmax(0,.62fr) minmax(0,.72fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1fr) minmax(0,.62fr) minmax(0,.55fr)}
+.thead button{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .pair{min-width:0}
+@media(max-width:900px){.row{grid-template-columns:repeat(3,minmax(0,1fr));min-width:0}.num{white-space:normal;overflow-wrap:anywhere}}
+/* Flex rows and controls */
+.controls,.search,.ctl,.seg,.tabs,.g-controls,.g-legend,.actions,.head-actions,.op-actions,.gate-actions,.wallet-row,.email-row,.hash-row,.apply,.dex-poolbar,.dex-links,.role-row,.pair-row,.agg-unlocked-bar,.hold,.agg-row summary,.agg-wallet summary,.agg-group-head,.coa li,.sev-row,.entry .top,.kit-wallet-id,.sheet-head,.kit-drawer-head,.menu-panel a,.menu-panel button{min-width:0;max-width:100%}
+.controls>*,.g-controls>*,.actions>*,.head-actions>*,.op-actions>*,.gate-actions>*,.dex-links>*,.agg-unlocked-bar>*{min-width:0}
+.search input,.wallet-row input,#live-terminal .email-row input,#live-terminal .hash-row input,#live-terminal .apply input{flex:1 1 150px;min-width:0;width:auto}
+.ctl select{width:100%;min-width:0}
+.seg{max-width:100%}
+.seg button{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+.tab{max-width:100%;min-width:0;overflow:hidden;text-overflow:ellipsis}
+#live-terminal .field{min-width:0}
+#live-terminal .field input,#live-terminal .field select,.kit-login-sheet input{display:block;width:100%;max-width:100%;min-width:0}
+#live-terminal .field .amt-wrap{display:flex;min-width:0;max-width:100%}
+#live-terminal .field .amt-wrap input{flex:1 1 auto;min-width:0;width:auto}
+#live-terminal .dex-pool,#live-terminal .role-btn{flex:1 1 min(180px,100%);min-width:0}
+#live-terminal .pair-note{flex:1 1 min(220px,100%);min-width:0}
+#live-terminal .sev-desc{flex:1 1 min(160px,100%);min-width:0}
+.agg-total .sub{flex:1 1 min(260px,100%);min-width:0}
+.btn,.icon-btn,.view-opt,.wallet-opt,.dex-pool,.role-btn,.authbtn,.wbtn,.kit-head-login,.kit-head-connect,.kit-drawer-login,.kit-drawer-connect,.kit-login-submit,.kit-login-toggle button,.menu-refresh,.hcard{min-width:0;max-width:100%;overflow-wrap:anywhere}
+#live-terminal .wallet-opt,#live-terminal .view-opt{min-width:0}
+#live-terminal .wallet-txt{min-width:0}
+.kit-wname{min-width:0;flex:1 1 auto}
+.kit-wname small{overflow-wrap:anywhere}
+.wbtn small{min-width:0;overflow-wrap:anywhere}
+/* Sheets and drawer */
+#live-terminal .live-connect-sheet.sheet,.kit-login-sheet{width:min(420px,calc(100vw - 32px));max-width:calc(100vw - 32px);overflow-x:hidden}
+.sheet-head>div{min-width:0;flex:1 1 auto}
+#live-terminal .authbtn{min-width:0;overflow:hidden}
+#live-terminal .authbtn .glyph,#live-terminal .sc-mark{max-width:100%}
+@media(max-width:380px){#live-terminal .authbtn{font-size:9.5px}}
+.menu-panel{max-width:100vw;overflow-x:hidden}
+.kit-drawer-head{min-width:0}
+.kit-drawer-word{min-width:0;overflow:hidden;text-overflow:ellipsis}
+#kit-splash{padding:20px;max-width:100vw;overflow-x:clip}
+#kit-splash p{max-width:100%;overflow-wrap:anywhere}
+/* Long IDs, addresses, labels, and values wrap inside their card */
+.sum-label,.sum-value,.sum-sub,.sec-title,.panel-title,.op-row dt,.op-row dd,.op-chips li,.hcard .name,.hcard .price,.hcard .stats,.d-pair,.d-price,.d-meta,.addr,.hold .sym,.hold .net,.hold .qty,.hold .val,.agg-row .sym,.agg-row .net,.agg-row .qty,.agg-row .val,.agg-wallet .wmeta,.agg-group-name,.agg-chain,.agg-state,.agg-total .v,.agg-unlocked-bar .who,.coa .name,.coa .bal,.g-chip,.g-chip .lp,.status,.src-line,.crumb-inner span,.head h1,.head p,#live-terminal .kv .v,#live-terminal .badge,#live-terminal .dex-asset .sym,#live-terminal .dex-asset .nm,#live-terminal .dex-asset .pr,#live-terminal .dex-asset .fdv,#live-terminal .dex-pair,#live-terminal .dex-price,#live-terminal .dex-sub,#live-terminal .dex-stat .k,#live-terminal .dex-stat .v,#live-terminal .bstat .k,#live-terminal .bstat .v,#live-terminal .sev-name,#live-terminal .sev-amt,#live-terminal .entry,#live-terminal .result,#live-terminal .fallback,#live-terminal .console,#live-terminal .brow,#live-terminal .pair-code,#live-terminal .wallet-opt small,#live-terminal .view-opt small,#live-terminal .dex-pool small,.kit-wallet-id-value,.kit-wallet-id-source,.kit-wallet-id-status,.kit-terms,.sheet-msg,.sc-powered-line,.dstat .k,.dstat .v{overflow-wrap:anywhere;min-width:0;max-width:100%}
+#live-terminal .badge,.agg-marker,.sc-powered-line{white-space:normal}
+.agg-marker{text-align:center}
+.coa .name{flex:1 1 auto;min-width:0}
+.coa .bal{flex:0 1 auto;min-width:0}
+.hold .val,.agg-row .val{flex:0 1 auto;min-width:0}
+#live-terminal .sev-name{min-width:0;flex:0 1 auto}
+#live-terminal .sev-amt{flex:0 1 auto}
+#live-terminal .run-front .rn,#live-terminal .run-front .rs{max-width:calc(100% - 16px);white-space:normal;text-align:center;overflow-wrap:anywhere}
+#live-terminal .runs-grid{max-width:min(360px,100%)}
+.footer-wordmark{max-width:min(60vw,100%)}
+.icon-row{max-width:100%;min-width:0}
+.icon-row img,.icon-row svg{min-width:0;max-width:100%}
+.kit-footer-wavy{max-width:100%}
+.g-chart svg,.d-chart svg,#live-terminal .dex-chart svg{width:100%;max-width:100%;height:auto;display:block}
+</style>
 </body>
 </html>
