@@ -722,7 +722,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   </div>
 
   <!-- Facility mark / appraisal reference -->
-  <section class="summary" aria-label="MPM-VAB appraisal reference">
+  <section class="summary" aria-label="MPM-VAB">
     <div class="sum-cell">
       <div class="sum-label">Facility Mark — Current Cycle</div>
       <div class="sum-value">$12,207.75 <span class="unit">/ MWh</span></div>
@@ -753,7 +753,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     <div class="op-grid">
       <dl class="op-rows">
         <div class="op-row"><dt>Account</dt><dd><b>MK</b></dd></div>
-        <div class="op-row"><dt>Access</dt><dd><b>Read-only first</b></dd></div>
+        <div class="op-row"><dt>Access</dt><dd><b>Read-only</b></dd></div>
         <div class="op-row"><dt>Limit</dt><dd><b class="mono">$10M/day</b></dd></div>
         <div class="op-row"><dt>Stop</dt><dd><b class="mono">7%</b></dd></div>
       </dl>
@@ -779,7 +779,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       </ul>
     </div>
     <div class="op-actions">
-      <button class="btn" type="button" disabled aria-disabled="true">Connect — pending approval</button>
+      <button class="btn" type="button" disabled aria-disabled="true">Connect · Pending approval</button>
     </div>
   </section>
 <div id="live-terminal">
@@ -801,7 +801,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       <span class="t-clock" id="live-clock">--:--:--</span>
       <button type="button" class="icon-btn connect" id="head-connect-btn">Connect</button>
       <button type="button" class="icon-btn" id="copy-btn" disabled>Copy log</button>
-    </div><div class="panel view-panel" id="view-panel" aria-label="Viewing options">
+    </div><div class="panel view-panel" id="view-panel" aria-label="View">
       <div class="panel-head">
         <p class="panel-title">View</p>
         <span class="spacer"></span>
@@ -814,22 +814,22 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         <button type="button" class="view-opt" data-view-opt="dual-devices" aria-pressed="false">Dual Devices</button>
         <button type="button" class="view-opt" data-view-opt="dual-screens" aria-pressed="false">Dual Screens</button>
       </div>
-      <p class="view-desc" id="view-desc"><b>Single Screen.
+      <p class="view-desc" id="view-desc"></p>
 
       <div class="duo-controls" id="duo-controls">
         <span class="dc-label">This device</span>
-        <div class="role-row" role="group" aria-label="Role for this device">
+        <div class="role-row" role="group" aria-label="Role">
           <button type="button" class="role-btn" data-role-btn="operator" aria-pressed="true">⌨&nbsp; Operator Controls</button>
           <button type="button" class="role-btn" data-role-btn="display" aria-pressed="false">◉&nbsp; Live Display</button>
         </div>
         <div class="pair-row">
-          <span class="pair-code" id="pair-code" aria-label="Pair label for this duo">DUO-0000</span>
+          <span class="pair-code" id="pair-code" aria-label="Pair label">DUO-0000</span>
           
           <button type="button" class="icon-btn" id="new-pair-btn" style="border-color:var(--line)">New label</button>
         </div>
       </div>
       
-    </div><div class="panel wallet-panel" id="wallet-panel" aria-label="Wallet connect">
+    </div><div class="panel wallet-panel" id="wallet-panel" aria-label="Wallet">
       <div class="panel-head">
         <p class="panel-title">Wallet</p>
         <span class="spacer"></span>
@@ -837,7 +837,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       </div>
       <div class="kit-wallet-id" aria-label="Wallet ID">
         <img data-kit="wavyMagenta" alt="" />
-        <div class="kit-wallet-id-main"><span class="kit-wallet-id-label">Wallet ID</span><span class="kit-wallet-id-value" id="kitWalletIdValue">—</span><span class="kit-wallet-id-source" id="kitWalletIdSource">Member/user ID from sign up or login</span></div>
+        <div class="kit-wallet-id-main"><span class="kit-wallet-id-label">Wallet ID</span><span class="kit-wallet-id-value" id="kitWalletIdValue">—</span><span class="kit-wallet-id-source" id="kitWalletIdSource">Member/user ID</span></div>
         <span class="kit-wallet-id-status" id="kitWalletIdStatus">Not signed in</span>
         <button type="button" class="kit-signout" id="kitSignOut" hidden>Sign out</button>
       </div>
@@ -849,8 +849,8 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   <div class="sheet-head"><img class="kit-sheet-mark" data-kit="wavyMagenta" alt=""/><div><h2 class="sheet-title" id="live-connect-title">Secure Connect</h2><a class="kit-terms" href="https://outthefreezer.site/terms" target="_blank" rel="noopener">Terms and Conditions</a></div><button type="button" class="sheet-close" id="live-connect-close" aria-label="Close">×</button></div>
   <div class="sc-acct" id="sc-acct"></div>
   <div class="sheet-section"><div class="sheet-label">In-app wallet</div><div class="authgrid"><button type="button" class="authbtn" data-tw="google" aria-pressed="false"><span class="sc-mark gm-google"><img data-sc="google" alt=""/></span>Google</button><button type="button" class="authbtn" data-tw="discord" aria-pressed="false"><span class="sc-mark gm-discord"><img data-sc="discord" alt=""/></span>Discord</button><button type="button" class="authbtn" data-tw="telegram" aria-pressed="false"><span class="sc-mark gm-telegram"><img data-sc="telegram" alt=""/></span>Telegram</button><button type="button" class="authbtn" data-tw="farcaster" aria-pressed="false"><span class="sc-mark gm-farcaster"><img data-sc="farcaster" alt=""/></span>Farcaster</button><button type="button" class="authbtn" data-tw="email" aria-pressed="false"><span class="glyph gm-email"><svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></span>Email</button><button type="button" class="authbtn" data-tw="x" aria-pressed="false"><span class="sc-mark gm-x"><img data-sc="x" alt=""/></span>X</button><button type="button" class="authbtn" data-tw="passkey" aria-pressed="false"><span class="glyph gm-passkey"><svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor" aria-hidden="true"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg></span>Passkey</button><button type="button" class="authbtn" data-tw="phone" aria-pressed="false"><span class="glyph gm-phone"><svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span>Phone</button><button type="button" class="authbtn" data-tw="apple" aria-pressed="false"><span class="sc-mark gm-apple"><img data-sc="apple" alt=""/></span>Apple</button><button type="button" class="authbtn" data-tw="coinbase-auth" aria-pressed="false"><span class="sc-mark gm-coinbase"><img data-sc="coinbase" alt=""/></span>Coinbase</button></div></div>
-  <div class="email-row" id="email-row"><input id="live-tw-email" type="email" autocomplete="email" placeholder="Email for the ThirdWeb code" aria-label="Email for the ThirdWeb in-app wallet code"/><button type="button" class="btn btn-validate" id="send-code-btn">Send code</button><input id="live-tw-code" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="Code from email" aria-label="Verification code from email"/></div>
-  <div class="email-row phone-row" id="phone-row"><input id="live-tw-phone" type="tel" autocomplete="tel" placeholder="Phone number with country code" aria-label="Phone number for the ThirdWeb in-app wallet code"/><button type="button" class="btn btn-validate" id="send-phone-code-btn">Send code</button><input id="live-tw-phone-code" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="Code from text message" aria-label="Verification code from text message"/></div>
+  <div class="email-row" id="email-row"><input id="live-tw-email" type="email" autocomplete="email" placeholder="Email" aria-label="Email"/><button type="button" class="btn btn-validate" id="send-code-btn">Send code</button><input id="live-tw-code" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="Code" aria-label="Verification code"/></div>
+  <div class="email-row phone-row" id="phone-row"><input id="live-tw-phone" type="tel" autocomplete="tel" placeholder="Phone number" aria-label="Phone number"/><button type="button" class="btn btn-validate" id="send-phone-code-btn">Send code</button><input id="live-tw-phone-code" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="Code" aria-label="Verification code"/></div>
   <div class="sheet-section"><div class="sheet-label">External wallets</div>
   <button type="button" class="wbtn" data-tw="metamask" aria-pressed="false"><span class="sc-mark sc-mark--lg wm-metamask"><img data-sc="metamask" alt=""/></span><span class="kit-wname">MetaMask<small>io.metamask</small></span></button>
   <button type="button" class="wbtn" data-tw="coinbase" aria-pressed="false"><span class="sc-mark sc-mark--lg wm-coinbase"><img data-sc="coinbasewallet" alt=""/></span><span class="kit-wname">Coinbase Wallet<small>com.coinbase.wallet</small></span></button>
@@ -887,7 +887,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 </section>
 <section class="section" id="testing" aria-labelledby="testingH">
 <div class="sec-head"><h2 class="sec-title" id="testingH">Testing</h2></div>
-<div class="live-panels"><div class="panel" id="call-panel" aria-label="Call a transaction">
+<div class="live-panels"><div class="panel" id="call-panel" aria-label="Call a Transaction">
       <div class="panel-head">
         <p class="panel-title">Call a Transaction</p>
         <span class="spacer"></span>
@@ -905,12 +905,12 @@ body[data-role="display"] #live-terminal .console{height:48vh}
             <option value="MUSDV" selected>MUSDV</option>
             <option value="USDC">USDC</option>
             <option value="MUSD">MUSD</option>
-            <option value="CUSTOM">Custom token — enter address below</option>
+            <option value="CUSTOM">Custom token</option>
           </select>
         </div>
         <div class="field" id="custom-token-field" style="display:none">
           <label for="custom-token">Custom token address</label>
-          <input id="custom-token" type="text" placeholder="0x… token contract address" autocomplete="off" />
+          <input id="custom-token" type="text" placeholder="0x…" autocomplete="off" />
         </div>
         <div class="field">
           <label for="chain">Chain</label>
@@ -927,7 +927,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         </div>
         <div class="field wide">
           <label for="dest">Destination</label>
-          <input id="dest" type="text" placeholder="0x… destination address" autocomplete="off" />
+          <input id="dest" type="text" placeholder="0x…" autocomplete="off" />
         </div>
         <div class="field wide">
           <label for="purpose">Purpose</label>
@@ -943,12 +943,12 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       
       <p id="auto-return-status" class="wmeta" role="status" aria-live="polite"></p>
       <div class="result" id="result">
-        <strong>Performed — hash returned to the record below.</strong><br />
+        <strong>Performed ✓</strong><br />
         <span class="hash" id="result-hash"></span><br />
         <span id="result-link-wrap"></span><span id="result-note"></span>
       </div>
     </div>
-      <div class="exec-panel" id="exec-panel" aria-label="Swap and Cash Out on collateral">
+      <div class="exec-panel" id="exec-panel" aria-label="Swap / Cash Out">
         <div class="actions" role="group" aria-label="Execution">
           <button type="button" class="btn btn-call" id="exec-swap-btn" aria-pressed="true">Swap</button>
           <button type="button" class="btn btn-ghost" id="exec-cashout-btn" aria-pressed="false">Cash Out</button>
@@ -961,17 +961,17 @@ body[data-role="display"] #live-terminal .console{height:48vh}
           <div class="field wide" id="exec-dest-field" hidden><label for="exec-dest">Destination account</label>
             <input id="exec-dest" type="password" autocomplete="off" placeholder="Cross River checking · ••••" /></div>
           <div class="field wide" id="exec-wallet-field" hidden><label for="exec-wallet">Settlement wallet</label>
-            <input id="exec-wallet" type="text" autocomplete="off" placeholder="0x… destination address" /></div>
+            <input id="exec-wallet" type="text" autocomplete="off" placeholder="0x…" /></div>
         </div>
         <div class="kv">
           <div class="cell"><span class="k">Quote</span><span class="v" id="exec-quote">1 MUSDV = $1.00</span></div>
-          <div class="cell"><span class="k">Balance</span><span class="v" id="exec-balance">Connect wallet</span></div>
+          <div class="cell"><span class="k">Balance</span><span class="v" id="exec-balance">Not connected</span></div>
           <div class="cell"><span class="k">Collateral</span><span class="v">CBB3 · held weight</span></div>
         </div>
         <div class="actions"><button type="button" class="btn btn-call" id="exec-btn">Swap</button></div>
         <p id="exec-status" class="wmeta" role="status" aria-live="polite"></p>
       </div>
-</div><div class="console" id="console" role="log" aria-live="polite" aria-label="Terminal output"></div><div class="bounty" id="bounty-panel" aria-label="Bug bounty test operation">
+</div><div class="console" id="console" role="log" aria-live="polite" aria-label="Terminal output"></div><div class="bounty" id="bounty-panel" aria-label="Bug Bounty">
       <div class="panel-head">
         <p class="panel-title">Bug Bounty</p>
         <span class="spacer"></span>
@@ -1010,7 +1010,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 </section>
 <section class="section" id="amended-transactions" aria-labelledby="amended-transactionsH">
 <div class="sec-head"><h2 class="sec-title" id="amended-transactionsH">Amended Transactions</h2></div>
-<div class="live-panels"><div class="panel" id="record-panel" aria-label="Transaction record">
+<div class="live-panels"><div class="panel" id="record-panel" aria-label="Transaction Record">
       <div class="panel-head">
         <p class="panel-title">Transaction Record</p>
         <span class="spacer"></span>
@@ -1023,7 +1023,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 </section>
 <section class="section" id="pool-collaterals" aria-labelledby="pool-collateralsH">
 <div class="sec-head"><h2 class="sec-title" id="pool-collateralsH">Pool Collaterals</h2></div>
-<div class="live-panels"><div class="dex" id="dex-panel" aria-label="DEX view of assets">
+<div class="live-panels"><div class="dex" id="dex-panel" aria-label="DEX View">
       <div class="panel-head">
         <p class="panel-title">DEX View</p>
         <span class="spacer"></span>
@@ -1049,9 +1049,9 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         <div class="dex-main-head">
           <span class="dex-pair" id="dex-pair">USDT / MUSDV</span>
           <span class="dex-price" id="dex-price">$1.0034</span>
-          <span class="dex-sub" id="dex-pairsub">MUSDV price · 1 MUSDV = 0.99795 USDT · BSC · PancakeSwap Infinity CLMM</span>
+          <span class="dex-sub" id="dex-pairsub">MUSDV · 1 MUSDV = 0.99795 USDT · BSC · PancakeSwap Infinity CLMM</span>
         </div>
-        <div class="dex-chart" id="dex-chart" role="img" aria-label="Daily price candles for the selected pool, from GeckoTerminal"></div>
+        <div class="dex-chart" id="dex-chart" role="img" aria-label="Price chart"></div>
         
       </div>
 
@@ -1109,7 +1109,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         <li><span class="code">1220</span><span class="name">MUSDV — Ethereum</span><span class="bal">drawdown</span></li>
         <li><span class="code">1310</span><span class="name">CBB3 ERC-1155 Certificates</span><span class="bal">held</span></li>
         <li><span class="code">1320</span><span class="name">CBB3 E-Series</span><span class="bal">held</span></li>
-        <li><span class="code">9000</span><span class="name">Control &amp; Reconciliation</span><span class="bal">check first</span></li>
+        <li><span class="code">9000</span><span class="name">Control &amp; Reconciliation</span><span class="bal">—</span></li>
       </ul>
     </section>
   </div>
@@ -1146,7 +1146,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 
     <div class="controls">
       <form class="search" id="searchForm">
-        <input id="searchInput" type="search" placeholder="Search name, symbol, or contract address — e.g. MUSDV, WBTC, 0x…" aria-label="Search pools" autocomplete="off" />
+        <input id="searchInput" type="search" placeholder="Search" aria-label="Search pools" autocomplete="off" />
         <button class="btn gold" type="submit">Search</button>
         <button class="btn" type="button" id="clearSearch" hidden>Clear</button>
       </form>
@@ -1198,11 +1198,11 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       <div class="spacer"></div>
       <span class="status" id="aggStatus">Locked</span>
     </div>
-    <div class="agg-legend" aria-label="Classification key">
+    <div class="agg-legend" aria-label="Classification">
       <span class="agg-marker apex">APEX Stock</span>
       <span class="agg-marker prestock">Prestock</span>
       <span class="agg-marker marker">Marker</span>
-      <span class="agg-marker">Unclassified in the record</span>
+      <span class="agg-marker">Unclassified</span>
     </div>
     <div class="agg-gate" id="aggGate">
       <svg class="lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
@@ -1215,7 +1215,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     <div id="aggContent" hidden>
       <div class="agg-unlocked-bar">
         <span>Unlocked · <span class="who" id="aggConnectedLabel"></span></span>
-        <span>Read-only · no signing, no movement</span>
+        <span>Read-only</span>
         <button class="btn" id="aggDisconnectBtn" type="button">Disconnect</button>
       </div>
       <div id="aggCombined"></div>
@@ -1229,10 +1229,10 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     <div class="sec-head">
       <h2 class="sec-title">Treasury / Wallet Overlay</h2>
       <div class="spacer"></div>
-      <span class="status" id="holdStatus">Read-only · no signing, no movement</span>
+      <span class="status" id="holdStatus">Read-only</span>
     </div>
     <form class="wallet-row" id="walletForm">
-      <input id="walletInput" type="text" placeholder="0x… wallet address" aria-label="Wallet address" autocomplete="off" spellcheck="false" />
+      <input id="walletInput" type="text" placeholder="0x…" aria-label="Wallet address" autocomplete="off" spellcheck="false" />
       <button class="btn gold" type="submit" id="walletBtn">Read holdings</button>
       <button class="btn" type="button" id="walletClear" hidden>Clear</button>
     </form>
@@ -1243,7 +1243,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 <footer>
   <div class="rule" id="sources-rules"><b>Sources.</b> GeckoTerminal · ThirdWeb Insight &amp; Bridge · CoinGecko</div>
   <div class="footer-brand">
-    <img class="footer-wordmark" data-kind="alpha" data-asset="a7" alt="iOTFZXX logo lockup — blue hexagonal mark with the dark iOTFZXX wordmark" />
+    <img class="footer-wordmark" data-kind="alpha" data-asset="a7" alt="iOTFZXX" />
     <div class="footer-rows">
     <div class="icon-row" role="group" aria-label="System and asset marks">
       <svg style="height:33.4px;margin-left:-3.1px;margin-right:-3.1px;transform:translateY(1.6px)" viewBox="0 0 32 32" role="img" aria-label="Nova Spire Data &amp; Insights"><defs><linearGradient id="tw-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f213a4"/><stop offset="1" stop-color="#7b3fe4"/></linearGradient></defs><path fill="url(#tw-g)" d="M16 3 29 26H16Z"/><path fill="url(#tw-g)" opacity="0.55" d="M16 3 3 26h13Z"/><path fill="#ffffff" opacity="0.20" d="M16 13.5 21.5 26h-11Z"/></svg>
@@ -1263,7 +1263,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   </div>
 </footer>
 
-<script src="assets/thirdweb-hook.js?v=20261222b"></script>
+<script src="assets/thirdweb-hook.js?v=20261222c"></script>
 <script>
 (function(){
   "use strict";
@@ -1309,15 +1309,15 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     { net:"eth", pool:"0xb61a7e383616eede335d165dca2fd76551cc9c75", tag:"MINT POSITION",
       title:"MUSDV — M USD VERITAS", sub:"Ethereum · chain 1 · MUSDV / USDC pool · contract 0xD7AF…DA68" },
     { net:"bsc", pool:"0xdf8529d5b52f6a084d0edddd6e7595116fceeb9c", tag:"MINT POSITION",
-      title:"MUSDV — Blessed Phoenix", sub:"BNB Chain · chain 56 · MUSDV / USDT pool, Blessed Phoenix side · contract 0x603d…50eAA" },
+      title:"MUSDV — Blessed Phoenix", sub:"BNB Chain · chain 56 · MUSDV / USDT pool · Blessed Phoenix · contract 0x603d…50eAA" },
     { net:"bsc", pool:"0x0eae9d02a36ab832ba5d440b0b8dd6c9b717ae0f", tag:"CBB3 ACCRUAL",
       title:"CBB3 Accrual — USDT / USDT", sub:"BNB Chain · chain 56 · private USDT 0x6628…fafd · Uniswap V3 1%" }
   ];
   var HOUSE_MINTS = [
-    { tag:"APEX STOCK / MINT", mag:true, title:"CBB3 E-series", sub:"Ethereum · chain 1 · contract 0xec8e…9BC3 · no DEX pool in the record — screened by address",
+    { tag:"APEX STOCK / MINT", mag:true, title:"CBB3 E-series", sub:"Ethereum · chain 1 · contract 0xec8e…9BC3",
       tw:"https://thirdweb.com/ethereum/0xec8e09685A0740a53bf412aD3FE2Ce24fCB19BC3",
       addr:"0xec8e09685A0740a53bf412aD3FE2Ce24fCB19BC3" },
-    { tag:"APEX STOCK / MINT", mag:true, title:"CBB3 — SCBMSCBB3 ERC-1155", sub:"Ethereum · chain 1 · contract 0x99a2…1914 · no DEX pool in the record — screened by address",
+    { tag:"APEX STOCK / MINT", mag:true, title:"CBB3 — SCBMSCBB3 ERC-1155", sub:"Ethereum · chain 1 · contract 0x99a2…1914",
       tw:"https://thirdweb.com/ethereum/0x99a22ef272ecf0f275f6179a363a91ae69041914",
       addr:"0x99a22ef272ecf0f275f6179a363a91ae69041914" }
   ];
@@ -1466,8 +1466,8 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     $("houseGrid").innerHTML = html;
     var okCount = results.filter(function(r){return !!r.pool;}).length;
     $("houseStatus").innerHTML = okCount===results.length
-      ? '<span class="ok">●</span> Recorded pools read live · '+nowTime()
-      : '<span class="bad">●</span> '+okCount+' of '+results.length+' recorded pools read';
+      ? '<span class="ok">●</span> Recorded pools · Live · '+nowTime()
+      : '<span class="bad">●</span> '+okCount+' / '+results.length+' recorded pools';
     /* Market read beside facility mark: MUSDV across its two pools */
     var prices = results.slice(0,2).filter(function(r){return r.pool && r.pool.price!=null;})
       .map(function(r){return r.pool.price;});
@@ -1530,8 +1530,8 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     }).join("");
     var okCount = results.filter(function(r){ return !!r.token; }).length;
     $("screenedStatus").innerHTML = okCount===results.length
-      ? '<span class="ok">●</span> Screened assets read live · '+nowTime()
-      : '<span class="bad">●</span> '+okCount+' of '+results.length+' screened assets read';
+      ? '<span class="ok">●</span> Screened assets · Live · '+nowTime()
+      : '<span class="bad">●</span> '+okCount+' / '+results.length+' screened assets';
     Array.prototype.forEach.call(document.querySelectorAll("[data-screen-asset]"), function(el){
       el.addEventListener("click", function(ev){
         ev.preventDefault();
@@ -1650,7 +1650,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   function loadBtcSpot(force){
     var render = function(){
       if(!state.btc){
-        $("btcSpot").innerHTML = '<div class="btc-card"><span class="mono failed" style="font-size:12.5px">BTC spot read failed.</span></div>';
+        $("btcSpot").innerHTML = '<div class="btc-card"><span class="mono failed" style="font-size:12.5px">BTC spot · Read failed</span></div>';
         return;
       }
       var b = state.btc;
@@ -1715,8 +1715,8 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     var list = visiblePools();
     var total = state.pools.length;
     if(!list.length){
-      $("rows").innerHTML = '<div class="empty">No pools pass the current filters on this view.'
-        + (total ? '<br>'+total+' pools read — lower the minimum liquidity to see them.' : '') + '</div>';
+      $("rows").innerHTML = '<div class="empty">No pools'
+        + (total ? '<br>'+total+' pools read' : '') + '</div>';
     } else {
       $("rows").innerHTML = list.map(function(p,idx){
         var net = NET_BY_ID[p.net];
@@ -1737,13 +1737,12 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         });
       });
     }
-    var where = state.query ? 'search “'+state.query+'” across the eight EVM networks'
-      : state.net==="all" ? "all eight EVM networks"
-      : state.net==="bitcoin" ? "wrapped-BTC pools on the eight EVM networks"
+    var where = state.query ? 'search “'+state.query+'” · 8 EVM networks'
+      : state.net==="all" ? "8 EVM networks"
+      : state.net==="bitcoin" ? "wrapped-BTC pools · 8 EVM networks"
       : NET_BY_ID[state.net].name;
-    var _sn2=$("screenNote"); if(_sn2)_sn2.textContent="Showing "+list.length+" of "+total+" pools read · "+where
-      +" · minimum liquidity "+(state.minLiq?fmtUsd(state.minLiq):"any")
-      +" · price is the base token's, from the pool's own side.";
+    var _sn2=$("screenNote"); if(_sn2)_sn2.textContent=list.length+" / "+total+" pools · "+where
+      +" · Minimum liquidity "+(state.minLiq?fmtUsd(state.minLiq):"any");
   }
 
   /* ---------- Detail panel ---------- */
@@ -1759,7 +1758,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       '<div class="d-head"><span class="d-pair">'+esc(p.name||(p.base.sym+" / "+p.quote.sym))+'</span>'
       + '<span class="d-price">'+fmtPrice(p.price)+'</span>'
       + '<span class="d-meta">'+esc(net.name)+' · chain '+net.chain+' · '+esc(p.dex||"")+(p.fee?' · fee '+esc(p.fee)+'%':'')
-      + ' · pool age '+fmtAge(p.created)+'</span>'
+      + ' · Age '+fmtAge(p.created)+'</span>'
       + '<span class="spacer"></span>'
       + '<span class="seg" role="group" aria-label="Chart range">'
       + '<button type="button" data-range="24h" aria-pressed="true">24H</button>'
@@ -1849,7 +1848,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   function thirdwebPriceCheck(p){
     var net = NET_BY_ID[p.net];
     var status = $("twStatus"), out = $("twPrice");
-    if(!net || !p.base.addr){ status.textContent="No ThirdWeb route for this pool."; return; }
+    if(!net || !p.base.addr){ status.textContent="ThirdWeb route · None"; return; }
     var dec = p.base.dec!=null ? p.base.dec : 18;
     var dest = net.usdc, destIsBase = p.base.addr.toLowerCase()===net.usdc.toLowerCase();
     if(destIsBase) dest = net.wrapped;
@@ -1860,23 +1859,23 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       +"&destinationChainId="+net.chain
       +"&destinationTokenAddress="+encodeURIComponent(dest)
       +"&amount="+amount+"&exact=input";
-    status.textContent = "Asking ThirdWeb…";
+    status.textContent = "ThirdWeb · Reading…";
     fetchJson(url, {headers:{"x-client-id":TW_CLIENT_ID}}, 14000)
       .then(function(j){
         var step = j && j.result && j.result.steps && j.result.steps[0];
         var tok = step && step.originToken;
         if(tok && typeof tok.priceUsd==="number" && isFinite(tok.priceUsd)){
           out.textContent = fmtPrice(tok.priceUsd);
-          status.innerHTML = '<span class="ok">●</span> ThirdWeb Bridge price beside the GeckoTerminal pool price · '+nowTime();
+          status.innerHTML = '<span class="ok">●</span> ThirdWeb Bridge · '+nowTime();
         } else {
           out.textContent = "—";
-          status.innerHTML = '<span class="bad">●</span> Price unavailable.';
+          status.innerHTML = '<span class="bad">●</span> Price unavailable';
         }
       })
       .catch(function(e){
         out.textContent = "—";
         status.innerHTML = '<span class="bad">●</span> ThirdWeb price read failed'
-          + (e && e.status===401 ? " — domain-restricted." : ".");
+          + (e && e.status===401 ? " · Domain-restricted" : "");
       });
   }
 
@@ -1967,7 +1966,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     return Promise.all(jobs);
   }
   function readHoldings(address){
-    $("holdStatus").textContent = "Reading eight networks through ThirdWeb Insight…";
+    $("holdStatus").textContent = "8 networks · ThirdWeb Insight · Reading…";
     $("holdList").innerHTML = "";
     insightRead(address).then(function(results){
       var all=[], failed=[];
@@ -1985,13 +1984,12 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       $("walletClear").hidden = false;
       if(failed.length===results.length){
         var domainRefused = failed.some(function(r){ return r.status===401; });
-        $("holdStatus").innerHTML = '<span class="bad">●</span> ThirdWeb Insight read failed on all eight networks'
-          + (domainRefused ? " — domain-restricted."
-                           : ".");
+        $("holdStatus").innerHTML = '<span class="bad">●</span> ThirdWeb Insight · 8 networks · Read failed'
+          + (domainRefused ? " · Domain-restricted" : "");
         $("holdList").innerHTML = "";
       } else {
-        $("holdStatus").innerHTML = '<span class="ok">●</span> '+all.length+' holdings read for '+esc(shortAddr(address))
-          + (anyUsd ? ' · valued '+fmtUsd(total)+' where Insight carries a price' : '')
+        $("holdStatus").innerHTML = '<span class="ok">●</span> '+all.length+' holdings · '+esc(shortAddr(address))
+          + (anyUsd ? ' · '+fmtUsd(total) : '')
           + (failed.length ? ' · <span class="bad">'+failed.map(function(r){return r.net.name;}).join(", ")+' read failed</span>' : '')
           + ' · '+nowTime();
         $("holdList").innerHTML = all.length ? all.slice(0,60).map(function(h){
@@ -1999,7 +1997,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
             + '<span class="net">'+esc(h.netName)+' · chain '+h.chain+(h.addr?' · '+esc(shortAddr(h.addr)):' · native')+'</span>'
             + '<span class="qty">'+fmtQty(h.qty)+'</span>'
             + '<span class="val">'+(h.usd!=null?fmtUsd(h.usd):"—")+'</span></div>';
-        }).join("") : '<div class="hold"><span class="net">No holdings returned for this address on the networks read.</span></div>';
+        }).join("") : '<div class="hold"><span class="net">No holdings</span></div>';
       }
       renderRows();
     });
@@ -2124,7 +2122,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       return c.chain===chain && c.address===a;
     });
     if(isMarker) return '<span class="agg-marker marker">Marker</span>';
-    return '<span class="agg-marker">Unclassified in the record</span>';
+    return '<span class="agg-marker">Unclassified</span>';
   }
   function aggHoldLine(h){
     return '<div class="hold"><span class="sym">'+esc(h.sym)+'</span>'
@@ -2248,7 +2246,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   function loadAggregator(){
     if(!aggUnlocked) return;
     var generation = ++aggGeneration;
-    $("aggStatus").textContent = "Reading four wallets across eight networks through ThirdWeb Insight…";
+    $("aggStatus").textContent = "4 wallets · 8 networks · ThirdWeb Insight · Reading…";
     $("aggCombined").innerHTML = '';
     $("aggWallets").innerHTML = AGG_GROUPS.map(function(group){
       return aggGroupHtml(group, group.wallets.map(function(name){
@@ -2258,10 +2256,10 @@ body[data-role="display"] #live-terminal .console{height:48vh}
           + (kind==="address"
               ? '<span class="wmeta">reading…</span>'
               : kind==="ens"
-                ? '<span class="wmeta">reading by ENS name…</span>'
-                : '<span class="wmeta failed">address not established in the record — cannot be read</span>')
+                ? '<span class="wmeta">reading · ENS…</span>'
+                : '<span class="wmeta failed">Address · Not established</span>')
           + '</summary><div class="agg-wallet-body"><p class="agg-state'
-          + (kind!=="not-established" ? '">Reading…' : ' failed">address not established in the record — cannot be read.')
+          + (kind!=="not-established" ? '">Reading…' : ' failed">Address · Not established')
           + '</p></div></details>';
       }).join(""));
     }).join("");
@@ -2332,42 +2330,40 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 
     var exclusions = [];
     notEstablished.forEach(function(name){
-      exclusions.push(name+": address not established in the record — cannot be read.");
+      exclusions.push(name+" · Address · Not established");
     });
     ensUnread.forEach(function(u){
-      exclusions.push(u.name+": cannot be read from the ENS name alone"
-        + (u.nets.length ? " (read failed on "+u.nets.join(", ")+")" : "")
-        + (u.domainRefused ? " — domain-restricted" : "")
-        + ".");
+      exclusions.push(u.name+" · ENS name · Read failed"
+        + (u.nets.length ? " · "+u.nets.join(", ") : "")
+        + (u.domainRefused ? " · Domain-restricted" : ""));
     });
     failedReads.forEach(function(f){
-      exclusions.push(f.wallet+" on "+f.net.name+" (chain "+f.net.chain+"): read failed"
-        + (f.status===401 ? " — domain-restricted" : "")
-        + ".");
+      exclusions.push(f.wallet+" · "+f.net.name+" · chain "+f.net.chain+" · Read failed"
+        + (f.status===401 ? " · Domain-restricted" : ""));
     });
 
     var totalHtml;
     if(pricedHoldings){
-      totalHtml = '<div class="agg-total"><span class="k">Combined total — priced holdings only</span>'
+      totalHtml = '<div class="agg-total"><span class="k">Combined total · Priced holdings</span>'
         + '<span class="v">'+fmtUsd(pricedTotal)+'</span>'
-        + '<span class="sub">'+pricedHoldings+' priced holding'+(pricedHoldings===1?"":"s")+' summed'
-        + (unpricedHoldings ? '; '+unpricedHoldings+' holding'+(unpricedHoldings===1?"":"s")+' price unavailable' : '')
-        + (exclusions.length ? '; unread wallets and chains below are excluded, not zero' : '')
-        + '.</span></div>';
+        + '<span class="sub">'+pricedHoldings+' priced'
+        + (unpricedHoldings ? ' · '+unpricedHoldings+' price unavailable' : '')
+        + (exclusions.length ? ' · Unread excluded' : '')
+        + '</span></div>';
     } else if(order.length){
-      totalHtml = '<div class="agg-total"><span class="k">Combined total — priced holdings only</span>'
+      totalHtml = '<div class="agg-total"><span class="k">Combined total · Priced holdings</span>'
         + '<span class="v unavailable">Price unavailable</span>'
         + '<span class="sub">Price unavailable</span></div>';
     } else if(anyChainRead){
-      totalHtml = '<div class="agg-total"><span class="k">Combined total — priced holdings only</span>'
+      totalHtml = '<div class="agg-total"><span class="k">Combined total · Priced holdings</span>'
         + '<span class="v unavailable">No priced total</span>'
-        + '<span class="sub">No holdings were returned on the chains that read'
-        + (exclusions.length ? '; unread excluded' : '')
-        + '.</span></div>';
+        + '<span class="sub">No holdings'
+        + (exclusions.length ? ' · Unread excluded' : '')
+        + '</span></div>';
     } else {
-      totalHtml = '<div class="agg-total"><span class="k">Combined total — priced holdings only</span>'
-        + '<span class="v unavailable">Cannot be read</span>'
-        + '<span class="sub">No wallet read succeeded, so no combined figure is shown. This is not a zero balance.</span></div>';
+      totalHtml = '<div class="agg-total"><span class="k">Combined total · Priced holdings</span>'
+        + '<span class="v unavailable">Read failed</span>'
+        + '<span class="sub">No wallet read</span></div>';
     }
 
     var combinedHtml = totalHtml;
@@ -2377,7 +2373,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         return '<p class="agg-state failed">'+esc(line)+'</p>';
       }).join("");
     }
-    combinedHtml += '<h3 class="agg-subhead">Combined holdings — per token, per chain</h3>';
+    combinedHtml += '<h3 class="agg-subhead">Combined holdings</h3>';
     if(order.length){
       combinedHtml += '<div class="agg-list">' + order.map(function(e){
         var split = e.contributors.map(function(c){
@@ -2397,15 +2393,15 @@ body[data-role="display"] #live-terminal .console{height:48vh}
           + aggMarkerHtml(e.chain, e.addr)
           + '<span class="qty">'+(e.qtyKnown?fmtQty(e.qty):"Balance unavailable")+'</span>'
           + (e.priced
-              ? '<span class="val">'+fmtUsd(e.usd)+(e.unpriced?' <span class="net">priced portion only</span>':"")+'</span>'
+              ? '<span class="val">'+fmtUsd(e.usd)+(e.unpriced?' <span class="net">Priced portion</span>':"")+'</span>'
               : '<span class="val unpriced">Price unavailable</span>')
           + '</summary><div class="agg-split">'+split+'</div></details>';
       }).join("") + '</div>';
     } else {
       combinedHtml += '<p class="agg-state'+(anyChainRead?"":" failed")+'">'
         + (anyChainRead
-            ? "No holdings returned on the chains that read. Unread wallets and chains above remain excluded, not zero."
-            : "Combined holdings cannot be shown — no wallet read succeeded. This is not a zero balance.")
+            ? "No holdings · Unread excluded"
+            : "Combined holdings · Read failed")
         + '</p>';
     }
     $("aggCombined").innerHTML = combinedHtml;
@@ -2413,20 +2409,19 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     function aggWalletHtml(r){
       if(!r.established){
         return '<details class="agg-wallet"><summary>'
-          + '<span class="wmeta failed">address not established in the record — cannot be read</span></summary>'
-          + '<div class="agg-wallet-body"><p class="agg-state failed">address not established in the record — cannot be read. '
-          + 'It is not counted as zero, it is not folded into any total, and no other wallet&rsquo;s address is used in its place.</p></div></details>';
+          + '<span class="wmeta failed">Address · Not established</span></summary>'
+          + '<div class="agg-wallet-body"><p class="agg-state failed">Address · Not established</p></div></details>';
       }
       var okChains = r.chains.filter(function(c){ return c.ok; });
       var failedChains = r.chains.filter(function(c){ return !c.ok; });
       if(r.kind==="ens" && !okChains.length){
         var domainRefused = failedChains.some(function(c){ return c.status===401; });
         return '<details class="agg-wallet"><summary>'
-          + '<span class="wmeta failed">cannot be read from the ENS name alone</span></summary>'
-          + '<div class="agg-wallet-body"><p class="agg-state failed">cannot be read from the ENS name alone'
-          + (failedChains.length ? ' — read failed on '+esc(failedChains.map(function(c){ return c.net.name; }).join(", ")) : '')
-          + (domainRefused ? ' — the public client ID is domain-restricted; this read runs on the platform domains (outthefreezer.online / Terminal)' : '')
-          + '. It is not counted as zero, it is not folded into any total, and no address is guessed in its place.</p></div></details>';
+          + '<span class="wmeta failed">ENS name · Read failed</span></summary>'
+          + '<div class="agg-wallet-body"><p class="agg-state failed">ENS name · Read failed'
+          + (failedChains.length ? ' · '+esc(failedChains.map(function(c){ return c.net.name; }).join(", ")) : '')
+          + (domainRefused ? ' · Domain-restricted' : '')
+          + '</p></div></details>';
       }
       var wPriced = 0, wPricedCount = 0, wUnpricedCount = 0, wHoldings = 0;
       okChains.forEach(function(c){
@@ -2435,29 +2430,29 @@ body[data-role="display"] #live-terminal .console{height:48vh}
           if(h.usd!=null){ wPriced += h.usd; wPricedCount++; } else { wUnpricedCount++; }
         });
       });
-      var meta = okChains.length+' of '+r.chains.length+' chains read'
-        + ' · '+wHoldings+' holding'+(wHoldings===1?"":"s")+' returned'
-        + (failedChains.length ? ' · '+failedChains.map(function(c){return c.net.name;}).join(", ")+' read failed, stated not zero' : '');
+      var meta = okChains.length+' / '+r.chains.length+' chains'
+        + ' · '+wHoldings+' holdings'
+        + (failedChains.length ? ' · '+failedChains.map(function(c){return c.net.name;}).join(", ")+' · Read failed' : '');
       var body = "";
       if(wPricedCount){
-        body += '<p class="agg-state"><b>'+esc(aggPublicName(r.wallet.name))+' total — priced holdings only: '+fmtUsd(wPriced)+'</b>'
+        body += '<p class="agg-state"><b>'+esc(aggPublicName(r.wallet.name))+' total · Priced holdings · '+fmtUsd(wPriced)+'</b>'
           + (wUnpricedCount ? ' · '+wUnpricedCount+' holding'+(wUnpricedCount===1?"":"s")+' price unavailable' : '')
-          + (failedChains.length ? ' · failed chains excluded' : '')
-          + '.</p>';
+          + (failedChains.length ? ' · Failed chains excluded' : '')
+          + '</p>';
       } else if(wHoldings){
-        body += '<p class="agg-state failed">'+esc(aggPublicName(r.wallet.name))+' total — price unavailable.</p>';
+        body += '<p class="agg-state failed">'+esc(aggPublicName(r.wallet.name))+' total · Price unavailable</p>';
       }
       body += r.chains.map(function(c){
         var head = '<h5 class="agg-chain">'+esc(c.net.name)+' <span class="chain-id">chain '+c.net.chain+'</span></h5>';
         if(!c.ok){
-          return head + '<p class="agg-state failed">Read failed for '+esc(aggPublicName(r.wallet.name))+' on '+esc(c.net.name)
-            + ' (chain '+c.net.chain+')'
-            + (c.status===401 ? " — domain-restricted" : "")
-            + ' — excluded.</p>';
+          return head + '<p class="agg-state failed">'+esc(aggPublicName(r.wallet.name))+' · '+esc(c.net.name)
+            + ' · chain '+c.net.chain+' · Read failed'
+            + (c.status===401 ? " · Domain-restricted" : "")
+            + ' · Excluded</p>';
         }
         var items = aggItems(c);
         if(!items.length){
-          return head + '<p class="agg-state">No holdings returned for '+esc(aggPublicName(r.wallet.name))+' on '+esc(c.net.name)+' (chain '+c.net.chain+').</p>';
+          return head + '<p class="agg-state">'+esc(aggPublicName(r.wallet.name))+' · '+esc(c.net.name)+' · chain '+c.net.chain+' · No holdings</p>';
         }
         return head + '<div class="hold-list">' + items.map(aggHoldLine).join("") + '</div>';
       }).join("");
@@ -2475,22 +2470,22 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 
     var aggNotes = [];
     notEstablished.forEach(function(name){
-      aggNotes.push(name+': address not established in the record — cannot be read');
+      aggNotes.push(name+' · Address · Not established');
     });
     ensUnread.forEach(function(u){
-      aggNotes.push(u.name+' cannot be read from the ENS name alone');
+      aggNotes.push(u.name+' · ENS name · Read failed');
     });
     if(failedReads.length){
       aggNotes.push(failedReads.length+' chain read'+(failedReads.length===1?"":"s")+' failed');
     }
     if(walletsRead===results.length && !aggNotes.length){
-      $("aggStatus").innerHTML = '<span class="ok">●</span> All four wallets read across eight networks · '+nowTime();
+      $("aggStatus").innerHTML = '<span class="ok">●</span> 4 wallets · 8 networks · Read · '+nowTime();
     } else if(walletsRead){
-      $("aggStatus").innerHTML = '<span class="bad">●</span> '+walletsRead+' of 4 wallets read'
+      $("aggStatus").innerHTML = '<span class="bad">●</span> '+walletsRead+' / 4 wallets · Read'
         + (aggNotes.length ? ' · '+esc(aggNotes.join(" · ")) : '')
         + ' · '+nowTime();
     } else {
-      $("aggStatus").innerHTML = '<span class="bad">●</span> No wallet could be read'
+      $("aggStatus").innerHTML = '<span class="bad">●</span> 0 / 4 wallets · Read failed'
         + (aggNotes.length ? ' · '+esc(aggNotes.join(" · ")) : '')
         + ' · '+nowTime();
     }
@@ -2525,7 +2520,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   var GRAPH_ASSETS = {
     musdv: { label:"MUSDV", series:[
       { net:"eth", pool:"0xb61a7e383616eede335d165dca2fd76551cc9c75", label:"Ethereum · chain 1", color:"#5aa9e6" },
-      { net:"bsc", pool:"0xdf8529d5b52f6a084d0edddd6e7595116fceeb9c", label:"BNB Chain · chain 56 · Blessed Phoenix side", color:"#d9a441" }
+      { net:"bsc", pool:"0xdf8529d5b52f6a084d0edddd6e7595116fceeb9c", label:"BNB Chain · chain 56 · Blessed Phoenix", color:"#d9a441" }
     ]},
     accrual: { label:"CBB3 Accrual", series:[
       { net:"bsc", pool:"0x0eae9d02a36ab832ba5d440b0b8dd6c9b717ae0f", label:"BNB Chain · chain 56 · USDT / USDT", color:"#d552ef" }
@@ -2544,7 +2539,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   }
   function loadGraph(){
     var asset = GRAPH_ASSETS[state.graphAsset], range = state.graphRange;
-    $("graphStatus").textContent = "Reading "+asset.label+" price history…";
+    $("graphStatus").textContent = asset.label+" · Reading…";
     var jobs = asset.series.map(function(sr){
       return gt("/networks/"+sr.net+"/pools/"+sr.pool+"/ohlcv/"+graphQuery(range))
         .then(function(j){
@@ -2591,7 +2586,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     var pad=(hi-lo)*0.12 || hi*0.01 || 0.01; lo-=pad; hi+=pad;
     function X(t){ return L + (t1===t0?0.5:(t-t0)/(t1-t0))*(W-L-R); }
     function Y(v){ return PLOT_B - ((v-lo)/(hi-lo))*(PLOT_B-PLOT_T); }
-    var svg = '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(asset.label)+' price history across networks, '+range.toUpperCase()+', with the facility mark reference line above an axis break">';
+    var svg = '<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(asset.label)+' · '+range.toUpperCase()+'">';
     /* Facility mark reference line, above the axis break */
     svg += '<line x1="'+L+'" y1="34" x2="'+(W-R)+'" y2="34" stroke="#d552ef" stroke-width="1.6" stroke-dasharray="7 5"/>';
     svg += '<text x="'+L+'" y="22" fill="#eba6f7" font-family="IBM Plex Mono" font-size="11.5" font-weight="600">FACILITY MARK $12,207.75 / MWh</text>';
@@ -2620,8 +2615,8 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     svg += '</svg>';
     $("graphChart").innerHTML = svg;
     $("graphStatus").innerHTML = failed.length
-      ? '<span class="bad">●</span> '+drawn.length+' of '+results.length+' network feeds read · '+nowTime()
-      : '<span class="ok">●</span> Read live across '+results.length+' network'+(results.length>1?"s":"")+' · '+nowTime();
+      ? '<span class="bad">●</span> '+drawn.length+' / '+results.length+' network feeds · '+nowTime()
+      : '<span class="ok">●</span> Live · '+results.length+' network'+(results.length>1?"s":"")+' · '+nowTime();
   }
   Array.prototype.forEach.call(document.querySelectorAll("[data-gasset]"), function(el){
     el.addEventListener("click", function(){
@@ -2695,7 +2690,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     ev.preventDefault();
     var addr = $("walletInput").value.trim();
     if(!/^0x[0-9a-fA-F]{40}$/.test(addr)){
-      $("holdStatus").innerHTML = '<span class="bad">●</span> That is not a valid EVM address (0x + 40 hex characters) — nothing was read.';
+      $("holdStatus").innerHTML = '<span class="bad">●</span> Address · Invalid';
       return;
     }
     readHoldings(addr);
@@ -2849,7 +2844,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     var opts=document.querySelectorAll('[data-tw]');
     for(var i=0;i<opts.length;i++)opts[i].setAttribute('aria-pressed',opts[i].getAttribute('data-tw')===twKey?'true':'false');
     $('email-row').classList.toggle('show',twKey==='email'&&!connected); var pr=$('phone-row'); if(pr)pr.classList.toggle('show',twKey==='phone'&&!connected);
-    $('w-sdk').textContent=window.TW5?('v'+window.TW5.version+' · loaded in-page · client dbc43f4d…ea99'):(window.TW5Error?('v5 · failed to load — external wallets can still connect via their provider'):('v5 · loading…'));
+    $('w-sdk').textContent=window.TW5?('v'+window.TW5.version+' · Loaded · client dbc43f4d…ea99'):(window.TW5Error?('v5 · Load failed'):('v5 · loading…'));
     if(connected&&account){
       badge.textContent='Connected'; badge.className='badge on';
       $('w-status').textContent='Connected';
@@ -2885,9 +2880,9 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     });
   }
   function finishConnect(a){
-    if(!a){ add('WARN','Connect returned no account — nothing connected.','warn-t'); return false; }
+    if(!a){ add('WARN','Connect · No account','warn-t'); return false; }
     account=a; connected=true; window.__terminalAccount=a;
-    add('CHECK','Connected ✓ — operating wallet '+short(account)+' · via '+(viaSdk?'ThirdWeb v5 SDK · '+twOpt().label:'wallet provider')+'. Calls sign from the connected wallet.','pass');
+    add('CHECK','Connected ✓ · '+short(account)+' · '+(viaSdk?'ThirdWeb v5 SDK · '+twOpt().label:'wallet provider'),'pass');
     renderWallet(); return true;
   }
   function connectWallet(){
@@ -2895,33 +2890,33 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     var opt=twOpt();
     if(window.TW5){
       viaSdk=true;
-      add('SIGN','Connecting '+opt.label+' — the connect sheet opens here in the Terminal; nothing redirects away.');
+      add('SIGN','Connecting · '+opt.label);
       var call;
       if(opt.kind==='inapp'&&opt.strategy==='email'){
         var em=($('live-tw-email').value||'').trim(), code=($('live-tw-code').value||'').trim();
-        if(!em){ add('WARN','Email stands empty — the email enters in the sheet, Send code follows, then the code from the email and Connect.','warn-t'); return Promise.resolve(false); }
-        if(!code){ add('WARN','Verification code stands empty — Send code delivers the code by email.','warn-t'); return Promise.resolve(false); }
+        if(!em){ add('WARN','Email · Empty','warn-t'); return Promise.resolve(false); }
+        if(!code){ add('WARN','Code · Empty','warn-t'); return Promise.resolve(false); }
         call=window.TW5.connectInApp('email',{email:em,verificationCode:code,chainId:CHAIN_ID[$('chain').value]});
       } else if(opt.kind==='inapp'&&opt.strategy==='phone'){
         var ph=($('live-tw-phone').value||'').trim(), pcode=($('live-tw-phone-code').value||'').trim();
-        if(!ph){ add('WARN','Phone number stands empty — the number enters in the sheet, Send code follows, then the code from the text message.','warn-t'); return Promise.resolve(false); }
-        if(!pcode){ add('WARN','Verification code stands empty — Send code delivers the code by text message.','warn-t'); return Promise.resolve(false); }
+        if(!ph){ add('WARN','Phone number · Empty','warn-t'); return Promise.resolve(false); }
+        if(!pcode){ add('WARN','Code · Empty','warn-t'); return Promise.resolve(false); }
         call=window.TW5.connectInApp('phone',{phoneNumber:ph,verificationCode:pcode,chainId:CHAIN_ID[$('chain').value]});
       } else if(opt.kind==='inapp'){
         call=window.TW5.connectInApp(opt.strategy,{chainId:CHAIN_ID[$('chain').value]});
       } else {
         call=window.TW5.connectExternal(opt.id,CHAIN_ID[$('chain').value]);
       }
-      return call.then(finishConnect).catch(function(err){ add('WARN','Connect not completed: '+((err&&err.message)||'request failed'),'warn-t'); return false; });
+      return call.then(finishConnect).catch(function(err){ add('WARN','Connect · Not completed · '+((err&&err.message)||'request failed'),'warn-t'); return false; });
     }
     viaSdk=false;
     if(opt.kind==='inapp'){
-      add('WARN','The ThirdWeb v5 SDK did not load in this view, so the In-App Wallet cannot sign anyone in here — nothing was connected and no sign-in was faked. The Terminal in a full browser, or MetaMask, Coinbase Wallet, or Trust Wallet, stands as the route.','warn-t');
+      add('WARN','ThirdWeb SDK · Load failed · In-app wallet unavailable','warn-t');
       $('fallback').classList.add('show'); showCursor(); return Promise.resolve(false);
     }
-    add('SIGN','ThirdWeb SDK unavailable in this view — searching for '+opt.label+' through its wallet provider…');
+    add('SIGN','ThirdWeb SDK · Unavailable · '+opt.label+' · Wallet provider…');
     return discover(3000).then(function(p){
-      if(!p){ add('WARN','No wallet answered in this window — see the note in the wallet panel.','warn-t'); $('fallback').classList.add('show'); showCursor(); return false; }
+      if(!p){ add('WARN','Wallet · No response','warn-t'); $('fallback').classList.add('show'); showCursor(); return false; }
       add('SIGN','Wallet found');
       return p.request({method:'eth_requestAccounts'}).then(function(accs){
         if(!accs||!accs.length)throw new Error('no accounts');
@@ -2941,29 +2936,29 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   $('send-code-btn').addEventListener('click',function(){
     if(busy)return;
     var em=($('live-tw-email').value||'').trim();
-    if(!em){ add('WARN','Email stands empty — the email enters in the sheet, then Send code.','warn-t'); $('live-tw-email').focus(); return; }
-    if(!window.TW5){ add('WARN','The ThirdWeb v5 SDK did not load in this view, so no email code can be sent from here. The Terminal in a full browser stands as the route.','warn-t'); return; }
+    if(!em){ add('WARN','Email · Empty','warn-t'); $('live-tw-email').focus(); return; }
+    if(!window.TW5){ add('WARN','ThirdWeb SDK · Load failed · Email code unavailable','warn-t'); return; }
     busy=true; renderWallet();
     window.TW5.sendEmailCode(em).then(function(){
-      busy=false; add('CHECK','ThirdWeb email code sent to '+em+' — the code enters in the sheet, then Email connects.','pass'); renderWallet(); $('live-tw-code').focus();
-    }).catch(function(err){ busy=false; add('WARN','ThirdWeb could not send the email code: '+((err&&err.message)||'request failed'),'warn-t'); renderWallet(); });
+      busy=false; add('CHECK','Email code · Sent · '+em,'pass'); renderWallet(); $('live-tw-code').focus();
+    }).catch(function(err){ busy=false; add('WARN','Email code · Not sent · '+((err&&err.message)||'request failed'),'warn-t'); renderWallet(); });
   });
   $('send-phone-code-btn').addEventListener('click',function(){
     if(busy)return;
     var ph=($('live-tw-phone').value||'').trim();
-    if(!ph){ add('WARN','Phone number stands empty — the number with country code enters first.','warn-t'); $('live-tw-phone').focus({preventScroll:true}); return; }
-    if(!window.TW5||!(window.TW5.sendPhoneCode||window.TW5.preAuthenticate)){ add('WARN','Phone sign-in stands unavailable in this SDK load — no code was sent.','warn-t'); return; }
+    if(!ph){ add('WARN','Phone number · Empty','warn-t'); $('live-tw-phone').focus({preventScroll:true}); return; }
+    if(!window.TW5||!(window.TW5.sendPhoneCode||window.TW5.preAuthenticate)){ add('WARN','Phone · Unavailable','warn-t'); return; }
     busy=true; renderWallet();
     var send=window.TW5.sendPhoneCode?window.TW5.sendPhoneCode(ph):window.TW5.preAuthenticate({strategy:'phone',phoneNumber:ph});
     Promise.resolve(send).then(function(){
-      busy=false; add('CHECK','ThirdWeb phone code sent to '+ph+' — the code enters in the sheet, then Phone connects.','pass'); renderWallet(); $('live-tw-phone-code').focus({preventScroll:true});
-    }).catch(function(err){ busy=false; add('WARN','ThirdWeb could not send the phone code: '+((err&&err.message)||'request failed'),'warn-t'); renderWallet(); });
+      busy=false; add('CHECK','Phone code · Sent · '+ph,'pass'); renderWallet(); $('live-tw-phone-code').focus({preventScroll:true});
+    }).catch(function(err){ busy=false; add('WARN','Phone code · Not sent · '+((err&&err.message)||'request failed'),'warn-t'); renderWallet(); });
   });
   $('disconnect-btn').addEventListener('click',function(){
     if(busy||!connected)return;
     if(window.TW5&&viaSdk){ try{ window.TW5.disconnect(); }catch(e){} }
     connected=false; viaSdk=false; provider=null; account=null; window.__terminalAccount=null; lastSig=null;
-    add('SIGN','Wallet disconnected. Calls already recorded stay in the record.','warn-t');
+    add('SIGN','Wallet · Disconnected','warn-t');
     renderWallet();
   });
   var twBtns=document.querySelectorAll('[data-tw]');
@@ -2974,7 +2969,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       if(k==='email' && !($('live-tw-code').value||'').trim()){ $('live-tw-email').focus({preventScroll:true}); return; }
       if(k==='phone' && !($('live-tw-phone-code').value||'').trim()){ $('live-tw-phone').focus({preventScroll:true}); return; }
       busy=true; $('fallback').classList.remove('show'); renderWallet();
-      connectWallet().then(function(ok){ busy=false; if(ok)closeLiveConnect(); renderWallet(); }).catch(function(err){ busy=false; add('WARN','Connect not completed: '+((err&&err.message)||'wallet request failed'),'warn-t'); renderWallet(); });
+      connectWallet().then(function(ok){ busy=false; if(ok)closeLiveConnect(); renderWallet(); }).catch(function(err){ busy=false; add('WARN','Connect · Not completed · '+((err&&err.message)||'wallet request failed'),'warn-t'); renderWallet(); });
     });
   })(twBtns[twi]);
   window.addEventListener('tw5-ready',function(){ renderWallet(); });
@@ -2987,16 +2982,16 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   });
   function callMemo(c){
     return [
-      'iOTFZXX Terminal — transaction call (signed in this Terminal)',
+      'iOTFZXX Terminal · Transaction call',
       'Call: '+c.id,
       'Operator wallet: '+c.wallet,
       'Connected via: '+(viaSdk?'ThirdWeb v5 SDK · ':'wallet provider · ')+twOpt().label,
       'Amount: '+c.amount+' '+c.token,
-      'Token contract: '+(c.tokenAddr||'— as entered / native to the run'),
+      'Token contract: '+(c.tokenAddr||'—'),
       'Chain: '+c.chain,
       'Destination: '+c.dest,
       'Purpose: '+c.purpose,
-      'Transfer: performs after approval, same flow',
+      'Transfer: Approval · Transfer',
       'Called at: '+c.time
     ].join('\n');
   }
@@ -3022,19 +3017,19 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     if(busy)return;
     var amountStr=($('amount').value||'').trim();
     var amount=parseFloat(amountStr);
-    if(!(amount>0)){ add('WARN','Amount stands at 0 — an amount above 0 enters.','warn-t'); $('amount').focus(); return; }
+    if(!(amount>0)){ add('WARN','Amount · 0','warn-t'); $('amount').focus(); return; }
     var tokenKey=$('token').value;
     var token=tokenKey, tokenAddr=TOKEN_ADDR[tokenKey]||'';
     if(tokenKey==='CUSTOM'){
       tokenAddr=($('custom-token').value||'').trim();
-      if(!/^0x[0-9a-fA-F]{40}$/.test(tokenAddr)){ add('WARN','Custom token — the full 0x… contract address enters.','warn-t'); $('custom-token').focus(); return; }
+      if(!/^0x[0-9a-fA-F]{40}$/.test(tokenAddr)){ add('WARN','Custom token address · Invalid','warn-t'); $('custom-token').focus(); return; }
       token='Custom '+short(tokenAddr);
     }
     var dest=($('dest').value||'').trim();
-    if(!/^0x[0-9a-fA-F]{40}$/.test(dest)){ add('WARN','Destination stands as a full 0x… address.','warn-t'); $('dest').focus(); return; }
+    if(!/^0x[0-9a-fA-F]{40}$/.test(dest)){ add('WARN','Destination · Invalid','warn-t'); $('dest').focus(); return; }
     var purpose=($('purpose').value||'').trim();
-    if(!purpose){ add('WARN','Purpose stands empty — the purpose records with the hash.','warn-t'); $('purpose').focus(); return; }
-    if(pending){ add('WARN','Call '+pending.id+' is pending — one call at a time.','warn-t'); return; }
+    if(!purpose){ add('WARN','Purpose · Empty','warn-t'); $('purpose').focus(); return; }
+    if(pending){ add('WARN','Call '+pending.id+' · Pending','warn-t'); return; }
     busy=true; $('fallback').classList.remove('show'); renderWallet();
     connectWallet().then(function(ok){
       if(!ok||!connected){ busy=false; renderWallet(); return; }
@@ -3081,7 +3076,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     }).catch(function(err){
       busy=false;
       var rej=err&&err.code===4001;
-      add('WARN',rej?'Request rejected in the wallet — nothing signed, no call made. Call transaction stands ready again.':'Call not completed: '+((err&&err.message)||'wallet request failed'),'warn-t');
+      add('WARN',rej?'Request · Rejected':'Call · Not completed · '+((err&&err.message)||'wallet request failed'),'warn-t');
       renderWallet();
     });
   });
@@ -3104,11 +3099,11 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 
   /* ---------- View modes: Single / Single Screen Web / Apple Duo / Dual Devices / Dual Screens ---------- */
   var VIEW_INFO={
-    single:{badge:'SINGLE SCREEN',desc:'<b>Single Screen.</b> One window holds the Terminal whole. Sidecar extends the window onto an iPad, then Dual Screens gives the two-pane layout. On a single phone, Single Screen stands clearest. <b>Single Screen Web</b> stands for access from any device in a browser.',log:'View: Single Screen — everything in one window.'},
-    'single-web':{badge:'Single Screen Web',desc:'<b>Single Screen Web.</b> The Terminal as a standard web page — one scrolling page in any browser, on any device. No second screen, no app, no pairing. The layout is fluid: it fills the browser window, stacks cleanly on a phone, and widens on a tablet or computer, with wallet, call form, console, record, and bounty in order.',note:'The link opens on <b>phone, tablet, laptop, desktop, or TV browser</b>. A bookmark or home-screen entry gives one-tap access. Apple Duo, Dual Devices, and Dual Screens stand for a second screen — nothing is lost.',log:'View: Single Screen Web — standard web page view for any browser on any device.'},
-    'apple-duo':{badge:'Apple Duo',desc:'<b>Apple Duo.</b> Built for an Apple pair — <b>iPhone + iPad</b>, or <b>Mac + iPad</b> with Sidecar / Universal Control. <b>Operator Controls</b> stands on the hand device and <b>Live Display</b> on the other Apple device, so the console, record, and bounty board stay large and visible during a call.',note:'Apple setup: Mac <b>Control Centre → Screen Mirroring / Sidecar</b> extends to iPad, or the Terminal opens on both Apple devices with opposite roles. Signing stands on the Operator device only.',log:'View: Apple Duo — Operator Controls on one Apple device, Live Display on the other (iPhone + iPad, or Mac + iPad via Sidecar).'},
-    'dual-devices':{badge:'Dual Devices',desc:'<b>Dual Devices.</b> Any two devices — phone + laptop, tablet + desktop, any mix. One device is <b>Operator Controls</b> (connect, amount, call, record); the other is <b>Live Display</b> (console, transaction record, and bounty board, enlarged). The Terminal opens on both with opposite roles.',note:'Roles change the layout on each device only — they do not sync data between devices. Work and signing stand on the Operator device; the Display device watches and verifies. The record copies from the Operator device when a call closes.',log:'View: Dual Devices — Operator Controls on one device, Live Display on the second. Roles are layout-only on each device.'},
-    'dual-screens':{badge:'Dual Screens',desc:'<b>Dual Screens.</b> One device, two monitors — or one wide / spanned window. On a wide window the Terminal splits into <b>two panes: controls on the left</b> (wallet + call form) and <b>live output on the right</b> (console, then record), with the bounty operation full-width below. The window stretches across both screens or maximises on a wide display.',note:'Needs a wide window to split — below about 1120px wide it stacks again in Single order, so nothing is lost on a narrow screen. Works with an external monitor, Sidecar as a second Mac display, or a foldable / spanned window.',log:'View: Dual Screens — two-pane layout on a wide window: controls left, console and record right, bounty full-width below.'}
+    single:{badge:'Single Screen',desc:'',log:'View · Single Screen'},
+    'single-web':{badge:'Single Screen Web',desc:'',log:'View · Single Screen Web'},
+    'apple-duo':{badge:'Apple Duo',desc:'',log:'View · Apple Duo'},
+    'dual-devices':{badge:'Dual Devices',desc:'',log:'View · Dual Devices'},
+    'dual-screens':{badge:'Dual Screens',desc:'',log:'View · Dual Screens'}
   };
   var curView='single';
   function newPairLabel(){
@@ -3166,7 +3161,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   }
   function execBalance(){
     var el=$('exec-balance');
-    if(!connected||!account){ el.textContent='Connect wallet'; return; }
+    if(!connected||!account){ el.textContent='Not connected'; return; }
     var chainSel=$('chain').value;
     var addr=(TOKEN_BY_CHAIN[chainSel]&&TOKEN_BY_CHAIN[chainSel].MUSDV)||TOKEN_ADDR.MUSDV;
     var data='0x70a08231'+account.slice(2).toLowerCase().padStart(64,'0');
@@ -3175,7 +3170,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         var v=Number(BigInt(h))/Math.pow(10,dec);
         el.textContent=num.format(v)+' MUSDV · '+chainSel;
       });
-    }).catch(function(){ el.textContent='read failed — not zero'; });
+    }).catch(function(){ el.textContent='Read failed'; });
   }
   function setExecMode(m){
     execMode=m;
@@ -3200,22 +3195,22 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     if(busy)return;
     var amountStr=($('exec-amount').value||'').trim();
     var amount=parseFloat(amountStr);
-    if(!(amount>0)){ add('WARN','Amount stands at 0 — an amount above 0 enters.','warn-t'); $('exec-amount').focus(); return; }
-    if(pending){ add('WARN','Call '+pending.id+' is pending — one call at a time.','warn-t'); return; }
+    if(!(amount>0)){ add('WARN','Amount · 0','warn-t'); $('exec-amount').focus(); return; }
+    if(pending){ add('WARN','Call '+pending.id+' · Pending','warn-t'); return; }
     var chainSel=$('chain').value;
     var tokenAddr=(TOKEN_BY_CHAIN[chainSel]&&TOKEN_BY_CHAIN[chainSel].MUSDV)||'';
-    if(!tokenAddr){ setExecStatus('This route is not open yet on '+chainSel+'. Nothing was submitted, no signature requested.'); return; }
+    if(!tokenAddr){ setExecStatus('Route · Not open · '+chainSel); return; }
     var dest='', masked='';
     if(execMode==='cashout'){
       var acct=($('exec-dest').value||'').trim();
       dest=($('exec-wallet').value||'').trim();
-      if(acct.length<4){ add('WARN','Destination account stands empty.','warn-t'); $('exec-dest').focus(); return; }
+      if(acct.length<4){ add('WARN','Destination account · Empty','warn-t'); $('exec-dest').focus(); return; }
       masked='••••'+acct.slice(-4); $('exec-dest').value='';
-      if(!/^0x[0-9a-fA-F]{40}$/.test(dest)){ add('WARN','Settlement wallet stands as a full 0x… address.','warn-t'); $('exec-wallet').focus(); return; }
+      if(!/^0x[0-9a-fA-F]{40}$/.test(dest)){ add('WARN','Settlement wallet · Invalid','warn-t'); $('exec-wallet').focus(); return; }
     }
     if(execMode==='swap'){
-      setExecStatus('Swap execute route is not open yet. Nothing was submitted, no signature requested. Quote stands at the $1.00 mark on CBB3 collateral.');
-      add('WARN','Swap · '+num.format(amount)+' MUSDV → '+$('exec-asset').value+' · execute route not open yet — nothing submitted.','warn-t');
+      setExecStatus('Swap · Execute route not open · 1 MUSDV = $1.00 · CBB3');
+      add('WARN','Swap · '+num.format(amount)+' MUSDV → '+$('exec-asset').value+' · Execute route not open','warn-t');
       return;
     }
     busy=true; renderWallet();
@@ -3228,8 +3223,8 @@ body[data-role="display"] #live-terminal .console{height:48vh}
            so gate plainly before any signature. Proven direct call
            (Cash Out / Call transaction) is never gated. */
         busy=false; renderWallet();
-        setExecStatus('Swap execute route is not open yet. Nothing was submitted, no signature requested. Quote stands at the $1.00 mark on CBB3 collateral.');
-        add('WARN','Swap · '+num.format(amount)+' MUSDV → '+$('exec-asset').value+' · execute route not open yet — nothing submitted.','warn-t');
+        setExecStatus('Swap · Execute route not open · 1 MUSDV = $1.00 · CBB3');
+        add('WARN','Swap · '+num.format(amount)+' MUSDV → '+$('exec-asset').value+' · Execute route not open','warn-t');
         return;
       }
       callSeq++;
@@ -3251,16 +3246,16 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         }).then(function(rc){
           pending=null; busy=false;
           if(rc&&rc.status==='0x1'){ add('EXEC','Performed ✓ — '+c.id+' · '+c.hash,'pass'); }
-          else { add('EXEC','Sent — receipt pending · '+c.id,'warn-t'); }
+          else { add('EXEC','Sent · Receipt pending · '+c.id,'warn-t'); }
           renderLedger(); execBalance();
         });
       }).catch(function(err){
         pending=null; busy=false;
-        add('WARN','Cash Out not completed: '+((err&&err.message)||'request failed'),'warn-t');
-        setExecStatus('Not completed — nothing recorded as performed.');
+        add('WARN','Cash Out · Not completed · '+((err&&err.message)||'request failed'),'warn-t');
+        setExecStatus('Not completed');
         renderLedger();
       });
-    }).catch(function(err){ busy=false; renderWallet(); add('WARN','Not completed: '+((err&&err.message)||'wallet request failed'),'warn-t'); });
+    }).catch(function(err){ busy=false; renderWallet(); add('WARN','Not completed · '+((err&&err.message)||'wallet request failed'),'warn-t'); });
   });
   setExecMode('swap');
   boot();
@@ -3291,8 +3286,8 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   function render(){
     var r=runs[current];
     card.className='run '+(current===1?'blocked':'queued')+(r.slot?' assigned':'')+(card.classList.contains('flipped')?' flipped':'');
-    card.setAttribute('aria-label','Run '+pad3(current)+' '+r.status.toLowerCase()+(r.slot?' slot '+r.slot:'')+'. Activate to flip for result.');
-    card.title=(current===1?'Blocked on the public Relay route — moves to the VERITAS private test environment (1 hop MUSDV \u2192 MUSD on Monad).':'');
+    card.setAttribute('aria-label','Run '+pad3(current)+' '+r.status.toLowerCase()+(r.slot?' slot '+r.slot:''));
+    card.title=(current===1?'Blocked · 1 hop · MUSDV \u2192 MUSD · Monad · VERITAS':'');
     card.querySelector('.rn').textContent='RUN '+pad3(current)+' / 100';
     card.querySelector('.rs').textContent=r.status+(r.slot?' \u00b7 '+r.slot:'');
     card.querySelector('.rd').innerHTML='<b>RESULT \u00b7 RUN '+pad3(current)+' / 100</b><br>'+r.status+'<br>1 hop \u00b7 MUSDV \u2192 MUSD<br>Monad \u00b7 VERITAS<br><span class="rslot">Slot '+(r.slot||'\u2014')+'</span> \u00b7 0 MUSDV';
@@ -3329,12 +3324,12 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     runs[run].slot=slot;
     current=run; card.classList.remove('flipped'); card.setAttribute('aria-pressed','false'); render();
     var row=document.createElement('div'); row.className='brow';
-    row.innerHTML='<b>'+slot+'</b> · '+esc(name)+' · Run '+pad3(run)+' · '+(run===1?'blocked — pairs when the VERITAS environment opens it':'queued for VERITAS')+' · earned 0 MUSDV';
+    row.innerHTML='<b>'+slot+'</b> · '+esc(name)+' · Run '+pad3(run)+' · '+(run===1?'Blocked · VERITAS':'Queued · VERITAS')+' · 0 MUSDV';
     board.appendChild(row);
     slots.textContent=claimed+' / 100';
-    status.innerHTML='<b>'+slot+' claimed</b> — '+esc(name)+' is paired with Run '+pad3(run)+'. '+(100-claimed)+' of 100 slots remain.';
+    status.innerHTML='<b>'+slot+' · Claimed</b> · '+esc(name)+' · Run '+pad3(run)+' · '+(100-claimed)+' / 100 remain';
     input.value='';
-    if(claimed>=100){ btn.disabled=true; btn.textContent='All 100 slots claimed'; }
+    if(claimed>=100){ btn.disabled=true; btn.textContent='100 / 100 claimed'; }
     input.focus();
   }
   btn.addEventListener('click',claim);
@@ -3372,7 +3367,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       addr:'0xdf8529d5b52f6a084d0edddd6e7595116fceeb9c',
       gt:'https://www.geckoterminal.com/bsc/pools/0xdf8529d5b52f6a084d0edddd6e7595116fceeb9c',
       scan:'https://bscscan.com/address/0xdf8529d5b52f6a084d0edddd6e7595116fceeb9c', scanName:'BscScan',
-      price:0.9743631188, priceLabel:'MUSDV', ratio:'Price as listed · thin pool — reserve $0.20',
+      price:0.9743631188, priceLabel:'MUSDV', ratio:'Reserve · $0.20',
       change:'0.00%', liq:0.1988329518, fdv:974363118.8, vol:0, buys:0, sells:0, created:'Sep 10, 2026',
       ohlcv:[[1789430400,0.96990,0.96990,0.96990,0.96990,0.0007],[1789862400,0.96990,1.02051,0.96990,1.02051,0.0008],[1790899200,1.02051,1.02051,0.97436,0.97436,0.0014]]
     }
@@ -3409,7 +3404,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     });
     s+='</svg>';
     $('dex-chart').innerHTML=s;
-    var _dn=$('dex-chart-note'); if(_dn)_dn.textContent=rows.length+(rows.length===1?' day':' days')+' on record for this pool · '+fmtDate(rows[0][0])+' – '+fmtDate(rows[rows.length-1][0])+'.';
+    var _dn=$('dex-chart-note'); if(_dn)_dn.textContent=rows.length+(rows.length===1?' day':' days')+' · '+fmtDate(rows[0][0])+' – '+fmtDate(rows[rows.length-1][0]);
   }
 
   function render(){
@@ -3418,7 +3413,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     for(var i=0;i<btns.length;i++)btns[i].setAttribute('aria-pressed',btns[i].getAttribute('data-dex-pool')===cur?'true':'false');
     $('dex-pair').textContent=p.pair+' · '+p.fee;
     $('dex-price').textContent='$'+p.price.toFixed(4);
-    $('dex-pairsub').textContent=p.priceLabel+' price · '+p.ratio+' · '+p.netLabel+' · '+p.dex;
+    $('dex-pairsub').textContent=p.priceLabel+' · '+p.ratio+' · '+p.netLabel+' · '+p.dex;
     $('dex-s-price').textContent='$'+p.price.toFixed(4);
     $('dex-s-change').textContent=p.change;
     $('dex-s-liq').textContent=money.format(p.liq);
@@ -3467,7 +3462,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       render();
       done(true,'Live · GeckoTerminal · '+new Date().toLocaleString('en-US',{hour12:false}));
     }).catch(function(err){
-      done(false,'Read failed · Snapshot · Nov 20, 2026 stands');
+      done(false,'Read failed · Snapshot · Nov 20, 2026');
     });
   });
 
@@ -3713,7 +3708,7 @@ footer .icon-row img,footer .icon-row svg{background:transparent;mix-blend-mode:
   function renderWalletId(){
     var id=null,src=null;try{id=sessionStorage.getItem('maptmWalletId');src=sessionStorage.getItem('maptmWalletIdSource');}catch(e){}
     document.getElementById('kitWalletIdValue').textContent=id||'—';
-    document.getElementById('kitWalletIdSource').textContent=id?('Member/user ID from '+(src||'login')):'Member/user ID from sign up or login';
+    document.getElementById('kitWalletIdSource').textContent=id?('Member/user ID · '+(src||'login')):'Member/user ID';
     var st=document.getElementById('kitWalletIdStatus');st.textContent=id?'Signed in':'Not signed in';st.classList.toggle('signed',!!id);
     document.getElementById('kitSignOut').hidden=!id;
   }

@@ -283,7 +283,7 @@ window.ThirdwebConnectHook = (function () {
         } catch (e) { /* block reads unavailable in this load */ }
       }
       if (!core.createThirdwebClient || !inAppWallet) {
-        throw new Error('ThirdWeb SDK did not load as expected.');
+        throw new Error('ThirdWeb SDK · Load failed');
       }
       /* Chains: everything connects through Ethereum mainnet
          (chain ID 1) first, then rolls to BNB Smart Chain
@@ -328,15 +328,7 @@ window.ThirdwebConnectHook = (function () {
 
   function blockedMessage(err, external) {
     var detail = err && err.message ? ' (' + err.message + ')' : '';
-    var how = external
-      ? 'Connecting an external wallet opens the wallet itself ' +
-        'or a WalletConnect window, which an embedded preview ' +
-        'can block'
-      : 'ThirdWeb sign-in opens its own OAuth window, which an ' +
-        'embedded preview can block';
-    return 'ThirdWeb could not complete the connection here' + detail +
-      '. Nothing was connected. ' + how + ' — open this page as ' +
-      'its own page and try again.';
+    return 'Connect · Not completed' + detail;
   }
 
   function getAddress() {
@@ -416,7 +408,7 @@ window.ThirdwebConnectHook = (function () {
     try {
       var sdk = await loadSdk();
       if (!sdk.createWallet) {
-        throw new Error('External wallet support is unavailable in this SDK load.');
+        throw new Error('External wallet · Unavailable');
       }
       extWallet = sdk.createWallet(walletId);
       account = await extWallet.connect({ client: sdk.client });
@@ -456,7 +448,7 @@ window.ThirdwebConnectHook = (function () {
     try {
       var sdk = await loadSdk();
       if (!sdk.createWallet) {
-        throw new Error('WalletConnect support is unavailable in this SDK load.');
+        throw new Error('WalletConnect · Unavailable');
       }
       extWallet = sdk.createWallet('walletConnect');
       account = await extWallet.connect({
@@ -489,12 +481,10 @@ window.ThirdwebConnectHook = (function () {
   async function linkProfile(strategy, extra) {
     var sdk = await loadSdk();
     if (!sdk.linkProfile) {
-      throw new Error('Profile linking is not available in this SDK load.');
+      throw new Error('Profile linking · Unavailable');
     }
     if (!wallet || extWallet) {
-      throw new Error(
-        'Linking a sign-in method applies to the ThirdWeb ' +
-        'in-app wallet \u2014 connect with the ThirdWeb Wallet first.');
+      throw new Error('Profile linking · ThirdWeb Wallet only');
     }
     var args = { client: sdk.client, strategy: strategy };
     if (extra) {
@@ -522,20 +512,20 @@ window.ThirdwebConnectHook = (function () {
 
   async function sendEmailCode() {
     var email = emailInput.value.trim();
-    if (!email) { setStatus('Enter your email first.', true); return; }
+    if (!email) { setStatus('Email · Empty', true); return; }
     setBusy(true);
-    setStatus('Sending your sign-in code…');
+    setStatus('Code · Sending…');
     try {
       var sdk = await loadSdk();
       if (!sdk.preAuthenticate) {
-        throw new Error('Email sign-in is unavailable in this SDK load.');
+        throw new Error('Email · Unavailable');
       }
       await sdk.preAuthenticate({
         client: sdk.client, strategy: 'email', email: email
       });
       codeField.hidden = false;
       codeActions.hidden = false;
-      setStatus('Code sent — check your email, enter the code, then verify.');
+      setStatus('Code · Sent');
       codeInput.focus({ preventScroll: true });
     } catch (err) {
       setStatus(blockedMessage(err), true);
@@ -548,12 +538,7 @@ window.ThirdwebConnectHook = (function () {
     contextLabel = context || '';
     var ctxEl = document.getElementById('tw-context');
     if (ctxEl) {
-      ctxEl.textContent = contextLabel
-        ? 'Connect your wallet with ThirdWeb to continue: ' +
-          contextLabel + '. Social sign-in opens in ThirdWeb\u2019s ' +
-          'secure OAuth window.'
-        : 'Connect your wallet with ThirdWeb to continue. Social ' +
-          'sign-in opens in ThirdWeb\u2019s secure OAuth window.';
+      ctxEl.textContent = contextLabel || '';
     }
     setStatus('');
     backdrop.classList.add('is-open');
@@ -645,7 +630,7 @@ window.ThirdwebConnectHook = (function () {
         var email = emailInput.value.trim();
         var code = codeInput.value.trim();
         if (!email || !code) {
-          setStatus('Enter your email and the code sent to it.', true);
+          setStatus('Email · Code · Empty', true);
           return;
         }
         connectWith('email', { email: email, verificationCode: code });
