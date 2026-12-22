@@ -290,37 +290,6 @@
   .agg-unlocked-bar .who{font-family:var(--mono);color:var(--text)}
   .agg-unlocked-bar .btn{margin-left:auto}
 
-  /* ThirdWeb Secure Connect sheet (hook DOM contract) */
-  .tw-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.74);z-index:60;display:none}
-  .tw-backdrop.is-open{display:block}
-  .tw-sheet{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:432px;max-height:88vh;overflow-y:auto;background:#101011;border:1px solid var(--line2);border-radius:14px 14px 0 0;padding:20px 20px max(20px,env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));z-index:61;display:none;font-family:var(--sans)}
-  .tw-sheet.is-open{display:block}
-  @media (min-width:640px){.tw-sheet{bottom:auto;top:50%;transform:translate(-50%,-50%);border-radius:14px}}
-  .tw-head{display:flex;align-items:center;gap:10px;margin-bottom:4px}
-  .tw-mark{width:30px;height:30px;border-radius:8px;background:var(--magenta);color:#140416;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-weight:700;font-size:15px;flex:none}
-  .tw-head h2{font-size:16.5px;margin:0;flex:1;font-weight:700}
-  .tw-x{appearance:none;background:var(--panel2);border:1px solid var(--line);color:var(--muted);width:40px;height:40px;min-height:40px;border-radius:8px;font-size:14px;cursor:pointer;flex:none}
-  .tw-context{font-size:13px;color:var(--muted);line-height:1.55;margin:0 0 14px}
-  .tw-opt{display:flex;align-items:center;gap:11px;width:100%;background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:9px;padding:11px 14px;font-family:var(--sans);font-size:14px;font-weight:600;cursor:pointer;margin-bottom:8px;text-align:left;min-height:46px}
-  .tw-opt:hover{border-color:#4a4a4b}
-  .tw-opt.primary{background:var(--magenta);border-color:var(--magenta);color:#140416}
-  .tw-opt.primary:hover{background:#e06af2}
-  .tw-btn[disabled]{opacity:.55;cursor:wait}
-  .tw-emblem{width:24px;height:24px;border-radius:50%;object-fit:cover;flex:none;background:#1d1d1e}
-  .tw-badge{width:24px;height:24px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;flex:none;background:#1d1d1e;color:var(--text)}
-  .tw-badge svg{width:15px;height:15px}
-  .tw-label{font-size:11px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);margin:15px 0 8px}
-  .tw-field{margin-top:14px}
-  .tw-field label{display:block;font-size:12.5px;font-weight:600;color:var(--muted);margin-bottom:6px}
-  .tw-field input{width:100%;background:#0a0a0b;border:1px solid var(--line2);border-radius:8px;color:var(--text);font-family:var(--sans);font-size:14px;padding:10px 12px;min-height:42px}
-  .tw-field input:focus{outline:none;border-color:var(--magenta)}
-  .tw-status{font-size:13px;line-height:1.55;border-radius:8px;padding:11px 13px;margin:12px 0 0;background:var(--magenta-dim);border:1px solid rgba(213,82,239,.35);color:var(--text)}
-  .tw-status[hidden]{display:none}
-  .tw-status.is-error{background:rgba(217,84,84,.12);border-color:rgba(217,84,84,.4);color:#f0a3a3}
-  .tw-close{width:100%;margin-top:12px;background:none;border:1px solid var(--line);color:var(--muted);border-radius:9px;padding:10px;font-family:var(--sans);font-size:13.5px;font-weight:600;cursor:pointer;min-height:42px}
-  .tw-close:hover{border-color:#4a4a4b;color:var(--text)}
-  .tw-powered{text-align:center;color:var(--faint);font-size:11.5px;margin:14px 0 0}
-  .tw-powered b{color:var(--magenta)}
 
   .btc-card{border:1px solid rgba(247,147,26,.45);background:rgba(247,147,26,.05);border-radius:10px;padding:14px 16px;margin-top:14px}
   footer{max-width:1240px;margin:0 auto;padding:0 20px 40px;color:var(--faint);font-size:12px;line-height:1.65}
@@ -675,7 +644,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   #live-terminal .exec-panel{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
   #live-terminal .exec-panel .kv{margin-top:10px}
 </style>
-<script src="assets/marks-1.js?v=20261221g"></script><script src="assets/marks-2.js?v=20261221g"></script><script src="assets/marks-3.js?v=20261221g"></script><script src="assets/marks-4.js?v=20261221g"></script><script src="assets/marks-5.js?v=20261221g"></script><style id="dark-glass-fix">
+<script src="assets/marks-1.js?v=20261221h"></script><script src="assets/marks-2.js?v=20261221h"></script><script src="assets/marks-3.js?v=20261221h"></script><script src="assets/marks-4.js?v=20261221h"></script><script src="assets/marks-5.js?v=20261221h"></script><style id="dark-glass-fix">
 html,body{background:#060606!important;color:#f2f2f0;color-scheme:dark}
 section,main,article,aside,.panel,.card,.hcard,.sheet,.modal,.menu-panel,.connect-sheet,.run-card,.coin-card,.dex-card,.agg-card,.entry,.bstat,.view-panel,.terminal,.wrap{background:rgba(14,14,15,.92)!important}
 input,select,textarea,button,option{background:#131314!important;color:#f2f2f0!important;color-scheme:dark}
@@ -1232,7 +1201,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
       <svg class="lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
       <p id="aggGateMsg"><b>Locked</b> · MKMANAGEMENT · OUTTHEFREEZER</p>
       <div class="gate-actions">
-        <button class="btn gold btn-connect" id="aggConnectBtn" type="button" data-tw-connect data-tw-context="Open the wallet holdings aggregator">Connect</button>
+        <button class="btn gold btn-connect" id="aggConnectBtn" type="button">Connect</button>
         <button class="btn" id="aggGateDisconnectBtn" type="button" hidden>Disconnect</button>
       </div>
     </div>
@@ -1287,51 +1256,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   </div>
 </footer>
 
-<!-- ThirdWeb Secure Connect sheet — driven by assets/thirdweb-connect-hook.js
-     (window.ThirdwebConnectHook), the same hook the MAP™️ Secure Connect
-     landing gate and the LuxeVault build run. The hook owns the sheet's
-     ids and data attributes below. -->
-<div class="tw-backdrop" id="tw-backdrop"></div>
-<div class="tw-sheet" id="tw-sheet" role="dialog" aria-modal="true" aria-labelledby="tw-title" aria-hidden="true">
-  <div class="tw-head">
-    <div class="tw-mark" aria-hidden="true">M</div>
-    <h2 id="tw-title">Secure Connect</h2>
-    <button class="tw-x" id="tw-close-x" type="button" aria-label="Close">✕</button>
-  </div>
-  <p class="tw-context" id="tw-context">ThirdWeb</p>
-
-  <button class="tw-opt primary tw-btn" type="button" data-tw-strategy="google"><span class="tw-badge"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"/><path fill="#FF3D00" d="M6.306 14.691l6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4 16.318 4 9.656 8.337 6.306 14.691z"/><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238C29.211 35.091 26.715 36 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"/><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303c-.792 2.237-2.231 4.166-4.087 5.571.001-.001.002-.001.003-.002l6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"/></svg></span>Continue with Google</button>
-  <button class="tw-opt tw-btn" type="button" data-tw-strategy="apple"><img class="tw-emblem" data-asset="a3" alt="" aria-hidden="true" />Continue with Apple</button>
-  <button class="tw-opt tw-btn" type="button" data-tw-strategy="facebook"><span class="tw-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></span>Continue with Facebook</button>
-  <button class="tw-opt tw-btn" type="button" data-tw-strategy="passkey"><span class="tw-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1  0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z"/><circle cx="16.5" cy="7.5" r=".5" fill="currentColor"/></svg></span>Continue with a passkey</button>
-
-  <div class="tw-label">Or connect a wallet you already have</div>
-  <button class="tw-opt tw-btn" type="button" data-tw-wallet="io.metamask" data-tw-wallet-name="MetaMask"><img class="tw-emblem" data-asset="a4" alt="" aria-hidden="true" />MetaMask</button>
-  <button class="tw-opt tw-btn" type="button" data-tw-wallet="com.coinbase.wallet" data-tw-wallet-name="Coinbase Wallet"><img class="tw-emblem" data-asset="a5" alt="" aria-hidden="true" />Coinbase Wallet</button>
-  <button class="tw-opt tw-btn" type="button" data-tw-wallet="com.trustwallet.app" data-tw-wallet-name="Trust Wallet"><img class="tw-emblem" data-asset="a6" alt="" aria-hidden="true" />Trust Wallet</button>
-
-  <form id="tw-email-form" novalidate>
-    <div class="tw-field">
-      <label for="tw-email">Or continue with email</label>
-      <input id="tw-email" type="email" autocomplete="email" placeholder="you@example.com" />
-    </div>
-    <div style="margin-top:10px">
-      <button class="tw-opt tw-btn" id="tw-email-send" type="submit"><span class="tw-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>Email me a sign-in code</button>
-    </div>
-    <div class="tw-field" id="tw-code-field" hidden>
-      <label for="tw-code">Sign-in code</label>
-      <input id="tw-code" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="Code from your email" />
-    </div>
-    <div id="tw-code-actions" hidden style="margin-top:10px">
-      <button class="tw-opt primary tw-btn" id="tw-email-verify" type="button"><span class="tw-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>Verify &amp; connect</button>
-    </div>
-  </form>
-  <p class="tw-status" id="tw-status" role="alert" hidden></p>
-  <button class="tw-close" id="tw-close" type="button">Close</button>
-  <p class="tw-powered">Powered by <b>thirdweb</b> · MAP™️ Secure Connect</p>
-</div>
-
-<script src="assets/thirdweb-hook.js?v=20261221g"></script>
+<script src="assets/thirdweb-hook.js?v=20261221h"></script>
 <script>
 (function(){
   "use strict";
@@ -2284,29 +2209,30 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
       lockAggregator('<b>Locked</b> · Secure Connect unavailable');
       return;
     }
+    $("aggConnectBtn").addEventListener("click",function(){ var b=document.getElementById("live-connect-open"); if(b)b.click(); });
     hook.onConnect(function(address, walletName){
       if(!address){
-        lockAggregator('This panel is <b>locked</b>. The connection returned no wallet, so nothing was read. It opens only for <b>MKMANAGEMENT</b> and <b>OUTTHEFREEZER</b>.');
+        lockAggregator('<b>Locked</b> · MKMANAGEMENT · OUTTHEFREEZER');
         return;
       }
       if(aggQualifies(address, walletName)){
         unlockAggregator(address);
       } else {
         aggConnectedAddress = address;
-        lockAggregator('The connected wallet does not open this panel — it stays <b>locked</b>. It opens only for <b>MKMANAGEMENT</b> and <b>OUTTHEFREEZER</b>, and no holdings were read. Disconnect to connect a different wallet.', true);
+        lockAggregator('<b>Locked</b> · MKMANAGEMENT · OUTTHEFREEZER', true);
       }
     });
     /* A disconnect made outside this panel re-locks it too. */
     setInterval(function(){
-      if(!aggConnectedAddress) return;
+      if(!aggConnectedAddress){ var live=window.__terminalAccount||null; if(live && aggQualifies(live,null)) unlockAggregator(live); return; }
       var current = null;
-      try{ current = hook.getAddress ? hook.getAddress() : null; }catch(e){ current = null; }
+      try{ current = (hook.getAddress ? hook.getAddress() : null) || window.__terminalAccount || null; }catch(e){ current = window.__terminalAccount || null; }
       if(!current) lockAggregator();
       else if(String(current).toLowerCase()!==String(aggConnectedAddress).toLowerCase()){
         if(aggQualifies(current, hook.getWalletName ? hook.getWalletName() : null)) unlockAggregator(current);
         else {
           aggConnectedAddress = current;
-          lockAggregator('The connected wallet does not open this panel — it stays <b>locked</b>. It opens only for <b>MKMANAGEMENT</b> and <b>OUTTHEFREEZER</b>, and no holdings were read. Disconnect to connect a different wallet.', true);
+          lockAggregator('<b>Locked</b> · MKMANAGEMENT · OUTTHEFREEZER', true);
         }
       }
     }, 1500);
@@ -2830,7 +2756,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   });
 })();
 </script>
-<script src="assets/sdk-1.js?v=20261221g"></script><script src="assets/sdk-2.js?v=20261221g"></script><script src="assets/sdk-3.js?v=20261221g"></script><script src="assets/sdk-4.js?v=20261221g"></script><script src="assets/sdk-5.js?v=20261221g"></script><script>(function(){var b=window.__SDK.join("");var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var code=new TextDecoder().decode(bytes);(0,eval)(code);})();</script>
+<script src="assets/sdk-1.js?v=20261221h"></script><script src="assets/sdk-2.js?v=20261221h"></script><script src="assets/sdk-3.js?v=20261221h"></script><script src="assets/sdk-4.js?v=20261221h"></script><script src="assets/sdk-5.js?v=20261221h"></script><script>(function(){var b=window.__SDK.join("");var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var code=new TextDecoder().decode(bytes);(0,eval)(code);})();</script>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -2946,7 +2872,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   }
   function finishConnect(a){
     if(!a){ add('WARN','Connect returned no account — nothing connected.','warn-t'); return false; }
-    account=a; connected=true;
+    account=a; connected=true; window.__terminalAccount=a;
     add('CHECK','Connected ✓ — operating wallet '+account+' · via '+(viaSdk?'ThirdWeb v5 SDK · '+twOpt().label:'wallet provider')+'. Every call you make now signs from this wallet.','pass');
     renderWallet(); return true;
   }
@@ -3011,7 +2937,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
   $('disconnect-btn').addEventListener('click',function(){
     if(busy||!connected)return;
     if(window.TW5&&viaSdk){ try{ window.TW5.disconnect(); }catch(e){} }
-    connected=false; viaSdk=false; provider=null; account=null; lastSig=null;
+    connected=false; viaSdk=false; provider=null; account=null; window.__terminalAccount=null; lastSig=null;
     add('SIGN','Wallet disconnected — connect any wallet to operate again. Calls already recorded stay in the record below.','warn-t');
     renderWallet();
   });
@@ -3545,7 +3471,7 @@ html,body,main,#live-terminal,#live-terminal>*,#live-terminal section,#live-term
 #live-terminal .sheet-msg{margin-top:14px;font-size:13px;color:#c9c9d2}
 #live-terminal .sc-acct{display:none}
 </style>
-<script src="assets/marks-6.js?v=20261221g"></script>
+<script src="assets/marks-6.js?v=20261221h"></script>
 <script>(function(){var m=window.__SC_MARKS||{};document.querySelectorAll("[data-sc]").forEach(function(el){if(m[el.dataset.sc])el.src=m[el.dataset.sc];});
 document.querySelectorAll('.authbtn[data-tw]').forEach(function(b){var id=b.dataset.tw;if(["discord","telegram","farcaster","x","phone","coinbase-auth"].indexOf(id)>=0){b.addEventListener("click",function(){var s=document.getElementById("sc-msg");if(s)s.textContent="\u201c"+id+"\u201d sign-in runs through the in-app wallet in the live app \u2014 connect an external wallet below on this page.";});}});})();</script>
 <style id="terminal-standards">

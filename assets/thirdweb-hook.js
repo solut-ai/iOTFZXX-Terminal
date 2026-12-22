@@ -1,6 +1,6 @@
 /* ============================================================================
    ThirdwebConnectHook — the reusable ThirdWeb Connect hook for LuxeVault
-   and for the MAP ThirdWeb Secure Connect button.
+   and for the MAP™️ ThirdWeb Secure Connect button.
 
    This is a distinct, self-contained module. It runs the connect button:
    the real ThirdWeb v5 wallet flows through the SDK's documented
@@ -20,8 +20,8 @@
    LuxeVault sheet does not use it. The ConnectButton is React-only,
    so it is not used.
 
-   CONFIGURATION (fixed for the MAP / LuxeVault ecosystem)
-   - Public MAP client ID only: dbc43f4d2bbd9ede24fe4b4a0cd6ea99.
+   CONFIGURATION (fixed for the MAP™️ / LuxeVault ecosystem)
+   - Public MAP™️ client ID only: dbc43f4d2bbd9ede24fe4b4a0cd6ea99.
      No secret key ever appears here; the secret key is server-side only.
    - ThirdWeb SDK version: 5.103.0, loaded lazily from
      https://esm.sh/thirdweb@5.103.0 via dynamic import() only when a
@@ -56,7 +56,7 @@
        [data-tw-context="..."] label opens the connect sheet.
 
    INTERFACE — window.ThirdwebConnectHook
-     CLIENT_ID            string  the public MAP client ID above
+     CLIENT_ID            string  the public MAP™️ client ID above
      TW_VERSION           string  the pinned SDK version
      CHAIN_ID_ETHEREUM    number  1
      CHAIN_ID_BSC         number  56
@@ -129,7 +129,7 @@
      onConnect(fn)        register a callback run after every completed
                           connection, called as fn(address, walletName).
                           Register before the member connects. This is
-                          how a host app (LuxeVault, or MAP's Secure
+                          how a host app (LuxeVault, or MAP™️'s Secure
                           Connect button) receives the signed-in address
                           and the wallet app it came from.
    A completed connection closes the sheet and runs the onConnect
@@ -635,7 +635,7 @@ window.ThirdwebConnectHook = (function () {
         });
       }
     );
-    document.getElementById('tw-email-form')
+    var emailForm=document.getElementById('tw-email-form'); if(emailForm) emailForm
       .addEventListener('submit', function (e) {
         e.preventDefault();
         sendEmailCode();
