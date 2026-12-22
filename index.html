@@ -8,7 +8,7 @@
 <title>Blessed Phoenix Trust Co.: iOTFZXX Terminal</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Poppins:wght@500&display=swap" rel="stylesheet" />
 <style>
   :root{
     --bg:#060606; --panel:#0e0e0f; --panel2:#131314; --panel3:#171718;
@@ -19,7 +19,7 @@
     --amber:#d9a441; --amber-dim:rgba(217,164,65,.13);
     --blue:#5aa9e6; --danger:#f0a3a3;
     --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
-    --sans:"IBM Plex Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    --sans:"IBM Plex Mono",ui-monospace,monospace;
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-font-smoothing:antialiased}
@@ -369,7 +369,7 @@
 
 #live-terminal, #live-terminal *{box-sizing:border-box}
 #live-terminal,#live-terminal{margin:0;padding:0}
-#live-terminal{font-family:"IBM Plex Sans",system-ui,sans-serif;background:var(--page);color:var(--page-ink);-webkit-font-smoothing:antialiased}
+#live-terminal{font-family:"IBM Plex Mono",ui-monospace,monospace;background:var(--page);color:var(--page-ink);-webkit-font-smoothing:antialiased}
 #live-terminal .wrap{max-width:860px;margin:0 auto;padding:18px 16px 28px}
 #live-terminal .intro{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:2px 2px 14px}
 #live-terminal .hero-mark{width:84px;height:84px;object-fit:cover;border-radius:14px;border:1px solid var(--line);box-shadow:0 10px 24px rgba(3,43,68,.30);flex:0 0 auto;display:block}
@@ -644,24 +644,15 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   #live-terminal .exec-panel{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
   #live-terminal .exec-panel .kv{margin-top:10px}
 </style>
-<script src="assets/marks-1.js?v=20261221j"></script><script src="assets/marks-2.js?v=20261221j"></script><script src="assets/marks-3.js?v=20261221j"></script><script src="assets/marks-4.js?v=20261221j"></script><script src="assets/marks-5.js?v=20261221j"></script>
+<script src="assets/marks-1.js?v=20261222a"></script><script src="assets/marks-2.js?v=20261222a"></script><script src="assets/marks-3.js?v=20261222a"></script><script src="assets/marks-4.js?v=20261222a"></script><script src="assets/marks-5.js?v=20261222a"></script>
 
 </head>
-<body style="background:#050505;color-scheme:dark">
+<body style="background:#050506;color-scheme:dark">
+<div id="kit-splash" role="status" aria-label="MAP™️ SE"><img data-kit="wavyMagenta" alt="" /><div class="kit-wordmark kit-splash-word">MAP<span class="kit-tm">™️</span> SE</div><p>Master Accounting Platform · Systems Edition</p><button type="button" id="kit-splash-skip">Skip</button></div>
+
 <!-- SVG filter definitions: the exact MAP™️ colorway treatments from the Logo Portfolio -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
-    <filter id="map-mark-magenta" color-interpolation-filters="sRGB">
-      <feColorMatrix type="matrix" values="-1 0 0 0 1  0 -1 0 0 1  0 0 -1 0 1  0 0 0 1 0" />
-      <feColorMatrix type="matrix" values="0.6662 0.4230 0.1040 0 0  0.1920 0.8273 0.0924 0 0  0.1496 0.2937 0.5221 0 0  0 0 0 1 0" />
-      <feColorMatrix type="saturate" values="4.2" />
-      <feColorMatrix type="hueRotate" values="248" />
-      <feComponentTransfer>
-        <feFuncR type="linear" slope="1.02" intercept="0" />
-        <feFuncG type="linear" slope="1.02" intercept="0" />
-        <feFuncB type="linear" slope="1.02" intercept="0" />
-      </feComponentTransfer>
-    </filter>
     <filter id="white-key" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
       <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  -1 -1 -1 0 3" />
       <feComponentTransfer>
@@ -681,14 +672,17 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 </svg>
 <div class="shellbar">
   <div class="shellbar-inner">
-    <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
     <div class="shell-brand">
-      <img class="shell-icon" data-asset="a1" alt="iOTFZXX icon — blue hexagonal mark alone, on black" />
+      <img class="kit-brand-mark" data-kit="wavyMagenta" alt="" />
+      <span class="kit-wordmark kit-header-word">MAP<span class="kit-tm">™️</span> SE</span>
+      <span class="kit-header-sub">Terminal</span>
     </div>
     <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-haspopup="true" aria-expanded="false" aria-controls="menuPanel">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" focusable="false"><path d="M2 4.5h14M2 9h14M2 13.5h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg>
     </button>
+    <div class="kit-drawer-scrim" id="kitDrawerScrim" hidden></div>
     <nav class="menu-panel" id="menuPanel" aria-label="Page sections" hidden>
+      <div class="kit-drawer-head"><img data-kit="wavyMagenta" alt="" /><span class="kit-wordmark kit-drawer-word">MAP<span class="kit-tm">™️</span> SE</span><button type="button" id="kitDrawerClose" aria-label="Close menu">×</button></div>
       <a href="#operator-panel">Operator panel</a>
       <a href="#management-directions">Management Directions</a>
       <a href="#testing">Testing</a>
@@ -700,8 +694,10 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       <a href="#wallet-read">Wallet read</a>
       <a href="#sources-rules">Sources</a>
       <button class="menu-refresh" id="menuRefresh" type="button">↻ Refresh</button>
+      <button class="kit-drawer-login" id="kitDrawerLogin" type="button">Login</button>
+      <button class="kit-drawer-connect" id="kitDrawerConnect" type="button">Connect</button>
     </nav>
-    <div class="shell-right"><span class="clock" id="clock"></span></div>
+    <div class="shell-right"><button type="button" class="kit-head-login" id="kitHeadLogin">Login</button><button type="button" class="kit-head-connect" id="kitHeadConnect">Connect</button><span class="clock" id="clock"></span></div>
   </div>
 </div>
 <div class="crumb">
@@ -717,8 +713,8 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 
   <div class="head">
     <div>
-      <h1>DEX Screener</h1>
-      <p><b>MAP™️</b> · Ethereum · BNB Chain · Base · Polygon · Arbitrum · Robinhood · Linea · Monad · Bitcoin</p>
+      <h1>iOTFZXX Terminal</h1>
+      <p><b class="kit-wordmark">MAP<span class="kit-tm">™️</span></b> · Ethereum · BNB Chain · Base · Polygon · Arbitrum · Robinhood · Linea · Monad · Bitcoin</p>
     </div>
     <div class="head-actions">
       <button class="btn" id="refreshBtn" type="button">↻ Refresh</button>
@@ -839,21 +835,42 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         <span class="spacer"></span>
         <span class="badge" id="w-badge">Not connected</span>
       </div>
+      <div class="kit-wallet-id" aria-label="Wallet ID">
+        <img data-kit="wavyMagenta" alt="" />
+        <div class="kit-wallet-id-main"><span class="kit-wallet-id-label">Wallet ID</span><span class="kit-wallet-id-value" id="kitWalletIdValue">—</span><span class="kit-wallet-id-source" id="kitWalletIdSource">Member/user ID from sign up or login</span></div>
+        <span class="kit-wallet-id-status" id="kitWalletIdStatus">Not signed in</span>
+        <button type="button" class="kit-signout" id="kitSignOut" hidden>Sign out</button>
+      </div>
+      
       
       <!-- Live Connect sheet: the wallet options live here, opened by the one Connect button in the wallet panel. Distinct from the Secure Connect sheet (tw-*) below; ids/handlers/data attributes moved, not duplicated. -->
 <div class="live-connect-backdrop" id="live-connect-backdrop" hidden></div>
 <div class="live-connect-sheet sheet" id="live-connect-sheet" role="dialog" aria-modal="true" aria-labelledby="live-connect-title" hidden>
-  <div class="sheet-head"><span class="sc-icon"><img data-sc="scicon" alt=""/></span><h2 class="sheet-title" id="live-connect-title">Secure Connect</h2><button type="button" class="sheet-close" id="live-connect-close" aria-label="Close">×</button></div>
+  <div class="sheet-head"><img class="kit-sheet-mark" data-kit="wavyMagenta" alt=""/><div><h2 class="sheet-title" id="live-connect-title">Secure Connect</h2><a class="kit-terms" href="https://outthefreezer.site/terms" target="_blank" rel="noopener">Terms and Conditions</a></div><button type="button" class="sheet-close" id="live-connect-close" aria-label="Close">×</button></div>
   <div class="sc-acct" id="sc-acct"></div>
-  <div class="sheet-section"><div class="sheet-label">In-app wallet</div><div class="authgrid"><button type="button" class="authbtn" data-tw="google" aria-pressed="false"><span class="sc-mark"><img data-sc="google" alt=""/></span>google</button><button type="button" class="authbtn" data-tw="discord" aria-pressed="false"><span class="sc-mark"><img data-sc="discord" alt=""/></span>discord</button><button type="button" class="authbtn" data-tw="telegram" aria-pressed="false"><span class="sc-mark"><img data-sc="telegram" alt=""/></span>telegram</button><button type="button" class="authbtn" data-tw="farcaster" aria-pressed="false"><span class="sc-mark"><img data-sc="farcaster" alt=""/></span>farcaster</button><button type="button" class="authbtn" data-tw="email" aria-pressed="false"><span class="glyph"><svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></span>email</button><button type="button" class="authbtn" data-tw="x" aria-pressed="false"><span class="sc-mark"><img data-sc="x" alt=""/></span>x</button><button type="button" class="authbtn" data-tw="passkey" aria-pressed="false"><span class="glyph"><svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor" aria-hidden="true"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg></span>passkey</button><button type="button" class="authbtn" data-tw="phone" aria-pressed="false"><span class="glyph"><svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span>phone</button><button type="button" class="authbtn" data-tw="apple" aria-pressed="false"><span class="sc-mark"><img data-sc="apple" alt=""/></span>apple</button><button type="button" class="authbtn" data-tw="coinbase-auth" aria-pressed="false"><span class="sc-mark"><img data-sc="coinbase" alt=""/></span>coinbase</button></div></div>
+  <div class="sheet-section"><div class="sheet-label">In-app wallet</div><div class="authgrid"><button type="button" class="authbtn" data-tw="google" aria-pressed="false"><span class="sc-mark"><img data-sc="google" alt=""/></span>Google</button><button type="button" class="authbtn" data-tw="discord" aria-pressed="false"><span class="sc-mark"><img data-sc="discord" alt=""/></span>Discord</button><button type="button" class="authbtn" data-tw="telegram" aria-pressed="false"><span class="sc-mark"><img data-sc="telegram" alt=""/></span>Telegram</button><button type="button" class="authbtn" data-tw="farcaster" aria-pressed="false"><span class="sc-mark"><img data-sc="farcaster" alt=""/></span>Farcaster</button><button type="button" class="authbtn" data-tw="email" aria-pressed="false"><span class="glyph"><svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></span>Email</button><button type="button" class="authbtn" data-tw="x" aria-pressed="false"><span class="sc-mark"><img data-sc="x" alt=""/></span>X</button><button type="button" class="authbtn" data-tw="passkey" aria-pressed="false"><span class="glyph"><svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor" aria-hidden="true"><path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/></svg></span>Passkey</button><button type="button" class="authbtn" data-tw="phone" aria-pressed="false"><span class="glyph"><svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span>Phone</button><button type="button" class="authbtn" data-tw="apple" aria-pressed="false"><span class="sc-mark"><img data-sc="apple" alt=""/></span>Apple</button><button type="button" class="authbtn" data-tw="coinbase-auth" aria-pressed="false"><span class="sc-mark"><img data-sc="coinbase" alt=""/></span>Coinbase</button></div></div>
   <div class="email-row" id="email-row"><input id="live-tw-email" type="email" autocomplete="email" placeholder="Email for the ThirdWeb code" aria-label="Email for the ThirdWeb in-app wallet code"/><button type="button" class="btn btn-validate" id="send-code-btn">Send code</button><input id="live-tw-code" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="Code from email" aria-label="Verification code from email"/></div>
   <div class="sheet-section"><div class="sheet-label">External wallets</div>
-  <button type="button" class="wbtn" data-tw="metamask" aria-pressed="false"><span class="sc-mark sc-mark--lg"><img data-sc="metamask" alt=""/></span>MetaMask<small>io.metamask</small></button>
-  <button type="button" class="wbtn" data-tw="coinbase" aria-pressed="false"><span class="sc-mark sc-mark--lg"><img data-sc="coinbasewallet" alt=""/></span>Coinbase Wallet<small>com.coinbase.wallet</small></button>
-  <button type="button" class="wbtn" data-tw="trust" aria-pressed="false"><span class="sc-mark sc-mark--lg"><img data-sc="trust" alt=""/></span>Trust Wallet<small>com.trustwallet.app</small></button></div>
+  <button type="button" class="wbtn" data-tw="metamask" aria-pressed="false"><span class="sc-mark sc-mark--lg"><img data-sc="metamask" alt=""/></span><span class="kit-wname">MetaMask<small>io.metamask</small></span></button>
+  <button type="button" class="wbtn" data-tw="coinbase" aria-pressed="false"><span class="sc-mark sc-mark--lg"><img data-sc="coinbasewallet" alt=""/></span><span class="kit-wname">Coinbase Wallet<small>com.coinbase.wallet</small></span></button>
+  <button type="button" class="wbtn" data-tw="trust" aria-pressed="false"><span class="sc-mark sc-mark--lg"><img data-sc="trust" alt=""/></span><span class="kit-wname">Trust Wallet<small>com.trustwallet.app</small></span></button>
+  <button type="button" class="wbtn" data-tw="robinhood" aria-pressed="false"><span class="sc-mark sc-mark--lg"><img data-kit="robinhoodWallet" alt=""/></span><span class="kit-wname">Robinhood Wallet<small>com.robinhood.wallet</small></span></button></div>
   <p class="sheet-msg" id="sc-msg" role="status"></p>
   <div class="sc-powered">Powered by <span class="sc-mark sc-mark--tw"><img data-sc="thirdweb" alt=""/></span><b>thirdweb</b> · Account abstraction · Gas sponsored</div>
   <div class="actions" id="live-connect-actions" hidden><button type="button" class="btn btn-call" id="connect-btn">Connect</button></div>
+</div>
+<div class="kit-login-backdrop" id="kit-login-backdrop" hidden></div>
+<div class="kit-login-sheet" id="kit-login-sheet" role="dialog" aria-modal="true" aria-labelledby="kit-login-title" hidden>
+  <div class="sheet-head"><img class="kit-sheet-mark" data-kit="wavyMagenta" alt=""/><div><h2 class="sheet-title" id="kit-login-title">Member Login</h2><p class="kit-login-sub">MAP<span class="kit-tm">™️</span> member sign-in</p><a class="kit-terms" href="https://outthefreezer.site/terms" target="_blank" rel="noopener">Terms and Conditions</a></div><button type="button" class="sheet-close" id="kit-login-close" aria-label="Close">×</button></div>
+  <div class="kit-login-toggle" role="group" aria-label="Member Login mode"><button type="button" id="kit-login-mode-login" aria-pressed="true">Login</button><button type="button" id="kit-login-mode-signup" aria-pressed="false">Sign up</button></div>
+  <form id="kit-login-form">
+    <label class="kit-field-label" for="kit-login-email">Email</label>
+    <input id="kit-login-email" type="email" autocomplete="email" required />
+    <label class="kit-field-label" for="kit-login-password">Password</label>
+    <input id="kit-login-password" type="password" autocomplete="current-password" required />
+    <p class="kit-login-msg" id="kit-login-msg" role="status"></p>
+    <button type="submit" class="kit-login-submit" id="kit-login-submit">Login</button>
+  </form>
 </div>
 <div class="kv">
         <div class="cell"><span class="k">Status</span><span class="v" id="w-status">Disconnected</span></div>
@@ -862,7 +879,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
         <div class="cell"><span class="k">ThirdWeb SDK</span><span class="v" id="w-sdk">v5 · loading…</span></div>
       </div>
       <div class="actions">
-        <button type="button" class="btn btn-call" id="live-connect-open" aria-haspopup="dialog" aria-controls="live-connect-sheet">Connect</button>
+        <button type="button" class="btn btn-call" id="live-connect-open" aria-haspopup="dialog" aria-controls="live-connect-sheet">Connect</button><button type="button" class="btn btn-ghost" id="kitWalletLogin" aria-haspopup="dialog" aria-controls="kit-login-sheet">Login</button>
         <button type="button" class="btn btn-ghost" id="disconnect-btn" disabled>Disconnect</button>
       </div>
       <div class="fallback" id="fallback" role="alert">Not connected</div>
@@ -1240,13 +1257,13 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       <img data-kind="alpha" style="height:24px;margin-left:-0.4px;margin-right:-0.4px" data-asset="a15" alt="Bitcoin" />
     </div>
     <div class="icon-row" role="group" aria-label="MAP™️ Magenta wavy mark">
-      <img data-kind="alpha" style="height:39.8px;margin-left:-7px;margin-right:-6.8px;mix-blend-mode:screen;filter:url(#map-mark-magenta)" data-asset="a20" alt="MAP™️ by MKMANAGEMENT" />
+      <img class="kit-footer-wavy" data-kit="wavyMagenta" alt="MAP™️ by MKMANAGEMENT" />
     </div>
     </div>
   </div>
 </footer>
 
-<script src="assets/thirdweb-hook.js?v=20261221j"></script>
+<script src="assets/thirdweb-hook.js?v=20261222a"></script>
 <script>
 (function(){
   "use strict";
@@ -2746,7 +2763,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   });
 })();
 </script>
-<script src="assets/sdk-1.js?v=20261221j"></script><script src="assets/sdk-2.js?v=20261221j"></script><script src="assets/sdk-3.js?v=20261221j"></script><script src="assets/sdk-4.js?v=20261221j"></script><script src="assets/sdk-5.js?v=20261221j"></script><script>(function(){var b=window.__SDK.join("");var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var code=new TextDecoder().decode(bytes);(0,eval)(code);})();</script>
+<script src="assets/sdk-1.js?v=20261222a"></script><script src="assets/sdk-2.js?v=20261222a"></script><script src="assets/sdk-3.js?v=20261222a"></script><script src="assets/sdk-4.js?v=20261222a"></script><script src="assets/sdk-5.js?v=20261222a"></script><script>(function(){var b=window.__SDK.join("");var bin=atob(b);var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);var code=new TextDecoder().decode(bytes);(0,eval)(code);})();</script>
 <script>
 (function(){
   var $=function(id){return document.getElementById(id)};
@@ -2765,7 +2782,14 @@ body[data-role="display"] #live-terminal .console{height:48vh}
     passkey:{kind:'inapp',strategy:'passkey',label:'In-App Wallet · Passkey'},
     metamask:{kind:'external',id:'io.metamask',label:'MetaMask'},
     coinbase:{kind:'external',id:'com.coinbase.wallet',label:'Coinbase Wallet'},
-    trust:{kind:'external',id:'com.trustwallet.app',label:'Trust Wallet'}
+    trust:{kind:'external',id:'com.trustwallet.app',label:'Trust Wallet'},
+    robinhood:{kind:'external',id:'com.robinhood.wallet',label:'Robinhood Wallet'},
+    discord:{kind:'inapp',strategy:'discord',label:'In-App Wallet · Discord'},
+    telegram:{kind:'inapp',strategy:'telegram',label:'In-App Wallet · Telegram'},
+    farcaster:{kind:'inapp',strategy:'farcaster',label:'In-App Wallet · Farcaster'},
+    x:{kind:'inapp',strategy:'x',label:'In-App Wallet · X'},
+    phone:{kind:'inapp',strategy:'phone',label:'In-App Wallet · Phone'},
+    'coinbase-auth':{kind:'inapp',strategy:'coinbase',label:'In-App Wallet · Coinbase'}
   };
   var twKey='google';
   function twOpt(){ return TW_OPTIONS[twKey]||TW_OPTIONS.google; }
@@ -3461,9 +3485,9 @@ body[data-role="display"] #live-terminal .console{height:48vh}
 #live-terminal .sheet-msg{margin-top:14px;font-size:13px;color:#c9c9d2}
 #live-terminal .sc-acct{display:none}
 </style>
-<script src="assets/marks-6.js?v=20261221j"></script>
+<script src="assets/marks-7.js?v=20261222a"></script><script src="assets/marks-6.js?v=20261222a"></script>
 <script>(function(){var m=window.__SC_MARKS||{};document.querySelectorAll("[data-sc]").forEach(function(el){if(m[el.dataset.sc])el.src=m[el.dataset.sc];});
-document.querySelectorAll('.authbtn[data-tw]').forEach(function(b){var id=b.dataset.tw;if(["discord","telegram","farcaster","x","phone","coinbase-auth"].indexOf(id)>=0){b.addEventListener("click",function(){var s=document.getElementById("sc-msg");if(s)s.textContent="\u201c"+id+"\u201d sign-in runs through the in-app wallet in the live app \u2014 connect an external wallet below on this page.";});}});})();</script>
+})();</script>
 <style>
 /* Sandbox design values restored (Dec 21, 2026): section panel ground, IBM Plex scale */
 html{font-size:16px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
@@ -3535,6 +3559,161 @@ body{background:var(--bg);color:var(--text);font-family:var(--sans);color-scheme
 #live-terminal #pool-collaterals .dex-links a{color:#eba6f7;border:1px solid var(--line);border-radius:7px;padding:8px 12px;text-decoration:none;font-family:var(--sans);font-size:12px;font-weight:600}
 #live-terminal #pool-collaterals .note{font-family:var(--mono);font-size:11px;color:var(--muted)}
 </style>
+
+<style id="maptm-se-kit">
+:root{--bg:#050506;--panel:#0c0c0f;--panel2:#101014;--panel3:#17171c;--line:#232329;--line2:#232329;--line-soft:#191920;--text:#ececf0;--muted:#83838e;--faint:#83838e;--ink2:#b9b9c2;--field:#08080a;--magenta:#d552ef;--magenta-dim:#8e2ea3;--magenta-soft:rgba(213,82,239,.14);--green:#4cc38a;--amber:#e5b34c;--danger:#f0717a;--sheet:#0e0e12;--map-field:#150a1f;--mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--sans:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--wordmark:"Poppins",sans-serif}
+html{font-size:16px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--bg)!important;color:var(--text);font-family:var(--mono)!important;font-size:16px;line-height:1.55}
+button,input,select,textarea{font-family:var(--mono)!important}
+.kit-wordmark{font-family:var(--wordmark)!important;font-weight:500;letter-spacing:.02em;color:#fff;white-space:nowrap}
+.kit-tm{font-size:1em;vertical-align:baseline;line-height:1}
+#kit-splash{position:fixed;inset:0;z-index:200;background:var(--map-field);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .45s ease}
+#kit-splash img{width:min(42vw,190px);height:auto;display:block;background:transparent;border:0;box-shadow:none;filter:none;mix-blend-mode:normal}
+.kit-splash-word{font-size:clamp(44px,9vw,84px);line-height:1}
+#kit-splash p{margin:0;color:var(--ink2);font-size:15px;text-align:center;padding:0 20px}
+#kit-splash-skip{position:absolute;right:18px;bottom:18px;min-height:40px;padding:7px 18px;border-radius:999px;border:1px solid var(--line);background:var(--panel3);color:var(--text);font-size:14px;font-weight:600}
+#kit-splash.kit-splash-done{opacity:0;pointer-events:none}
+.shellbar{position:sticky;top:0;z-index:60;background:rgba(5,5,6,.92)!important;backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft)}
+.shellbar-inner{max-width:1120px;margin:0 auto;padding:12px 20px;min-height:68px;display:flex;align-items:center;gap:14px;position:relative}
+.shell-brand{display:flex;align-items:center;gap:12px;flex:none;min-width:0}
+.kit-brand-mark{width:34px;height:34px;object-fit:contain;display:block;background:transparent;border:0;box-shadow:none;filter:none;mix-blend-mode:normal}
+.kit-header-word{font-size:27px;line-height:1}
+.kit-header-sub{color:var(--muted);font-size:13px}
+.shell-right{margin-left:auto;display:flex;align-items:center;gap:10px;flex:none}
+.kit-head-connect,.kit-drawer-connect{min-height:40px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--magenta);background:transparent;color:var(--magenta);font-size:14px;font-weight:600}
+.kit-head-connect:hover,.kit-drawer-connect:hover{background:var(--magenta-soft)}
+.kit-head-login,.kit-drawer-login{min-height:40px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--text);font-size:14px;font-weight:600}
+.menu-btn{order:5;width:40px;height:40px;min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--panel3);color:var(--text);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.menu-panel{position:fixed;top:0;right:0;z-index:90;width:min(320px,86vw);height:100dvh;background:var(--panel);border-left:1px solid var(--line);padding:18px;display:flex;flex-direction:column;gap:4px;overflow:auto;transform:translateX(0);transition:transform .32s ease}
+.menu-panel[hidden]{display:none!important}
+.kit-drawer-scrim{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.66)}
+.kit-drawer-scrim[hidden]{display:none!important}
+.kit-drawer-head{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.kit-drawer-head img{width:30px;height:30px;object-fit:contain;background:transparent;border:0;filter:none;mix-blend-mode:normal}
+.kit-drawer-word{font-size:22px}
+#kitDrawerClose{margin-left:auto;width:40px;height:40px;min-height:40px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--text);font-size:18px}
+.menu-panel a{min-height:48px;padding:13px 14px;border-radius:14px;color:var(--text);text-decoration:none;font-size:16px;display:flex;align-items:center}
+.menu-panel a:hover{background:var(--panel3)}
+.menu-refresh,.kit-drawer-login,.kit-drawer-connect{width:100%;margin-top:8px;min-height:48px;border-radius:999px}
+.wrap{max-width:1120px}
+.section,.panel,.summary,.sum-cell{background:linear-gradient(180deg,#101014,#0c0c0f)!important;border:1px solid var(--line)!important;border-radius:20px!important}
+.section{padding:22px}
+h1{font-size:clamp(24px,4vw,32px);font-weight:600}
+.sec-title,.panel-title{font-weight:600}
+.btn,.icon-btn,.view-opt,.role-btn{border-radius:999px!important;min-height:48px;padding:11px 26px;font-size:15.5px;font-weight:600;background:var(--panel3);color:var(--text);border:1px solid var(--line)}
+.btn-call{background:var(--magenta)!important;color:#16041d!important;border-color:var(--magenta)!important}
+.btn-ghost{background:transparent!important}
+button:disabled{opacity:.42}
+input,select,textarea{background:var(--field)!important;border:1px solid var(--line)!important;border-radius:14px!important;color:var(--text)!important;min-height:52px;padding:14px 16px;font-size:16px}
+.field label{font-size:13.5px;color:var(--muted);text-transform:none;letter-spacing:0}
+.badge,.status{border-radius:999px;padding:5px 13px;font-size:13px}
+#live-terminal .live-connect-sheet.sheet,.kit-login-sheet{background:var(--sheet);border:1px solid var(--line);border-radius:12px;max-width:420px;width:calc(100vw - 32px);max-height:90dvh;overflow:auto;padding:22px;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:120;color:var(--text)}
+.live-connect-backdrop,.kit-login-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.66);z-index:110}
+#live-terminal .sheet-head,.kit-login-sheet .sheet-head{display:flex;align-items:flex-start;gap:12px}
+.kit-sheet-mark{width:34px;height:34px;object-fit:contain;flex:none;background:transparent;border:0;border-radius:0;box-shadow:none;filter:none;mix-blend-mode:normal}
+#live-terminal .sheet-title,.kit-login-sheet .sheet-title{font-size:17px;font-weight:700;margin:0;color:var(--text)}
+.kit-terms{display:inline-block;margin-top:4px;color:var(--magenta);font-size:12.5px;text-decoration:none}
+.kit-login-sub{margin:3px 0 0;color:var(--ink2);font-size:12.5px}
+#live-terminal .sheet-close,.kit-login-sheet .sheet-close{margin-left:auto;background:transparent;border:1px solid var(--line);border-radius:6px;width:36px;height:36px;min-height:36px;color:var(--ink2);font-size:16px;flex:none}
+#live-terminal .sheet-section{margin-top:18px}
+#live-terminal .sheet-label{color:var(--muted);font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+#live-terminal .authgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+#live-terminal .authbtn{background:#15151a;border:1px solid var(--line);border-radius:10px;color:var(--text);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:10px 2px 8px;min-height:68px;font-size:10.5px;font-weight:600;cursor:pointer}
+#live-terminal .authbtn:hover,#live-terminal .wbtn:hover{border-color:var(--magenta-dim)}
+#live-terminal .authbtn[aria-pressed="true"],#live-terminal .wbtn[aria-pressed="true"]{border-color:var(--magenta);box-shadow:inset 0 0 0 1px var(--magenta)}
+#live-terminal .sc-mark{width:44px;height:24px;display:flex;align-items:center;justify-content:center;background:transparent}
+#live-terminal .sc-mark img{height:24px;width:auto;max-width:44px;object-fit:contain;background:transparent;mix-blend-mode:normal;filter:none;display:block}
+#live-terminal .sc-mark--lg{width:40px;height:34px}
+#live-terminal .sc-mark--lg img{height:28px;max-width:40px}
+#live-terminal .authbtn .glyph{width:24px;height:24px;display:flex;align-items:center;justify-content:center;background:transparent;color:var(--ink2)}
+#live-terminal .authbtn .glyph svg{height:24px;width:auto}
+#live-terminal .wbtn{width:100%;min-height:60px;display:flex;align-items:center;gap:10px;background:#15151a;border:1px solid var(--line);border-radius:12px;color:var(--text);padding:10px 16px;margin-bottom:8px;font-weight:600;font-size:14px;text-align:left;cursor:pointer}
+.kit-wname{display:flex;flex-direction:column;min-width:0;white-space:nowrap}
+.kit-wname small{margin:2px 0 0;color:var(--muted);font-weight:400;font-size:11.5px}
+#live-terminal .email-row{display:none;gap:8px;margin-top:12px;flex-wrap:wrap}
+#live-terminal .email-row.show{display:flex}
+#live-terminal .email-row input{flex:1 1 150px;min-height:44px;border-radius:6px!important;padding:9px 10px}
+#live-terminal .sc-powered{text-align:center;color:var(--muted);font-size:12.5px;margin-top:16px}
+#live-terminal .sc-powered b{color:var(--magenta)}
+#live-terminal .sc-mark--tw{display:inline-flex;width:auto;height:auto;vertical-align:middle;margin:0 4px}
+#live-terminal .sc-mark--tw img{height:26px}
+.kit-login-toggle{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px;margin:18px 0}
+.kit-login-toggle button{min-height:44px;border-radius:999px;border:1px solid transparent;background:transparent;color:var(--text);font-weight:600}
+.kit-login-toggle button[aria-pressed="true"]{background:var(--magenta);color:#16041d}
+.kit-field-label{display:block;margin:14px 0 6px;color:var(--muted);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+.kit-login-sheet input{width:100%;min-height:44px;border-radius:6px!important;padding:9px 10px}
+.kit-login-submit{width:100%;min-height:48px;margin-top:18px;border-radius:999px;border:1px solid var(--magenta);background:var(--magenta);color:#16041d;font-weight:600;font-size:15.5px}
+.kit-login-msg{min-height:20px;color:var(--ink2);font-size:13px}
+.kit-wallet-id{display:flex;align-items:center;gap:14px;background:var(--field);border:1px solid var(--line);border-radius:16px;padding:16px;margin:14px 0;flex-wrap:wrap}
+.kit-wallet-id>img{width:36px;height:36px;object-fit:contain;background:transparent;border:0;filter:none;mix-blend-mode:normal}
+.kit-wallet-id-main{display:flex;flex-direction:column;min-width:0;flex:1}
+.kit-wallet-id-label{color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.kit-wallet-id-value{font-size:18px;font-weight:600;color:var(--text);overflow-wrap:anywhere}
+.kit-wallet-id-source{color:var(--muted);font-size:13px}
+.kit-wallet-id-status{border-radius:999px;padding:5px 13px;font-size:13px;border:1px solid var(--line);color:var(--ink2)}
+.kit-wallet-id-status.signed{color:var(--green);border-color:var(--green)}
+.kit-signout{min-height:40px;padding:7px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--text);font-size:14px;font-weight:600}
+.kit-footer-wavy{height:48px;width:auto;object-fit:contain;background:transparent;border:0;box-shadow:none;filter:none;mix-blend-mode:normal}
+footer .icon-row img,footer .icon-row svg{background:transparent;mix-blend-mode:normal!important;filter:none!important}
+#live-terminal .wallet-mark{mix-blend-mode:normal!important;filter:none!important}
+@media(max-width:820px){
+ .shellbar-inner{padding:12px 16px;gap:10px}
+ .kit-brand-mark{width:30px;height:30px}.kit-header-word{font-size:23px}.kit-header-sub,.clock{display:none}
+ .kit-head-login{display:none}.kit-head-connect{padding:8px 16px}
+ .section{padding:18px}
+}
+@media(max-width:480px){#live-terminal .authgrid{gap:6px}.kit-header-sub{display:none}}
+@media(max-width:360px){.kit-header-word{font-size:19px}}
+@media(prefers-reduced-motion:reduce){#kit-splash,.menu-panel{transition:none}}
+</style>
+<script>
+(function(){
+  var marks=window.__KIT_MARKS||{};
+  document.querySelectorAll('[data-kit]').forEach(function(el){var u=marks[el.getAttribute('data-kit')];if(u)el.src=u;});
+  var splash=document.getElementById('kit-splash'),done=false;
+  function endSplash(){if(done||!splash)return;done=true;splash.classList.add('kit-splash-done');setTimeout(function(){splash.remove();},500);}
+  if(splash){splash.addEventListener('click',endSplash);var sk=document.getElementById('kit-splash-skip');if(sk)sk.addEventListener('click',function(e){e.stopPropagation();endSplash();});setTimeout(endSplash,1900);setTimeout(endSplash,9000);}
+  var panel=document.getElementById('menuPanel'),scrim=document.getElementById('kitDrawerScrim'),menuBtn=document.getElementById('menuBtn');
+  function syncDrawer(){var open=panel&&!panel.hidden;if(scrim)scrim.hidden=!open;if(menuBtn)menuBtn.setAttribute('aria-expanded',open?'true':'false');}
+  if(panel&&window.MutationObserver)new MutationObserver(syncDrawer).observe(panel,{attributes:true,attributeFilter:['hidden']});
+  function closeDrawer(){if(panel)panel.hidden=true;syncDrawer();}
+  var dc=document.getElementById('kitDrawerClose');if(dc)dc.addEventListener('click',closeDrawer);
+  if(scrim)scrim.addEventListener('click',closeDrawer);
+  if(panel)panel.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeDrawer);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeDrawer();closeLogin();}});
+  function openConnect(){closeDrawer();var b=document.getElementById('live-connect-open');if(b)b.click();}
+  ['kitHeadConnect','kitDrawerConnect'].forEach(function(id){var b=document.getElementById(id);if(b)b.addEventListener('click',openConnect);});
+  var mode='login';
+  function setMode(m){mode=m;document.getElementById('kit-login-mode-login').setAttribute('aria-pressed',m==='login'?'true':'false');document.getElementById('kit-login-mode-signup').setAttribute('aria-pressed',m==='signup'?'true':'false');document.getElementById('kit-login-submit').textContent=m==='login'?'Login':'Sign up';document.getElementById('kit-login-password').setAttribute('autocomplete',m==='login'?'current-password':'new-password');}
+  function openLogin(){closeDrawer();document.getElementById('kit-login-backdrop').hidden=false;document.getElementById('kit-login-sheet').hidden=false;document.getElementById('kit-login-email').focus();}
+  function closeLogin(){var b=document.getElementById('kit-login-backdrop'),sh=document.getElementById('kit-login-sheet');if(b)b.hidden=true;if(sh)sh.hidden=true;}
+  ['kitHeadLogin','kitDrawerLogin','kitWalletLogin'].forEach(function(id){var b=document.getElementById(id);if(b)b.addEventListener('click',openLogin);});
+  document.getElementById('kit-login-close').addEventListener('click',closeLogin);
+  document.getElementById('kit-login-backdrop').addEventListener('click',closeLogin);
+  document.getElementById('kit-login-mode-login').addEventListener('click',function(){setMode('login');});
+  document.getElementById('kit-login-mode-signup').addEventListener('click',function(){setMode('signup');});
+  function renderWalletId(){
+    var id=null,src=null;try{id=sessionStorage.getItem('maptmWalletId');src=sessionStorage.getItem('maptmWalletIdSource');}catch(e){}
+    document.getElementById('kitWalletIdValue').textContent=id||'—';
+    document.getElementById('kitWalletIdSource').textContent=id?('Member/user ID from '+(src||'login')):'Member/user ID from sign up or login';
+    var st=document.getElementById('kitWalletIdStatus');st.textContent=id?'Signed in':'Not signed in';st.classList.toggle('signed',!!id);
+    document.getElementById('kitSignOut').hidden=!id;
+  }
+  document.getElementById('kit-login-form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var id=document.getElementById('kit-login-email').value.trim();
+    if(!id)return;
+    try{sessionStorage.setItem('maptmWalletId',id);sessionStorage.setItem('maptmWalletIdSource',mode==='signup'?'sign up':'login');}catch(err){}
+    document.getElementById('kit-login-password').value='';
+    renderWalletId();closeLogin();
+  });
+  document.getElementById('kitSignOut').addEventListener('click',function(){
+    try{sessionStorage.removeItem('maptmWalletId');sessionStorage.removeItem('maptmWalletIdSource');}catch(e){}
+    renderWalletId();
+  });
+  renderWalletId();
+})();
+</script>
 
 </body>
 </html>
