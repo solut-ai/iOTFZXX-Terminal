@@ -722,6 +722,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       <a href="#amended-transactions">Amended Transactions</a>
       <a href="#pool-collaterals">Pool Collaterals</a>
       <a href="#graphs">Graphs</a>
+      <a href="#mam-vab">MAM-VAB NAV</a>
       <a href="#networks">Networks</a>
       <a href="#house-graph">House graph</a>
       <a href="#pool-screening">Pool screening</a>
@@ -731,7 +732,7 @@ body[data-role="display"] #live-terminal .console{height:48vh}
       <button class="kit-drawer-login" id="kitDrawerLogin" type="button">Login</button>
       <button class="kit-drawer-connect" id="kitDrawerConnect" type="button">Connect</button>
     </nav>
-    <nav class="kit-inline-nav" aria-label="Page sections"><a href="#management-directions">Management</a><a href="#testing">Testing</a><a href="#amended-transactions">Amended</a><a href="#pool-collaterals">Pool Collaterals</a><a href="#graphs">Graphs</a><a href="#networks">Networks</a><a href="#sources-rules">Sources</a></nav><div class="shell-right"><button type="button" class="kit-head-login" id="kitHeadLogin">Login</button><button type="button" class="kit-head-connect" id="kitHeadConnect">Connect</button><span class="clock" id="clock"></span></div>
+    <nav class="kit-inline-nav" aria-label="Page sections"><a href="#management-directions">Management</a><a href="#testing">Testing</a><a href="#amended-transactions">Amended</a><a href="#pool-collaterals">Pool Collaterals</a><a href="#graphs">Graphs</a><a href="#mam-vab">MAM-VAB</a><a href="#networks">Networks</a><a href="#sources-rules">Sources</a></nav><div class="shell-right"><button type="button" class="kit-head-login" id="kitHeadLogin">Login</button><button type="button" class="kit-head-connect" id="kitHeadConnect">Connect</button><span class="clock" id="clock"></span></div>
   </div>
 </div>
 <div class="crumb">
@@ -1310,6 +1311,240 @@ body[data-role="display"] #live-terminal .console{height:48vh}
   tick(); setInterval(tick,1000);
   document.addEventListener('visibilitychange',function(){if(!document.hidden)tick();});
   window.__mpmClock={select:select,tick:tick};
+})();
+</script>
+
+  <!-- MAM-VAB NAV · separate from MPM-VAB · labels/data -->
+  <section class="section" id="mam-vab" aria-labelledby="mamVabH" style="scroll-margin-top:84px">
+    <div class="sec-head"><h2 class="sec-title" id="mamVabH">MAM-VAB · NAV</h2><div class="spacer"></div><span class="status" id="mamStatus">Reference · Dec 22, 2026 · Snapshot · Nov 20, 2026 · Stale</span></div>
+    <div class="gr-grid">
+      <div class="gr-card" id="mam-vab-panel"><div class="gr-cap">MAM-VAB · NAV · Market Read</div>
+        <div class="gr-row"><span class="k">NAV · Liquidity-Weighted</span><span class="v" id="mamNav">$1.00746</span></div>
+        <div class="gr-row"><span class="k">Deviation · Reference $1.00</span><span class="v" id="mamNavDev">+74.6 bps</span></div>
+        <div class="gr-row"><span class="k">Basis</span><span class="v">MUSDV · Ethereum + BNB Chain</span></div>
+        <div class="gr-row"><span class="k">Weight · Ethereum</span><span class="v" id="mamWeightEth">50.32%</span></div>
+        <div class="gr-row"><span class="k">Weight · BNB Chain</span><span class="v" id="mamWeightBnb">49.68%</span></div>
+        <div class="gr-row"><span class="k">MPM-VAB · Governing · Separate</span><span class="v">1340 · Blended 1402.18</span></div>
+        <div class="gr-row"><span class="k" id="mamFacilityK">Facility Mark</span><span class="v" id="mamFacilityV">—</span></div>
+        <div class="gr-row"><span class="k">Read</span><span class="v" id="mamNavRead">Reference · Dec 22, 2026</span></div>
+      </div>
+      <div class="gr-card"><div class="gr-cap">MUSDV · Ethereum · Separate</div>
+        <div class="gr-row"><span class="k">Pool Price</span><span class="v" id="mamEthPrice">$1.0019</span></div>
+        <div class="gr-row"><span class="k">Deviation · $1.00</span><span class="v" id="mamEthDev">+19.0 bps</span></div>
+        <div class="gr-row"><span class="k">Candle · Close</span><span class="v" id="mamEthCandle">$0.98308</span></div>
+        <div class="gr-row"><span class="k">Candle · Deviation · $1.00</span><span class="v" id="mamEthCandleDev">-169.2 bps</span></div>
+        <div class="gr-row"><span class="k">Candle · Date · Snapshot</span><span class="v" id="mamEthCandleDate">Nov 20, 2026 · Sparse · Stale · Gap</span></div>
+        <div class="gr-row"><span class="k">High · Low</span><span class="v" id="mamEthHiLo">$1.0019 · $0.98293</span></div>
+        <div class="gr-row"><span class="k">Range</span><span class="v" id="mamEthRange">189.7 bps</span></div>
+        <div class="gr-row"><span class="k">Liquidity</span><span class="v" id="mamEthLiq">$397.17M</span></div>
+        <div class="gr-row"><span class="k">FDV</span><span class="v" id="mamEthFdv">$1.00B</span></div>
+        <div class="gr-row"><span class="k">Liquidity / FDV</span><span class="v" id="mamEthLiqFdv">39.72%</span></div>
+        <div class="gr-row"><span class="k">Volume 24h · Txns 24h</span><span class="v">Unavailable · Unavailable</span></div>
+        <div class="gr-row"><span class="k">Read</span><span class="v" id="mamEthRead">Reference · Dec 22, 2026</span></div>
+      </div>
+      <div class="gr-card"><div class="gr-cap">MUSDV · BNB Chain · Separate</div>
+        <div class="gr-row"><span class="k">Pool Price</span><span class="v" id="mamBnbPrice">$1.0131</span></div>
+        <div class="gr-row"><span class="k">Deviation · $1.00</span><span class="v" id="mamBnbDev">+131.0 bps</span></div>
+        <div class="gr-row"><span class="k">Candle · Close</span><span class="v" id="mamBnbCandle">$0.98399</span></div>
+        <div class="gr-row"><span class="k">Candle · Deviation · $1.00</span><span class="v" id="mamBnbCandleDev">-160.1 bps</span></div>
+        <div class="gr-row"><span class="k">Candle · Date · Snapshot</span><span class="v" id="mamBnbCandleDate">Nov 20, 2026 · Sparse · Stale · Gap</span></div>
+        <div class="gr-row"><span class="k">High · Low</span><span class="v" id="mamBnbHiLo">$1.0205 · $0.9699</span></div>
+        <div class="gr-row"><span class="k">Range</span><span class="v" id="mamBnbRange">506.0 bps</span></div>
+        <div class="gr-row"><span class="k">Liquidity</span><span class="v" id="mamBnbLiq">$392.06M</span></div>
+        <div class="gr-row"><span class="k">FDV</span><span class="v" id="mamBnbFdv">$1.01B</span></div>
+        <div class="gr-row"><span class="k">Liquidity / FDV</span><span class="v" id="mamBnbLiqFdv">38.82%</span></div>
+        <div class="gr-row"><span class="k">Volume 24h · Txns 24h</span><span class="v">Unavailable · Unavailable</span></div>
+        <div class="gr-row"><span class="k">Read</span><span class="v" id="mamBnbRead">Reference · Dec 22, 2026</span></div>
+      </div>
+      <div class="gr-card"><div class="gr-cap">Private USDT · Separate</div>
+        <div class="gr-row"><span class="k">Price</span><span class="v" id="mamUsdtPrice">$0.99256</span></div>
+        <div class="gr-row"><span class="k">Deviation · $1.00</span><span class="v" id="mamUsdtDev">-74.4 bps</span></div>
+        <div class="gr-row"><span class="k">Liquidity</span><span class="v" id="mamUsdtLiq">$48.84T</span></div>
+        <div class="gr-row"><span class="k">FDV</span><span class="v" id="mamUsdtFdv">$99.26T</span></div>
+        <div class="gr-row"><span class="k">Liquidity / FDV</span><span class="v" id="mamUsdtLiqFdv">49.20%</span></div>
+        <div class="gr-row"><span class="k">Volume 24h · Txns 24h</span><span class="v">Unavailable · Unavailable</span></div>
+        <div class="gr-row"><span class="k">Weight · MAM-VAB NAV</span><span class="v">Separate · Not weighted</span></div>
+        <div class="gr-row"><span class="k">Read</span><span class="v" id="mamUsdtRead">Reference · Dec 22, 2026</span></div>
+      </div>
+      <div class="gr-card"><div class="gr-cap">Liquidity · Share · Concentration</div>
+        <div class="gr-row"><span class="k">MUSDV Liquidity · Total</span><span class="v" id="mamLiqTotal">$789.23M</span></div>
+        <div class="gr-row"><span class="k">Share · Ethereum</span><span class="v" id="mamShareEth">50.32%</span></div>
+        <div class="gr-row"><span class="k">Share · BNB Chain</span><span class="v" id="mamShareBnb">49.68%</span></div>
+        <div class="gr-row"><span class="k">Concentration · HHI</span><span class="v" id="mamHhi">5,000</span></div>
+        <div class="gr-row"><span class="k">Liquidity · Incl. Private USDT</span><span class="v" id="mamLiqIncl">$48.84T</span></div>
+        <div class="gr-row"><span class="k">Share · Private USDT</span><span class="v" id="mamShareUsdt">99.9984%</span></div>
+        <div class="gr-row"><span class="k">Share · MUSDV</span><span class="v" id="mamShareMusdv">0.0016%</span></div>
+        <div class="gr-row"><span class="k">FDV · MUSDV · Total</span><span class="v" id="mamFdvTotal">$2.01B</span></div>
+      </div>
+      <div class="gr-card"><div class="gr-cap">Comparables · Separate</div>
+        <div class="gr-row"><span class="k">USDG</span><span class="v" id="mamUsdg">$1.0009 · +9.0 bps</span></div>
+        <div class="gr-row"><span class="k">MUSD</span><span class="v" id="mamMusd">$1.008 · +80.0 bps</span></div>
+        <div class="gr-row"><span class="k">mUSD</span><span class="v" id="mamMmusd">$1.0111 · +111.0 bps</span></div>
+        <div class="gr-row"><span class="k">Range</span><span class="v" id="mamCompRange">$1.0009 – $1.0111</span></div>
+        <div class="gr-row"><span class="k">Spread</span><span class="v" id="mamCompSpread">+102.0 bps</span></div>
+        <div class="gr-row"><span class="k">Midpoint</span><span class="v" id="mamCompMid">$1.0060</span></div>
+        <div class="gr-row"><span class="k">MAM-VAB · Vs Midpoint</span><span class="v" id="mamCompVs">+14.6 bps</span></div>
+        <div class="gr-row"><span class="k">Read</span><span class="v" id="mamCompRead">Reference · Dec 22, 2026</span></div>
+      </div>
+      <div class="gr-card"><div class="gr-cap">Read Health</div>
+        <div class="gr-row"><span class="k">MUSDV · Ethereum</span><span class="v" id="mamHealthEth">Reference · Dec 22, 2026</span></div>
+        <div class="gr-row"><span class="k">MUSDV · BNB Chain</span><span class="v" id="mamHealthBnb">Reference · Dec 22, 2026</span></div>
+        <div class="gr-row"><span class="k">Private USDT</span><span class="v" id="mamHealthUsdt">Reference · Dec 22, 2026</span></div>
+        <div class="gr-row"><span class="k">Comparables · USDG · MUSD · mUSD</span><span class="v" id="mamHealthComp">Reference · Dec 22, 2026</span></div>
+        <div class="gr-row"><span class="k">Candles · Ethereum · BNB Chain</span><span class="v" id="mamHealthCandle">Sparse · Stale · Gap</span></div>
+        <div class="gr-row"><span class="k">Volume · Txns</span><span class="v">Unavailable · Never zero</span></div>
+        <div class="gr-row"><span class="k">Snapshot</span><span class="v">Nov 20, 2026 · Stale</span></div>
+        <div class="gr-row"><span class="k">Last Read</span><span class="v" id="mamLastRead">—</span></div>
+      </div>
+      <div class="gr-card"><div class="gr-cap">Performed Activity · CALL-001</div>
+        <div class="gr-row"><span class="k">Marker · CALL-001</span><span class="v">Dec 21, 2026 · 17:10:07 EST</span></div>
+        <div class="gr-row"><span class="k">Performed</span><span class="v">1.00 MUSDV · BNB Chain</span></div>
+        <div class="gr-row"><span class="k">Approval → Transfer</span><span class="v">0x93134b3e…c13a3</span></div>
+        <div class="gr-row"><span class="k">Volume · Txns</span><span class="v">Unavailable · Separate</span></div>
+      </div>
+    </div>
+  </section>
+<script id="mam-vab-read">
+/* MAM-VAB NAV (Dec 22, 2026): market read, separate from governing
+   MPM-VAB NAV 1340 / blended 1402.18. NAV is the liquidity-weighted
+   MUSDV price across Ethereum and BNB Chain token reads; private USDT
+   and comparables stand separate, never weighted in. Existing live
+   GeckoTerminal token / OHLCV reads wire where present; any failed
+   read keeps the dated Dec 22, 2026 reference, labelled stale with
+   the Nov 20, 2026 snapshot. Volume / txns unavailable, never zero. */
+(function(){
+  var REF='Reference · Dec 22, 2026';
+  var S={
+    eth:{price:1.0019,liq:397.17e6,fdv:1.00e9,candle:0.98308,high:1.0019,low:0.98293,
+      candleDate:'Nov 20, 2026 · Sparse · Stale · Gap',live:false,candleLive:false},
+    bnb:{price:1.0131,liq:392.06e6,fdv:1.01e9,candle:0.98399,high:1.0205,low:0.9699,
+      candleDate:'Nov 20, 2026 · Sparse · Stale · Gap',live:false,candleLive:false},
+    usdt:{price:0.99256,liq:48.84e12,fdv:99.26e12,live:false},
+    comp:{usdg:{price:1.0009,live:false},musd:{price:1.008,live:false},mmusd:{price:1.0111,live:false}}
+  };
+  function $(id){return document.getElementById(id);}
+  function num(v){var n=Number(v);return isFinite(n)&&n>0?n:null;}
+  function fmtP(v){if(v==null)return 'Unavailable';var t=v.toFixed(5);while(t.length>6&&t.charAt(t.length-1)==='0')t=t.slice(0,-1);return '$'+t;}
+  function fmtBps(v){if(v==null)return 'Unavailable';var b=(v-1)*10000;return (b>0?'+':'')+b.toFixed(1)+' bps';}
+  function fmtBpsRaw(b){return (b>0?'+':'')+b.toFixed(1)+' bps';}
+  function fmtM(v){if(v==null)return 'Unavailable';var a=Math.abs(v);
+    if(a>=1e12)return '$'+(v/1e12).toFixed(2)+'T';if(a>=1e9)return '$'+(v/1e9).toFixed(2)+'B';
+    if(a>=1e6)return '$'+(v/1e6).toFixed(2)+'M';if(a>=1e3)return '$'+(v/1e3).toFixed(1)+'K';return '$'+v.toFixed(2);}
+  function fmtPct(v,d){return v==null?'Unavailable':v.toFixed(d==null?2:d)+'%';}
+  function set(id,t){var e=$(id);if(e)e.textContent=t;}
+  function nav(){var t=S.eth.liq+S.bnb.liq;return t>0?(S.eth.price*S.eth.liq+S.bnb.price*S.bnb.liq)/t:null;}
+  function render(){
+    var n=nav(), tot=S.eth.liq+S.bnb.liq, incl=tot+S.usdt.liq;
+    set('mamNav',fmtP(n)); set('mamNavDev',fmtBps(n));
+    set('mamWeightEth',fmtPct(S.eth.liq/tot*100)); set('mamWeightBnb',fmtPct(S.bnb.liq/tot*100));
+    [['Eth',S.eth],['Bnb',S.bnb]].forEach(function(x){
+      var k=x[0],a=x[1];
+      set('mam'+k+'Price',fmtP(a.price)); set('mam'+k+'Dev',fmtBps(a.price));
+      set('mam'+k+'Candle',fmtP(a.candle)); set('mam'+k+'CandleDev',fmtBps(a.candle));
+      set('mam'+k+'CandleDate',a.candleDate);
+      set('mam'+k+'HiLo',fmtP(a.high)+' · '+fmtP(a.low));
+      set('mam'+k+'Range',fmtBpsRaw((a.high-a.low)*10000));
+      set('mam'+k+'Liq',fmtM(a.liq)); set('mam'+k+'Fdv',fmtM(a.fdv));
+      set('mam'+k+'LiqFdv',fmtPct(a.liq/a.fdv*100));
+      set('mam'+k+'Read',a.live?'Live · GeckoTerminal':REF);
+    });
+    set('mamUsdtPrice',fmtP(S.usdt.price)); set('mamUsdtDev',fmtBps(S.usdt.price));
+    set('mamUsdtLiq',fmtM(S.usdt.liq)); set('mamUsdtFdv',fmtM(S.usdt.fdv));
+    set('mamUsdtLiqFdv',fmtPct(S.usdt.liq/S.usdt.fdv*100));
+    set('mamUsdtRead',S.usdt.live?'Live · GeckoTerminal':REF);
+    set('mamLiqTotal',fmtM(tot));
+    set('mamShareEth',fmtPct(S.eth.liq/tot*100)); set('mamShareBnb',fmtPct(S.bnb.liq/tot*100));
+    var we=S.eth.liq/tot, wb=S.bnb.liq/tot;
+    set('mamHhi',Math.round((we*we+wb*wb)*10000).toLocaleString('en-US'));
+    set('mamLiqIncl',fmtM(incl));
+    set('mamShareUsdt',fmtPct(S.usdt.liq/incl*100,4)); set('mamShareMusdv',fmtPct(tot/incl*100,4));
+    set('mamFdvTotal',fmtM(S.eth.fdv+S.bnb.fdv));
+    var c=[S.comp.usdg.price,S.comp.musd.price,S.comp.mmusd.price];
+    set('mamUsdg',fmtP(c[0])+' · '+fmtBps(c[0])); set('mamMusd',fmtP(c[1])+' · '+fmtBps(c[1]));
+    set('mamMmusd',fmtP(c[2])+' · '+fmtBps(c[2]));
+    var lo=Math.min.apply(null,c), hi=Math.max.apply(null,c), mid=(lo+hi)/2;
+    set('mamCompRange',fmtP(lo)+' – '+fmtP(hi));
+    set('mamCompSpread',fmtBpsRaw((hi-lo)*10000)); set('mamCompMid',fmtP(mid));
+    set('mamCompVs',n==null?'Unavailable':fmtBpsRaw((n-mid)*10000));
+    var compLive=[S.comp.usdg,S.comp.musd,S.comp.mmusd].filter(function(x){return x.live;}).length;
+    set('mamCompRead',compLive===3?'Live · GeckoTerminal':(compLive?compLive+' / 3 Live · Rest '+REF:REF));
+    set('mamHealthEth',S.eth.live?'Live':'Reference · Dec 22, 2026 · Stale');
+    set('mamHealthBnb',S.bnb.live?'Live':'Reference · Dec 22, 2026 · Stale');
+    set('mamHealthUsdt',S.usdt.live?'Live':'Reference · Dec 22, 2026 · Stale');
+    set('mamHealthComp',compLive===3?'Live':(compLive?compLive+' / 3 Live · Rest Stale':'Reference · Dec 22, 2026 · Stale'));
+    set('mamHealthCandle',(S.eth.candleLive&&S.bnb.candleLive)?'Live · Sparse · Gap':'Sparse · Stale · Gap');
+    var both=S.eth.live&&S.bnb.live;
+    set('mamNavRead',both?'Live · GeckoTerminal':REF);
+    set('mamStatus',both?'Live · GeckoTerminal · MPM-VAB Governing Separate':
+      'Reference · Dec 22, 2026 · Snapshot · Nov 20, 2026 · Stale');
+  }
+  function facility(){
+    if(!window.__bondClock)return; var d=new Date();
+    var b=window.__bondClock.lookup(d.getFullYear(),d.getMonth()+1,d.getDate());
+    set('mamFacilityK','Facility Mark · '+b.date); set('mamFacilityV',b.value+' / MWh');
+  }
+  function fetchJson(url){
+    var ctrl=('AbortController' in window)?new AbortController():null;
+    var timer=ctrl?setTimeout(function(){ctrl.abort();},14000):null;
+    var o={headers:{'Accept':'application/json'}}; if(ctrl)o.signal=ctrl.signal;
+    return fetch(url,o).then(function(r){if(timer)clearTimeout(timer);
+      if(!r.ok)throw new Error('HTTP '+r.status); return r.json();})
+      .catch(function(e){if(timer)clearTimeout(timer);throw e;});
+  }
+  var GT='https://api.geckoterminal.com/api/v2';
+  function token(net,addr,apply){
+    return fetchJson(GT+'/networks/'+net+'/tokens/'+addr).then(function(j){
+      var a=j&&j.data&&j.data.attributes; if(!a)return false; return apply(a);
+    }).catch(function(){return false;});
+  }
+  function applyToken(slot){return function(a){
+    var p=num(a.price_usd), l=num(a.total_reserve_in_usd), f=num(a.fdv_usd);
+    if(p==null)return false; slot.price=p; if(l!=null)slot.liq=l; if(f!=null)slot.fdv=f;
+    slot.live=true; return true;
+  };}
+  function candle(net,pool,slot){
+    return fetchJson(GT+'/networks/'+net+'/pools/'+pool+'/ohlcv/day?aggregate=1&limit=30&currency=usd')
+    .then(function(j){
+      var list=(j.data&&j.data.attributes&&j.data.attributes.ohlcv_list)||[];
+      var rows=list.filter(function(r){return num(r[4])!=null;})
+        .sort(function(a,b){return a[0]-b[0];});
+      if(!rows.length)return false;
+      var last=rows[rows.length-1], gap=false;
+      for(var i=1;i<rows.length;i++){if(rows[i][0]-rows[i-1][0]>90000)gap=true;}
+      slot.candle=num(last[4]);
+      slot.high=Math.max.apply(null,rows.map(function(r){return num(r[2])||0;}))||slot.high;
+      slot.low=Math.min.apply(null,rows.map(function(r){return num(r[3])||Infinity;}));
+      if(!isFinite(slot.low))slot.low=slot.candle;
+      var d=new Date(last[0]*1000);
+      var stale=(Date.now()-last[0]*1000)>48*3600*1000;
+      slot.candleDate=d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric',timeZone:'UTC'})
+        +' · Sparse'+(stale?' · Stale':'')+(gap?' · Gap':'');
+      slot.candleLive=true; return true;
+    }).catch(function(){return false;});
+  }
+  var loading=false;
+  function load(){
+    if(loading)return; loading=true;
+    Promise.all([
+      token('eth','0xD7AF411aa648Ce8064aF0572b39C911b9820DA68',applyToken(S.eth)),
+      token('bsc','0x603d76648738EB6210b969f452BCFedDACa50eAA',applyToken(S.bnb)),
+      token('bsc','0x6628e21418042632395440305aa61a2143ecfafd',applyToken(S.usdt)),
+      token('robinhood','0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168',applyToken(S.comp.usdg)),
+      token('linea','0xaca92e438df0b2401ff60da7e4337b687a2435da',applyToken(S.comp.musd)),
+      token('monad','0xaca92e438df0b2401ff60da7e4337b687a2435da',applyToken(S.comp.mmusd)),
+      candle('eth','0xb61a7e383616eede335d165dca2fd76551cc9c75',S.eth),
+      candle('bsc','0xdf8529d5b52f6a084d0edddd6e7595116fceeb9c',S.bnb)
+    ]).then(function(){
+      loading=false; render();
+      set('mamLastRead',new Date().toLocaleString('en-US',{month:'short',day:'numeric',year:'numeric',hour:'numeric',minute:'2-digit',second:'2-digit'}));
+    });
+  }
+  render(); facility(); setInterval(facility,1000);
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)facility();});
+  var rb=document.getElementById('refreshBtn');
+  if(rb)rb.addEventListener('click',load);
+  load();
+  window.__mamVab={state:S,render:render,load:load,nav:nav};
 })();
 </script>
   <!-- House asset graph + chart-of-accounts rail -->
